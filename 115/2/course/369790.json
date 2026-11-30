@@ -1,0 +1,17 @@
+[
+  {
+    "name": "鍾孟雲",
+    "email": "mychung@mail.ntut.edu.tw",
+    "latestUpdate": "2026-11-28 12:02:46",
+    "objective": "此課程旨在幫助學生掌握數位邏輯電路的設計、分析和實作技巧。主要包括數位邏輯閘（如 AND、OR、NOT）、加法器、觸發器、計數器… 等基本數位電路的設計與實現。學生將學習如何使用開關、按鈕、LED 顯示器… 等硬體元件，並運用基本技術 QuartusⅡ 模擬，以及 Arduino 開發板來進行實際的電路組建和程式設計。透過這些實驗，學生能夠深入理解數位邏輯設計的基本原理，並且能夠在實際應用中運用這些知識，為未來的數位電路設計和嵌入式系統開發奠定基礎。\n\nThis course is designed to help students master the design, analysis and implementation skills of digital logic circuits. Mainly includes the design and implementation of basic digital circuits such as digital logic gates (such as AND, OR, NOT), adders, flip-flops, counters, etc. Students will learn how to use hardware components such as switches, buttons, LED displays, etc., and use basic technology QuartusⅡ simulation and Arduino development boards to conduct actual circuit construction and programming. Through these experiments, students can gain an in-depth understanding of the basic principles of digital logic design and apply this knowledge in practical applications, laying the foundation for future digital circuit design and embedded system development.",
+    "schedule": "第 1 週\t：\t課程準備週\n第 2 週\t：\t實驗室安全守則教育訓練 (小考)\n第 3 週\t：\t實習工具介紹\n第 4 週\t：\t實習 1\n第 5 週\t：\t實習 2\n第 6 週\t：\t實習 3\n第 7 週\t：\t實習專題提案\n第 8 週\t：\t主題簡報 1\n第 9 週\t：\t主題簡報 1\n第 10 週\t：\t實習專題製作\n第 11 週\t：\t實習專題製作 (檢核進度 1)\n第 12 週\t：\t實習專題製作\n第 13 週\t：\t實習專題製作 (檢核進度 2)\n第 14 週\t：\t實習專題製作\n第 15 週\t：\t專題報告\n第 16 週\t：\t專題報告\n第 17 週\t：\t主題簡報 2\n第 18 週\t：\t主題簡報 2\n課程將依據授課情況修改。\n\nWeek 1\t：\tIntroduction \nWeek 2\t：\tLaboratory Safety and Health Training Course (Quiz)\nWeek 3\t：\tIntroduction of the experiment\nWeek 4\t：\tExperiment 1\nWeek 5\t：\tExperiment 2\nWeek 6\t：\tExperiment 3\nWeek 7\t：\tProject Proposal\nWeek 8\t：\tTheme report I\nWeek 9\t：\tTheme report I\nWeek 10\t：\tProject\nWeek 11\t：\tProject (check point 1)\nWeek 12\t：\tProject\nWeek 13\t：\tProject (check point 2)\nWeek 14\t：\tProject\nWeek 15\t：\tProject Report\nWeek 16\t：\tProject Report\nWeek 17\t：\tTheme report II\nWeek 18\t：\tTheme report II\nThe change of course schedule will be subject to a real time-limit.",
+    "scorePolicy": "期中考：0%\n期末考：0%\n實驗成績：25%\n主題報告：40%\n專題報告：25%\n平時成績：10%\n\nMid-term exam: 0%\nFinal exam: 0%\nExperiment Results: 25%\nTheme report: 40%\nProject: 25%\nAttendance: 10%",
+    "materials": "FPGA/CPLD 數位電路設計入門與實務應用：使用 QuartusⅡ(第五版)，莊慧仁 著，全華圖書\n數位邏輯設計附實習  第四版，楊豐睿、陳福春 著，旗標。\n使用自編教材 / Use of self-made materials",
+    "consultation": "以 email 或 line 聯絡，預約課程後時間輔導。E-mail: mychung@mail.ntut.edu.twBook the After-school tutoring by email or line.Email: mychung@mail.ntut.edu.tw",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG11：永續城市與社區（Sustainable Cities and Communities）",
+    "課程是否導入AI": "",
+    "remarks": "1.\t奇同位 (Odd Parity) 的電路、偶同位 (Even Parity) 的電路 / Odd Parity Circuits, Even Parity Circuits2.\t4 bit 加減法器/4-bit Adder/Subtractor3.\t盲人點陣圖系統/ Dot-Matrix System for the Visually Impaired",
+    "foreignLanguageTextbooks": false
+  }
+]

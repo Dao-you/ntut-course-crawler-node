@@ -1,0 +1,17 @@
+[
+  {
+    "name": "曾釋鋒",
+    "email": "tsf@ntut.edu.tw",
+    "latestUpdate": "2026-11-30 10:33:14",
+    "objective": "本課程沿續「積體電路製程先進技術與設備」課程，介紹半導體世代機台開發與製程應用、關鍵元件設計概念與應用，著重科學基礎知識如何應用在半導體產業。\nAs an extension of “Processing technology and equipment for advanced semiconductor manufacturing” course, this course focuses on how the scientific knowledge is connected and applied to the real development of tools and introduces the evolution of the design and application of semiconductor tools and key components.",
+    "schedule": "Week\t上課時間\tCourse\tVendor\n\t\t\t\nW1\t\t先進光刻機演進與製程應用\nW2\t\t爐管機台演進與製程應用\nW3\t\t光阻塗佈 & 顯影機台演進與製程應用\nW4\t\tPVD 機台演進與製程應用\t\nW5\t\tModeling and Simulation of Semiconductor Manufacturing Process\nW6\t\t濕蝕刻機台演進與製程應用\nW7\t\t磊晶機台演進與製程應用\t\nW8\t\tDry/turbo pump/Cryo pump\t\nW9\t\t期中考\nW10\t\tChemical filter\t\nW11\t\t乾蝕刻機台演進與製程應用\t\nW12\t\tCMP 機台演進與製程應用\t\nW13\t\tPlasma generator system\t\nW14\t\tMetrology 機台設計與量測應用\t\nW15\t\t離子植入機台演進與製程應用\t\nW16\t\t期末考\nW17\t\t彈性學習 (國際期刊閱讀)\nW18\t        彈性學習 (國際期刊閱讀)",
+    "scorePolicy": "1. 出席率：10%\n2. 期中考：40%\n3. 期末考：40%\n4. 彈性學習心得報告：10%",
+    "materials": "自訂教材",
+    "consultation": "聯絡方式：E-mail: tsf@ntut.edu.tw 討論地點：綜科館 423 室",
+    "延伸教學與資源": "● 無 (None)",
+    "課程對應SDGs指標": "SDG8：尊嚴就業與經濟發展（Decent Work and Economic Growth）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "聯絡方式：E-mail: tsf@ntut.edu.tw; 分機：2043 上課及討論網址：https://meet.google.com/yqd-aiha-qit",
+    "foreignLanguageTextbooks": false
+  }
+]

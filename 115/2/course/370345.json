@@ -1,0 +1,17 @@
+[
+  {
+    "name": "黃昇",
+    "email": "cshuang@mail.ntut.edu.tw",
+    "latestUpdate": "2026-11-25 08:47:28",
+    "objective": "This class starts with an introduction to tasks and terminologies of supervision and fault management. The following is a rough description of the material covered in this class.\n1. Reliability, Availability and Maintainability\n2. Fault Modelling approaches\n3. Fault detection methods\n4. Fault diagnosis approaches\n5. Fault-tolerant system design",
+    "schedule": "Week 1: Introduction; Reliability, Availability and Maintainability (RAM)\nWeek 2: Safety, Dependability and System Integrity\nWeek 3: Process Models and Fault Modelling\nWeek 4: Signal models, Fault detection with limit checking\nWeek 5: Fault detection with signal models\nWeek 6: Fault detection with process-identification methods\nWeek 7: Fault detection with parity equations\nWeek 8: Fault detection with state observers and state estimation\nWeek 9: Midterm\nWeek 10: Fault detection of control loops\nWeek 11: Fault detection with Principal Component Analysis (PCA)\nWeek 12: Comparison and combination of fault-detection methods\nWeek 13: Diagnosis procedures and problems\nWeek 14: Fault diagnosis with classification methods and inference methods\nWeek 15: Fault-tolerant design, Fault-tolerant components and control\nWeek 16: Final",
+    "scorePolicy": "Midterm: 30%,\nFinal: 30%,\nProject: 20%,\nParticipation: 20%,\nSessions in weeks 17 and 18 do not count toward the final grade.",
+    "materials": "Textbook:\nIsermann, Rolf, \"Fault-Diagnosis Systems: An Introduction from Fault Detection to Fault Tolerance,\" Springer, 2006.",
+    "consultation": "Contact me via: cshuang @ntut.edu.tw.",
+    "延伸教學與資源": "● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.",
+    "課程對應SDGs指標": "SDG3：良好健康和福祉（Good Health and Well-being）SDG4：優質教育（Quality Education）SDG7：可負擔的潔淨能源（Affordable and Clean Energy）SDG8：尊嚴就業與經濟發展（Decent Work and Economic Growth）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）SDG10：減少不平等（Reduced Inequalities）SDG12：負責任的消費與生產（Responsible Consumption and Production）SDG16：和平正義與有力的制度（Peace, Justice and Strong Institutions）SDG17：夥伴關係（Partnerships for the Goals）",
+    "課程是否導入AI": "",
+    "remarks": "In response to COVID-19, the teaching content and the grading/assessments may be adjusted, and the course will be offered online.(The link will be posted in Taipei Tech i-School Plus)Contact me via: cshuang @ntut.edu.tw.",
+    "foreignLanguageTextbooks": true
+  }
+]
