@@ -94532,7 +94532,7 @@
           "year": "1",
           "sem": "1",
           "type": "★",
-          "name": "數位通訊",
+          "name": "智慧型控制",
           "credit": "3.0",
           "hours": "3",
           "stage": "1"
@@ -94541,7 +94541,43 @@
           "year": "1",
           "sem": "1",
           "type": "★",
-          "name": "通訊軟體設計",
+          "name": "智慧電網導論",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "超大型積體電路設計",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "高等計算機視覺",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "行動裝置應用程式設計",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "電磁理論",
           "credit": "3.0",
           "hours": "3",
           "stage": "1"
@@ -94551,6 +94587,69 @@
           "sem": "1",
           "type": "★",
           "name": "數位信號處理",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "深度學習和生成式人工智慧導論",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "傅立葉變換及其應用",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "高速數位訊號完整設計",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "幾何繞射理論",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "數學物理方法",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "系統級封裝之雛型設計與應用",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "通訊軟體設計",
           "credit": "3.0",
           "hours": "3",
           "stage": "1"
@@ -94577,6 +94676,15 @@
           "year": "1",
           "sem": "1",
           "type": "★",
+          "name": "空間資料庫",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
           "name": "電腦通訊網路",
           "credit": "3.0",
           "hours": "3",
@@ -94587,6 +94695,159 @@
           "sem": "1",
           "type": "★",
           "name": "傅氏光學",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "光電半導體製造",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "光電科技概論(二)",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "光感測元件與系統",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "前瞻材料光學量測與應用",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "新興平面顯示器導論",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "遙測影像處理",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "衛星遙測應用與實作",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "進階太空系統工程",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "太空任務與系統設計",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "任務和系統設計驗證確認",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "衛星科技與工程導論",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "衛星通訊系統",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "衛星通訊收發機設計",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "太空軟體系統設計",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "深度學習與太空科技應用",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "太空載具動力學與控制",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "系統工程導論",
           "credit": "3.0",
           "hours": "3",
           "stage": "1"
@@ -94622,16 +94883,7 @@
           "year": "1",
           "sem": "2",
           "type": "★",
-          "name": "錯誤更正碼",
-          "credit": "3.0",
-          "hours": "3",
-          "stage": "1"
-        },
-        {
-          "year": "1",
-          "sem": "2",
-          "type": "★",
-          "name": "微波通信",
+          "name": "機器學習",
           "credit": "3.0",
           "hours": "3",
           "stage": "1"
@@ -94730,15 +94982,6 @@
           "year": "1",
           "sem": "2",
           "type": "★",
-          "name": "校外實務研究",
-          "credit": "3.0",
-          "hours": "18",
-          "stage": "1"
-        },
-        {
-          "year": "1",
-          "sem": "2",
-          "type": "★",
           "name": "光纖感測",
           "credit": "3.0",
           "hours": "3",
@@ -94793,15 +95036,6 @@
           "year": "2",
           "sem": "1",
           "type": "★",
-          "name": "新世代無線傳輸技術",
-          "credit": "3.0",
-          "hours": "3",
-          "stage": "1"
-        },
-        {
-          "year": "2",
-          "sem": "1",
-          "type": "★",
           "name": "多媒體通訊",
           "credit": "3.0",
           "hours": "3",
@@ -94839,15 +95073,6 @@
           "sem": "2",
           "type": "★",
           "name": "最佳化方法",
-          "credit": "3.0",
-          "hours": "3",
-          "stage": "1"
-        },
-        {
-          "year": "2",
-          "sem": "2",
-          "type": "★",
-          "name": "無線通訊特論",
           "credit": "3.0",
           "hours": "3",
           "stage": "1"
@@ -110098,7 +110323,7 @@
           "year": "1",
           "sem": "1",
           "type": "★",
-          "name": "數位通訊",
+          "name": "智慧型控制",
           "credit": "3.0",
           "hours": "3",
           "stage": "1"
@@ -110107,7 +110332,43 @@
           "year": "1",
           "sem": "1",
           "type": "★",
-          "name": "通訊軟體設計",
+          "name": "智慧電網導論",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "超大型積體電路設計",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "高等計算機視覺",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "行動裝置應用程式設計",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "電磁理論",
           "credit": "3.0",
           "hours": "3",
           "stage": "1"
@@ -110117,6 +110378,69 @@
           "sem": "1",
           "type": "★",
           "name": "數位信號處理",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "深度學習和生成式人工智慧導論",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "傅立葉變換及其應用",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "高速數位訊號完整設計",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "幾何繞射理論",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "數學物理方法",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "系統級封裝之雛型設計與應用",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "通訊軟體設計",
           "credit": "3.0",
           "hours": "3",
           "stage": "1"
@@ -110143,6 +110467,15 @@
           "year": "1",
           "sem": "1",
           "type": "★",
+          "name": "空間資料庫",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
           "name": "電腦通訊網路",
           "credit": "3.0",
           "hours": "3",
@@ -110153,6 +110486,159 @@
           "sem": "1",
           "type": "★",
           "name": "傅氏光學",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "光電半導體製造",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "光電科技概論(二)",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "光感測元件與系統",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "前瞻材料光學量測與應用",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "新興平面顯示器導論",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "遙測影像處理",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "衛星遙測應用與實作",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "進階太空系統工程",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "太空任務與系統設計",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "任務和系統設計驗證確認",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "衛星科技與工程導論",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "衛星通訊系統",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "衛星通訊收發機設計",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "太空軟體系統設計",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "深度學習與太空科技應用",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "太空載具動力學與控制",
+          "credit": "3.0",
+          "hours": "3",
+          "stage": "1"
+        },
+        {
+          "year": "1",
+          "sem": "1",
+          "type": "★",
+          "name": "系統工程導論",
           "credit": "3.0",
           "hours": "3",
           "stage": "1"
@@ -110197,16 +110683,7 @@
           "year": "1",
           "sem": "2",
           "type": "★",
-          "name": "錯誤更正碼",
-          "credit": "3.0",
-          "hours": "3",
-          "stage": "1"
-        },
-        {
-          "year": "1",
-          "sem": "2",
-          "type": "★",
-          "name": "微波通信",
+          "name": "機器學習",
           "credit": "3.0",
           "hours": "3",
           "stage": "1"
@@ -110320,15 +110797,6 @@
           "stage": "1"
         },
         {
-          "year": "1",
-          "sem": "2",
-          "type": "★",
-          "name": "校外實務研究",
-          "credit": "3.0",
-          "hours": "18",
-          "stage": "1"
-        },
-        {
           "year": "2",
           "sem": "1",
           "type": "▲",
@@ -110377,15 +110845,6 @@
           "year": "2",
           "sem": "1",
           "type": "★",
-          "name": "新世代無線傳輸技術",
-          "credit": "3.0",
-          "hours": "3",
-          "stage": "1"
-        },
-        {
-          "year": "2",
-          "sem": "1",
-          "type": "★",
           "name": "多媒體通訊",
           "credit": "3.0",
           "hours": "3",
@@ -110408,15 +110867,6 @@
           "credit": "3.0",
           "hours": "3",
           "stage": "4/4"
-        },
-        {
-          "year": "2",
-          "sem": "2",
-          "type": "★",
-          "name": "無線通訊特論",
-          "credit": "3.0",
-          "hours": "3",
-          "stage": "1"
         }
       ],
       "rules": [
