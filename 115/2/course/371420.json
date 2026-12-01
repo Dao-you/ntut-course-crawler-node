@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "吳明偉",
+    "email": "mwwu@ntut.edu.tw",
+    "latestUpdate": "2026-12-01 17:54:16",
+    "objective": "專題報告、專題演講、研究小組討論。",
+    "schedule": "課程說明 (第 1 周)\n邀請演講 (共 6 周)\n碩二生及博二生報告 (其餘周數)\n重新報告 (第 17 周)",
+    "scorePolicy": "1. 出席率\n2. 發問次數",
+    "materials": "相關文獻",
+    "consultation": "若有任何問題可以 email 進行連絡討論",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "課程對應SDGs指標": "SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "若有任何問題可以 email 進行連絡討論 (mwwu@ntut.edu.tw)。若因疫情而不適合實體授課，將以 microsoft teams 系統內的課程群組進行遠端視訊上課及線上即時討論。",
+    "foreignLanguageTextbooks": false
+  }
+]

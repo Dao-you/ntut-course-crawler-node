@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "吳奕廷",
+    "email": "ytwu@ntut.edu.tw",
+    "latestUpdate": "2026-12-01 11:48:11",
+    "objective": "先修課程：負責教授同意。介紹運轉中的機械系統其各部零件在運動必須遵守的準則及力在零件間的傳遞。範例含連桿組、凸輪、齒輪、純滾動系統、鏈輪、皮帶、滾筒式傳動組等的介紹。",
+    "schedule": "1\tSyllabus & Introduction\n2\tConstraint Analysis\n3\tFour Bar Linkage\n4\tInversion, Motion Limits\n5\tGraphical Position Analysis\n6\tGraphical Velocity Analysis\n7\tMoving Slider\n8\tInstant Center of Velocity\n9\tMidterm Exam\n10\tSpur Gear\n11\tContact Ratio, Interference\n12\tHelical Gear\n13\tBevel Gear\n14\tSimple Gear Train\n15\tCompound Gear Train\n16\tFinal Exam\n17\tFlexible Learning\n18\tFinal ExamFlexible Learning",
+    "scorePolicy": "Attendance and Class Participation: 10%\nMidterm Exam: 40%\nFinal Exam: 40%\nSelf-Directed Learning Report: 10%",
+    "materials": "self-made materials",
+    "consultation": "Instructor: Prof. WuOffice / Location: Room 429-1, Integrated Technology ComplexExtension: Ext. 2058",
+    "延伸教學與資源": "● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.",
+    "課程對應SDGs指標": "SDG7：可負擔的潔淨能源（Affordable and Clean Energy）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）SDG11：永續城市與社區（Sustainable Cities and Communities）SDG13：氣候行動（Climate Action）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  }
+]

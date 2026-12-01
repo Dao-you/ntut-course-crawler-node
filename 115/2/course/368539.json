@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "吳明偉",
+    "email": "mwwu@ntut.edu.tw",
+    "latestUpdate": "2026-12-01 17:55:30",
+    "objective": "材料之結晶構造及一般性質簡介，解釋各平衡狀態圖之相變態過程，並以顯微組織圖作輔助說明，由簡而繁，循序漸進，使同學容易瞭解。",
+    "schedule": "第一章 緒論 (第 1 週)\n第二章 顯微組織及缺陷分析 (第 2-5 週)\n第三章 金相組織觀察 (第 6～8 週)\n期中考  (第 9 週)\n第四章 相圖介紹 (第 10～13 週)\n第五章 相圖之應用 (第 14～15 週)\n期末考  (第 16 週)",
+    "scorePolicy": "出缺勤： 20 分\n期中考：40 分\n期末考： 40 分",
+    "materials": "自編教材",
+    "consultation": "辦公室分機及 email 信箱",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "課程對應SDGs指標": "SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "若有任何問題可以 email 進行連絡討論 (mwwu@ntut.edu.tw)。",
+    "foreignLanguageTextbooks": false
+  }
+]

@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "楊哲化",
+    "email": "chyang@ntut.edu.tw",
+    "latestUpdate": "2026-12-01 08:32:15",
+    "objective": "先修課程：負責教授同意。力系的平衡、摩擦、面積與質量慣性矩、結構分析、虛功法。\nEquivalent Systems of Forces, Static Equilibrium ,Area And Mass Moments of Inertia, Analysis of Structures, Methods of Virtual Work.",
+    "schedule": "1\t2/26\tIntroduction to Statics\n2\t3/5\tForce Vectors, Equilibrium of a Particle\n3\t3/12\tForce System Resultants\n4\t3/19\tEquilibrium of a Rigid Body\n5\t3/26\tFree-Body Diagram\n6\t4/2\tQuiz #1\n7\t4/9\tStructural Analysis—Method of Joints\n8\t4/16\tStructural Analysis—Method of Sections\n9\t4/23\tMidterm Exam\n10\t4/30\tShear and Moment Equations\n11\t5/2\tInternal Forces\n12\t5/14\tShear and Moment Diagrams\n13\t5/21\tFriction\n14\t5/28\tQuiz #2\n15\t6/4\tCenter of Gravity, Centroid, Moment of Inertia \n16\t6/11\tFinal Exam\n17\t6/18\tMechanics with AI\n18\t6/25\tMechanics with ChatGDP",
+    "scorePolicy": "Grading: Final: 40%, Midterm: 30%, Quiz: 20%, Homework: 10%",
+    "materials": "Textbook: R. C. Hibbeler, Engineering Mechanics--Statics, 14th Edition in SI Units (Pearson, England, 2017)",
+    "consultation": "Office hours, TA",
+    "延伸教學與資源": "● 無 (None)",
+    "課程對應SDGs指標": "SDG1：消除貧窮（No Poverty）SDG7：可負擔的潔淨能源（Affordable and Clean Energy）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": true
+  }
+]

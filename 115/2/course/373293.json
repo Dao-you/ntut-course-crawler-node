@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "殳國俊",
+    "email": "gjshu@mail.ntut.edu.tw",
+    "latestUpdate": "2026-12-01 22:17:06",
+    "objective": "解釋各種合金平衡狀態之相變態過程，並以顯微組織輔助說明，由簡而繁，循序漸進，使同學容易領悟。內容包括結晶之均質孕核，非均質孕核，凝固過程之相變態，各種合金之相變態過程等，尤其是鋼鐵之相變態過程，加強同學對鋼鐵相變態之領悟能力。\nIt explains the phase transformation process of all kinds of alloy at the equilibrium\nstate, with the aid of metallograph, it lets students easily understand it step by step.\nIts contents include the homogeneous nucleation, anisotropic nucleus, the phase deformation of solidification process, all the phase deformation process of alloy, especially at the phase deformation process of ferrous, in order to strengthen the perception ability to the ferrous phase.",
+    "schedule": "在有限的時間內 老師會把物理冶金的: 固化, 成核與成長, 析出相變化部分 以及相圖 告訴你們該知道的知識",
+    "scorePolicy": "期中考 50%\n期末考 50%",
+    "materials": "Physical Metallurgy Principles SI 4/e",
+    "consultation": "隨時可以來問老師",
+    "延伸教學與資源": "● 無 (None)",
+    "課程對應SDGs指標": "SDG1：消除貧窮（No Poverty）SDG4：優質教育（Quality Education）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": true
+  }
+]

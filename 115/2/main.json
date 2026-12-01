@@ -108,7 +108,9 @@
     "language": "",
     "notes": "可預修 (需額外繳交學分費)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=0461101",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=367453&code=11040"
+    ]
   },
   {
     "code": "0462105",
@@ -929,7 +931,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=9100118",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=367471&code=23809"
+    ]
   },
   {
     "code": "2A00001",
@@ -1349,6 +1353,7 @@
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=2B05002",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=367489&code=11840",
       "ShowSyllabus.jsp?snum=367489&code=12086"
     ]
   },
@@ -2450,7 +2455,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3534039",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=367884&code=11535"
+    ]
   },
   {
     "code": "1004002",
@@ -2753,7 +2760,9 @@
     "language": "",
     "notes": "工管四甲乙和丙合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3704055",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368011&code=22419"
+    ]
   },
   {
     "code": "3714012",
@@ -2815,7 +2824,9 @@
     "language": "",
     "notes": "工管四甲乙和丙合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3714012",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368013&code=11552"
+    ]
   },
   {
     "code": "3714018",
@@ -3137,7 +3148,10 @@
     "language": "",
     "notes": "家室組",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3833030",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368040&code=12434",
+      "ShowSyllabus.jsp?snum=368040&code=12432"
+    ]
   },
   {
     "code": "1004002",
@@ -3657,7 +3671,9 @@
     "language": "",
     "notes": "資工四和資工所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5904324",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368132&code=24381"
+    ]
   },
   {
     "code": "5904334",
@@ -3873,7 +3889,9 @@
     "language": "",
     "notes": "資工四和資工所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5904379",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368162&code=12385"
+    ]
   },
   {
     "code": "1004002",
@@ -3971,7 +3989,9 @@
     "language": "",
     "notes": "大研合開。",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6504092",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368169&code=12247"
+    ]
   },
   {
     "code": "6504548",
@@ -4022,7 +4042,9 @@
     "language": "",
     "notes": "大研合開。",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6504548",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368179&code=11179"
+    ]
   },
   {
     "code": "6504561",
@@ -4136,7 +4158,9 @@
     "language": "",
     "notes": "大研合開。",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6504581",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368194&code=11369"
+    ]
   },
   {
     "code": "1004002",
@@ -4783,7 +4807,9 @@
     "language": "",
     "notes": "限專科部學生修習",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=2A00002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368232&code=24242"
+    ]
   },
   {
     "code": "2A00012",
@@ -5447,7 +5473,11 @@
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3003127",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=368249&code=12036"
+      "ShowSyllabus.jsp?snum=368249&code=12082",
+      "ShowSyllabus.jsp?snum=368249&code=11840",
+      "ShowSyllabus.jsp?snum=368249&code=11394",
+      "ShowSyllabus.jsp?snum=368249&code=12036",
+      "ShowSyllabus.jsp?snum=368249&code=11944"
     ]
   },
   {
@@ -5882,7 +5912,9 @@
     "language": "",
     "notes": "機械三甲乙合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3003129",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368272&code=12283"
+    ]
   },
   {
     "code": "3003133",
@@ -5944,7 +5976,9 @@
     "language": "",
     "notes": "機械三甲乙合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3003133",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368274&code=24538"
+    ]
   },
   {
     "code": "3003135",
@@ -6007,7 +6041,9 @@
     "language": "",
     "notes": "機械三甲乙合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3003135",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368275&code=12310"
+    ]
   },
   {
     "code": "3004051",
@@ -6069,7 +6105,9 @@
     "language": "",
     "notes": "機械三甲乙合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3004051",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368276&code=11368"
+    ]
   },
   {
     "code": "3004052",
@@ -6257,7 +6295,9 @@
     "language": "",
     "notes": "機械三甲乙合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4404005",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368283&code=12283"
+    ]
   },
   {
     "code": "1003004",
@@ -6391,7 +6431,12 @@
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3003127",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=368286&code=12036"
+      "ShowSyllabus.jsp?snum=368286&code=12082",
+      "ShowSyllabus.jsp?snum=368286&code=11840",
+      "ShowSyllabus.jsp?snum=368286&code=12351",
+      "ShowSyllabus.jsp?snum=368286&code=12283",
+      "ShowSyllabus.jsp?snum=368286&code=12036",
+      "ShowSyllabus.jsp?snum=368286&code=11944"
     ]
   },
   {
@@ -6547,7 +6592,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3103111",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368323&code=11213"
+    ]
   },
   {
     "code": "3103012",
@@ -6784,7 +6831,9 @@
     "language": "",
     "notes": "預選限 30 人, 5 選 4 實習",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3103063",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368331&code=10661"
+    ]
   },
   {
     "code": "3103066",
@@ -7255,7 +7304,8 @@
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3103111",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=368356&code=10499"
+      "ShowSyllabus.jsp?snum=368356&code=10499",
+      "ShowSyllabus.jsp?snum=368356&code=11611"
     ]
   },
   {
@@ -7434,7 +7484,9 @@
     "language": "",
     "notes": "預選限 30 人, 5 選 4",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3103063",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368364&code=10661"
+    ]
   },
   {
     "code": "3103091",
@@ -7823,7 +7875,9 @@
     "language": "",
     "notes": "預選限 30 人, 5 選 4 實習",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3103063",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368397&code=10661"
+    ]
   },
   {
     "code": "3103091",
@@ -7880,7 +7934,9 @@
     "language": "",
     "notes": "預選限 30 人, 5 選 4 實習",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3103091",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368400&code=10505"
+    ]
   },
   {
     "code": "3103099",
@@ -7937,7 +7993,9 @@
     "language": "",
     "notes": "預選限 13 人, 5 選 4 實習",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3103099",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368401&code=11611"
+    ]
   },
   {
     "code": "1003004",
@@ -8041,7 +8099,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3203016",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368422&code=11337"
+    ]
   },
   {
     "code": "3203063",
@@ -9052,7 +9112,9 @@
     "language": "",
     "notes": "人數約七十五人 左右",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3302020",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368539&code=11711"
+    ]
   },
   {
     "code": "3303022",
@@ -9219,6 +9281,8 @@
     "notes": "人數約七十五人 左右",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3313006",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368541&code=11711",
+      "ShowSyllabus.jsp?snum=368541&code=11929",
       "ShowSyllabus.jsp?snum=368541&code=11364",
       "ShowSyllabus.jsp?snum=368541&code=11235"
     ]
@@ -9364,7 +9428,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3323016",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368562&code=11251"
+    ]
   },
   {
     "code": "3323018",
@@ -9601,7 +9667,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3403010",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368594&code=12081"
+    ]
   },
   {
     "code": "3404119",
@@ -9743,7 +9811,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3405141",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368598&code=24520"
+    ]
   },
   {
     "code": "3403002",
@@ -9800,7 +9870,9 @@
     "language": "",
     "notes": "土木三甲乙合開 / 上限 50 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3403002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368600&code=11320"
+    ]
   },
   {
     "code": "3403037",
@@ -9917,7 +9989,9 @@
     "language": "",
     "notes": "土木三甲乙合開/上限 40 人/土木 106",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3403042",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368606&code=10790"
+    ]
   },
   {
     "code": "3404025",
@@ -10327,7 +10401,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3405141",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368636&code=24520"
+    ]
   },
   {
     "code": "1003004",
@@ -10424,7 +10500,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3502014",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368670&code=10995"
+    ]
   },
   {
     "code": "3503017",
@@ -10691,7 +10769,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3512019",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368677&code=11149"
+    ]
   },
   {
     "code": "3534059",
@@ -10747,7 +10827,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3534059",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368689&code=10995"
+    ]
   },
   {
     "code": "1003004",
@@ -10974,7 +11056,9 @@
     "language": "",
     "notes": "電子大三合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3603075",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368694&code=11248"
+    ]
   },
   {
     "code": "3603090",
@@ -11953,7 +12037,9 @@
     "language": "",
     "notes": "工管三甲乙合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3713025",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368773&code=24602"
+    ]
   },
   {
     "code": "3723072",
@@ -12014,7 +12100,9 @@
     "language": "",
     "notes": "825 / 525，工管三甲乙合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3723072",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368781&code=10988"
+    ]
   },
   {
     "code": "3724012",
@@ -12076,7 +12164,9 @@
     "language": "",
     "notes": "工管三甲乙合開, 計網電腦教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3724012",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368783&code=12603"
+    ]
   },
   {
     "code": "3733005",
@@ -13104,7 +13194,14 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3900008",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368857&code=24483",
+      "ShowSyllabus.jsp?snum=368857&code=12200",
+      "ShowSyllabus.jsp?snum=368857&code=11014",
+      "ShowSyllabus.jsp?snum=368857&code=24667",
+      "ShowSyllabus.jsp?snum=368857&code=12144",
+      "ShowSyllabus.jsp?snum=368857&code=24282"
+    ]
   },
   {
     "code": "3902016",
@@ -13329,7 +13426,10 @@
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3904017",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=368860&code=11016"
+      "ShowSyllabus.jsp?snum=368860&code=12200",
+      "ShowSyllabus.jsp?snum=368860&code=11016",
+      "ShowSyllabus.jsp?snum=368860&code=11014",
+      "ShowSyllabus.jsp?snum=368860&code=12144"
     ]
   },
   {
@@ -13736,6 +13836,9 @@
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4403016",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368878&code=12684",
+      "ShowSyllabus.jsp?snum=368878&code=11020",
+      "ShowSyllabus.jsp?snum=368878&code=11321",
       "ShowSyllabus.jsp?snum=368878&code=12447"
     ]
   },
@@ -13793,7 +13896,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4403068",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368879&code=12684"
+    ]
   },
   {
     "code": "4403069",
@@ -13849,7 +13954,9 @@
     "language": "",
     "notes": "計網電腦教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4403069",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368880&code=11020"
+    ]
   },
   {
     "code": "4402064",
@@ -14297,7 +14404,10 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4503001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368905&code=10822",
+      "ShowSyllabus.jsp?snum=368905&code=11677"
+    ]
   },
   {
     "code": "4503907",
@@ -14409,7 +14519,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4503504",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368912&code=22675"
+    ]
   },
   {
     "code": "1003004",
@@ -15069,7 +15181,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5705355",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368949&code=11315"
+    ]
   },
   {
     "code": "5723005",
@@ -15646,7 +15760,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6503110",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368973&code=11066"
+    ]
   },
   {
     "code": "6503113",
@@ -15744,7 +15860,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6503302",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368975&code=11013"
+    ]
   },
   {
     "code": "6503011",
@@ -15853,7 +15971,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6503102",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368979&code=11105"
+    ]
   },
   {
     "code": "6503313",
@@ -16121,7 +16241,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A503027",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=368991&code=11785"
+    ]
   },
   {
     "code": "A503033",
@@ -16733,7 +16855,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AB03048",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369034&code=11982"
+    ]
   },
   {
     "code": "AB03062",
@@ -17202,7 +17326,9 @@
     "language": "",
     "notes": "限本系 30 人 (互動三 / 互動外生三合開)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC03519",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369069&code=24513"
+    ]
   },
   {
     "code": "AC23503",
@@ -17522,7 +17648,9 @@
     "language": "",
     "notes": "限本班生 15 人 (互動三 / 外生三合開)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AT03013",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369079&code=24513"
+    ]
   },
   {
     "code": "AT04003",
@@ -17665,7 +17793,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C003007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369084&code=22419"
+    ]
   },
   {
     "code": "C003008",
@@ -17742,7 +17872,11 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C003008",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369085&code=11840",
+      "ShowSyllabus.jsp?snum=369085&code=12351",
+      "ShowSyllabus.jsp?snum=369085&code=12684"
+    ]
   },
   {
     "code": "3004009",
@@ -18203,7 +18337,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=2B02003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369096&code=23603"
+    ]
   },
   {
     "code": "2B02006",
@@ -18774,7 +18910,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3002013",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369114&code=12729"
+    ]
   },
   {
     "code": "3002016",
@@ -18899,7 +19037,10 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3002061",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369116&code=12082",
+      "ShowSyllabus.jsp?snum=369116&code=11363"
+    ]
   },
   {
     "code": "3003009",
@@ -19365,7 +19506,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3002016",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369132&code=12082"
+    ]
   },
   {
     "code": "3002061",
@@ -20381,7 +20524,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3102083",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369167&code=11162"
+    ]
   },
   {
     "code": "3102085",
@@ -20844,7 +20989,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3102083",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369186&code=11162"
+    ]
   },
   {
     "code": "3102084",
@@ -21985,7 +22132,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3202004",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369222&code=11277"
+    ]
   },
   {
     "code": "3202011",
@@ -22271,7 +22420,9 @@
     "language": "",
     "notes": "核心三選二，請優先安排非水黑板教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3202040",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369232&code=11277"
+    ]
   },
   {
     "code": "1001002",
@@ -23000,7 +23151,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "X 一 34、二 12、二 5、三 34、四 56",
+    "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1420002",
     "syllabusLinks": []
   },
@@ -23570,7 +23721,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3313141",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369266&code=12175"
+    ]
   },
   {
     "code": "1001002",
@@ -23914,7 +24067,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3304009",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369274&code=12032"
+    ]
   },
   {
     "code": "3322009",
@@ -24374,7 +24529,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3402007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369297&code=10918"
+    ]
   },
   {
     "code": "3402008",
@@ -24708,7 +24865,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3403053",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369303&code=11320"
+    ]
   },
   {
     "code": "3403074",
@@ -25046,7 +25205,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3402007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369311&code=11097"
+    ]
   },
   {
     "code": "3402008",
@@ -25103,7 +25264,9 @@
     "language": "",
     "notes": "土木館 2F 土力實驗室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3402008",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369312&code=10918"
+    ]
   },
   {
     "code": "3402009",
@@ -25259,7 +25422,9 @@
     "language": "",
     "notes": "全英 / 限 40 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3403074",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369318&code=12081"
+    ]
   },
   {
     "code": "1001002",
@@ -25560,7 +25725,9 @@
     "language": "",
     "notes": "EMI",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3534061",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369325&code=12353"
+    ]
   },
   {
     "code": "3534065",
@@ -25788,7 +25955,9 @@
     "language": "",
     "notes": "EMI",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3514015",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369333&code=11535"
+    ]
   },
   {
     "code": "1001002",
@@ -26239,7 +26408,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3603063",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369347&code=10605"
+    ]
   },
   {
     "code": "3602050",
@@ -26750,7 +26921,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3602009",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369362&code=11391"
+    ]
   },
   {
     "code": "3602010",
@@ -27149,7 +27322,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "計網電腦教室, EMI 課程，英語授課",
+    "notes": "計網電腦教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3702037",
     "syllabusLinks": []
   },
@@ -27810,9 +27983,11 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "計網電腦教室，英語授課",
+    "notes": "計網電腦教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3702037",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369392&code=12603"
+    ]
   },
   {
     "code": "3702039",
@@ -27870,7 +28045,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3702039",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369393&code=12603"
+    ]
   },
   {
     "code": "3723034",
@@ -29024,7 +29201,8 @@
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3900008",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=369455&code=11016"
+      "ShowSyllabus.jsp?snum=369455&code=11016",
+      "ShowSyllabus.jsp?snum=369455&code=21522"
     ]
   },
   {
@@ -29081,7 +29259,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3902402",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369456&code=11014"
+    ]
   },
   {
     "code": "3903007",
@@ -29507,15 +29687,14 @@
         "name": "車輛二",
         "link": "Subj.jsp?format=-4&year=115&sem=2&code=3134",
         "code": "3134"
-      }
-    ],
-    "teacher": [
+      },
       {
-        "name": "蔣欣翰",
-        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12354",
-        "code": "12354"
+        "name": "機電二",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3140",
+        "code": "3140"
       }
     ],
+    "teacher": [],
     "time": {
       "sun": [],
       "mon": [],
@@ -29533,7 +29712,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "",
+    "notes": "徐福君老師, 車輛二與機電二合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4401090",
     "syllabusLinks": []
   },
@@ -29639,7 +29818,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4403009",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369473&code=12679"
+    ]
   },
   {
     "code": "4402094",
@@ -29705,7 +29886,10 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4402094",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369476&code=12099",
+      "ShowSyllabus.jsp?snum=369476&code=11321"
+    ]
   },
   {
     "code": "4403147",
@@ -30106,7 +30290,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "EMI 課程, 機械二甲和能源二合開",
+    "notes": "機械二甲和能源二合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4502609",
     "syllabusLinks": []
   },
@@ -30166,7 +30350,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4502807",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369487&code=11677"
+    ]
   },
   {
     "code": "4502908",
@@ -30583,7 +30769,9 @@
     "language": "",
     "notes": "A 組 - 學號尾號除 3 餘 1，01/04/07 等，僅限英文系學生修讀",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5402113",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369498&code=12565"
+    ]
   },
   {
     "code": "5402211",
@@ -30701,7 +30889,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5402209",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369501&code=11171"
+    ]
   },
   {
     "code": "5402502",
@@ -31160,7 +31350,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5702006",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369514&code=11117"
+    ]
   },
   {
     "code": "5703016",
@@ -31217,7 +31409,9 @@
     "language": "",
     "notes": "朱建州 2.5",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5703016",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369515&code=11315"
+    ]
   },
   {
     "code": "5703022",
@@ -31330,7 +31524,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "",
+    "notes": "EMI",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5701013",
     "syllabusLinks": []
   },
@@ -31795,7 +31989,9 @@
     "language": "",
     "notes": "電資二合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5903201",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369527&code=12386"
+    ]
   },
   {
     "code": "5902312",
@@ -31853,7 +32049,9 @@
     "language": "",
     "notes": "人工智慧專業領域課群",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5902312",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369533&code=12095"
+    ]
   },
   {
     "code": "5902320",
@@ -32153,7 +32351,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6502003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369541&code=11066"
+    ]
   },
   {
     "code": "6502007",
@@ -32664,7 +32864,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3002013",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369556&code=11321"
+    ]
   },
   {
     "code": "3002016",
@@ -32785,57 +32987,9 @@
     "language": "",
     "notes": "材料 B02、熱工 428",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3002061",
-    "syllabusLinks": []
-  },
-  {
-    "code": "4401090",
-    "description": {
-      "zh": "車輛工程師之職業道德與責任, 車輛工業發展簡介, 本系各實驗室及老師之專長, 實務專題等之介紹。",
-      "en": "Morality and responsibility of vehicle engineers, introduction to development of vehicular industries, introduction to laboratories and faculty of this department, introduction to special projects."
-    },
-    "id": "369560",
-    "name": {
-      "zh": "車輛專題討論",
-      "en": "Engineering  Seminar"
-    },
-    "stage": "1",
-    "credit": "1.0",
-    "hours": "2",
-    "courseType": "▲",
-    "class": [
-      {
-        "name": "機電二",
-        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3140",
-        "code": "3140"
-      }
-    ],
-    "teacher": [
-      {
-        "name": "蔣欣翰",
-        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12354",
-        "code": "12354"
-      }
-    ],
-    "time": {
-      "sun": [],
-      "mon": [],
-      "tue": [
-        "7",
-        "8"
-      ],
-      "wed": [],
-      "thu": [],
-      "fri": [],
-      "sat": []
-    },
-    "classroom": [],
-    "people": "0",
-    "peopleWithdraw": "0",
-    "ta": [],
-    "language": "",
-    "notes": "",
-    "courseDescriptionLink": "Curr.jsp?format=-2&code=4401090",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369558&code=11944"
+    ]
   },
   {
     "code": "4502503",
@@ -33292,7 +33446,9 @@
     "language": "",
     "notes": "資工二和電資二合開, 六教 327,(電機必修, 其餘組選修)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3102097",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369584&code=12386"
+    ]
   },
   {
     "code": "3602005",
@@ -34567,7 +34723,9 @@
     "language": "",
     "notes": "全英語；先鋒教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AB02016",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369634&code=12342"
+    ]
   },
   {
     "code": "AB02027",
@@ -35835,7 +35993,13 @@
       ],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "綜科328",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=185",
+        "code": "185"
+      }
+    ],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -36018,7 +36182,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C002011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369687&code=12310"
+    ]
   },
   {
     "code": "C002012",
@@ -36236,7 +36402,11 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=B203006",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369693&code=11840",
+      "ShowSyllabus.jsp?snum=369693&code=11929",
+      "ShowSyllabus.jsp?snum=369693&code=11944"
+    ]
   },
   {
     "code": "B203007",
@@ -36288,7 +36458,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=B203007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369694&code=23533"
+    ]
   },
   {
     "code": "B203008",
@@ -36401,7 +36573,9 @@
     "language": "",
     "notes": "一般教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=B203009",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369696&code=11929"
+    ]
   },
   {
     "code": "B203022",
@@ -37461,7 +37635,9 @@
     "language": "",
     "notes": "限專科部學生修習",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=2A00002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369736&code=24110"
+    ]
   },
   {
     "code": "2A00007",
@@ -37562,7 +37738,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=2A00010",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369738&code=24390"
+    ]
   },
   {
     "code": "2A00011",
@@ -37665,7 +37843,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=2A00015",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369740&code=23795"
+    ]
   },
   {
     "code": "2A10002",
@@ -37915,7 +38095,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=2B01002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369745&code=24242"
+    ]
   },
   {
     "code": "2B01004",
@@ -38129,7 +38311,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=2B01010",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369749&code=24116"
+    ]
   },
   {
     "code": "2B01012",
@@ -38466,7 +38650,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401041",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369758&code=24604"
+    ]
   },
   {
     "code": "1401044",
@@ -38517,7 +38703,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401044",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369759&code=11066"
+    ]
   },
   {
     "code": "3001011",
@@ -38939,7 +39127,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369772&code=11145"
+    ]
   },
   {
     "code": "1401041",
@@ -39097,7 +39287,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3001011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369775&code=11299"
+    ]
   },
   {
     "code": "3001015",
@@ -39225,7 +39417,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3001024",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369777&code=11394"
+    ]
   },
   {
     "code": "1001002",
@@ -39622,7 +39816,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "英文授課",
+    "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3101100",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=369790&code=12205"
@@ -39964,7 +40158,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401039",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369800&code=11787"
+    ]
   },
   {
     "code": "1401041",
@@ -40016,7 +40212,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401041",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369801&code=11105"
+    ]
   },
   {
     "code": "1401043",
@@ -40067,7 +40265,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401043",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369802&code=11105"
+    ]
   },
   {
     "code": "3101100",
@@ -40359,7 +40559,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1404007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369810&code=23487"
+    ]
   },
   {
     "code": "1420001",
@@ -40508,7 +40710,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401041",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369814&code=12247"
+    ]
   },
   {
     "code": "1401043",
@@ -40559,7 +40763,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401043",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369815&code=12247"
+    ]
   },
   {
     "code": "3101100",
@@ -40857,7 +41063,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1404007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369823&code=23073"
+    ]
   },
   {
     "code": "1420001",
@@ -40953,7 +41161,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369826&code=12287"
+    ]
   },
   {
     "code": "3201001",
@@ -41126,7 +41336,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3202033",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369829&code=11357"
+    ]
   },
   {
     "code": "1400105",
@@ -41470,7 +41682,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "五 56 不行",
+    "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1420001",
     "syllabusLinks": []
   },
@@ -42100,7 +42312,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369860&code=20447"
+    ]
   },
   {
     "code": "3201001",
@@ -42617,7 +42831,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369877&code=11424"
+    ]
   },
   {
     "code": "1401041",
@@ -43125,7 +43341,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1404007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369889&code=24560"
+    ]
   },
   {
     "code": "1420001",
@@ -43724,7 +43942,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1404007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369906&code=23487"
+    ]
   },
   {
     "code": "1420001",
@@ -43821,7 +44041,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401036",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369909&code=11787"
+    ]
   },
   {
     "code": "1401041",
@@ -43925,7 +44147,9 @@
     "language": "",
     "notes": "70 人以上教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3401004",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369911&code=10790"
+    ]
   },
   {
     "code": "3401110",
@@ -44386,7 +44610,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401036",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369923&code=24679"
+    ]
   },
   {
     "code": "1401041",
@@ -44541,7 +44767,9 @@
     "language": "",
     "notes": "計網電腦教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3401110",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369926&code=10918"
+    ]
   },
   {
     "code": "1400105",
@@ -44826,7 +45054,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369937&code=20447"
+    ]
   },
   {
     "code": "3501008",
@@ -45292,7 +45522,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1404007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369949&code=23073"
+    ]
   },
   {
     "code": "1420001",
@@ -45388,7 +45620,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369952&code=11175"
+    ]
   },
   {
     "code": "1401041",
@@ -45440,7 +45674,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401041",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369953&code=10939"
+    ]
   },
   {
     "code": "1401043",
@@ -45491,7 +45727,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401043",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369954&code=10939"
+    ]
   },
   {
     "code": "3601006",
@@ -45948,7 +46186,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369968&code=24588"
+    ]
   },
   {
     "code": "1401041",
@@ -46000,7 +46240,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401041",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369969&code=12147"
+    ]
   },
   {
     "code": "1401043",
@@ -46051,7 +46293,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401043",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369970&code=12147"
+    ]
   },
   {
     "code": "3601006",
@@ -46673,7 +46917,9 @@
     "language": "",
     "notes": "計網電腦教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3721011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369988&code=11552"
+    ]
   },
   {
     "code": "3703060",
@@ -47034,7 +47280,9 @@
     "language": "",
     "notes": "EMI",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369996&code=22363"
+    ]
   },
   {
     "code": "3702010",
@@ -47953,7 +48201,9 @@
     "language": "",
     "notes": "使用 301 電腦教室及攝影棚",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3801080",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370017&code=22127"
+    ]
   },
   {
     "code": "3802013",
@@ -48124,7 +48374,9 @@
     "language": "",
     "notes": "產品組",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3831008",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370025&code=22043"
+    ]
   },
   {
     "code": "1001002",
@@ -48643,7 +48895,9 @@
     "language": "",
     "notes": "建築一和創意一合開 (限主修建築系選課)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3902403",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370043&code=12200"
+    ]
   },
   {
     "code": "1001002",
@@ -48879,7 +49133,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370051&code=12287"
+    ]
   },
   {
     "code": "1401044",
@@ -49153,13 +49409,7 @@
         "code": "3714"
       }
     ],
-    "teacher": [
-      {
-        "name": "劉丁吉",
-        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24540",
-        "code": "24540"
-      }
-    ],
+    "teacher": [],
     "time": {
       "sun": [],
       "mon": [
@@ -49178,7 +49428,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "",
+    "notes": "徐福君老師",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4402019",
     "syllabusLinks": []
   },
@@ -49629,7 +49879,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4501802",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370069&code=12561"
+    ]
   },
   {
     "code": "4501110",
@@ -49744,7 +49996,9 @@
     "language": "",
     "notes": "計網電腦教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4501115",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370071&code=12561"
+    ]
   },
   {
     "code": "4501603",
@@ -50463,7 +50717,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5701002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370093&code=11315"
+    ]
   },
   {
     "code": "5701004",
@@ -50514,7 +50770,9 @@
     "language": "",
     "notes": "哈佛",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5701004",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370094&code=11073"
+    ]
   },
   {
     "code": "5701006",
@@ -50915,7 +51173,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370104&code=24588"
+    ]
   },
   {
     "code": "5901201",
@@ -51133,7 +51393,9 @@
     "language": "",
     "notes": "需修習始可畢業",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1400105",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370109&code=22914"
+    ]
   },
   {
     "code": "1001002",
@@ -51273,7 +51535,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1404007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370113&code=24559"
+    ]
   },
   {
     "code": "1401032",
@@ -51428,7 +51692,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401045",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370118&code=12630"
+    ]
   },
   {
     "code": "6501003",
@@ -51529,7 +51795,9 @@
     "language": "",
     "notes": "需修習始可畢業",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1400105",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370120&code=22914"
+    ]
   },
   {
     "code": "6501007",
@@ -51723,7 +51991,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1404007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370125&code=23487"
+    ]
   },
   {
     "code": "1420001",
@@ -51819,7 +52089,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370128&code=11145"
+    ]
   },
   {
     "code": "1401041",
@@ -51972,7 +52244,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3001011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370131&code=11944"
+    ]
   },
   {
     "code": "3001015",
@@ -52335,7 +52609,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1404007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370145&code=24559"
+    ]
   },
   {
     "code": "1420002",
@@ -52431,7 +52707,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370148&code=11145"
+    ]
   },
   {
     "code": "1401041",
@@ -52483,7 +52761,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401041",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370149&code=11179"
+    ]
   },
   {
     "code": "1401043",
@@ -52534,7 +52814,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401043",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370150&code=11179"
+    ]
   },
   {
     "code": "3603054",
@@ -52649,7 +52931,9 @@
     "language": "",
     "notes": "資工一和電資一合開, 六教 327 (資工必修, 其餘組選修)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5901210",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370152&code=11247"
+    ]
   },
   {
     "code": "1400105",
@@ -52884,7 +53168,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1404007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370160&code=24559"
+    ]
   },
   {
     "code": "1420001",
@@ -53345,7 +53631,9 @@
     "language": "",
     "notes": "EMI；選材資系 (材料) 必修，餘 3 系選修",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3301022",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370170&code=12175"
+    ]
   },
   {
     "code": "3321008",
@@ -54191,7 +54479,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A501005",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370205&code=11222"
+    ]
   },
   {
     "code": "A501008",
@@ -54297,7 +54587,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A501014",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370207&code=11222"
+    ]
   },
   {
     "code": "A501015",
@@ -54735,7 +55027,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370223&code=11175"
+    ]
   },
   {
     "code": "AB01010",
@@ -54849,7 +55143,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AB01023",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370225&code=11982"
+    ]
   },
   {
     "code": "AB01024",
@@ -54965,7 +55261,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AB03001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370227&code=12677"
+    ]
   },
   {
     "code": "1001002",
@@ -55105,7 +55403,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1404007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370234&code=23073"
+    ]
   },
   {
     "code": "1420001",
@@ -56020,7 +56320,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401036",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370262&code=11787"
+    ]
   },
   {
     "code": "1401045",
@@ -56123,7 +56425,9 @@
     "language": "",
     "notes": "計網電腦教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C001013",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370264&code=12310"
+    ]
   },
   {
     "code": "C001009",
@@ -56418,7 +56722,9 @@
     "language": "",
     "notes": "丁組及己組 (指導教授為丁組)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105217",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370275&code=12083"
+    ]
   },
   {
     "code": "3105218",
@@ -56998,7 +57304,9 @@
     "language": "",
     "notes": "乙組",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3605005",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370353&code=11248"
+    ]
   },
   {
     "code": "3605006",
@@ -57151,7 +57459,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3605060",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370360&code=10605"
+    ]
   },
   {
     "code": "3625010",
@@ -57496,7 +57806,9 @@
     "language": "",
     "notes": "限 35 人, 電子所、創新半導體和電資外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3645039",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370467&code=11391"
+    ]
   },
   {
     "code": "3735015",
@@ -57924,7 +58236,9 @@
     "language": "",
     "notes": "工管所和 IMBA 合開 (預)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3715001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370483&code=12603"
+    ]
   },
   {
     "code": "3725021",
@@ -57980,7 +58294,9 @@
     "language": "",
     "notes": "825",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3725021",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370497&code=10988"
+    ]
   },
   {
     "code": "3725022",
@@ -58212,7 +58528,9 @@
     "language": "",
     "notes": "丙組必修",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4005145",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370509&code=11394"
+    ]
   },
   {
     "code": "4005926",
@@ -58706,7 +59024,9 @@
     "language": "",
     "notes": "機電、外生專班合開；排三 ABC",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4005142",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370549&code=23140"
+    ]
   },
   {
     "code": "4005143",
@@ -58977,7 +59297,9 @@
     "language": "",
     "notes": "製科、機電、自動化所合開；製科◎；限 20 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4007003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370565&code=11826"
+    ]
   },
   {
     "code": "5605065",
@@ -59242,7 +59564,9 @@
     "language": "",
     "notes": "機電、製科合開；製科◎",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5606001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370581&code=12283"
+    ]
   },
   {
     "code": "4206999",
@@ -59552,7 +59876,9 @@
     "language": "",
     "notes": "全英授課 / 土木 205",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4205039",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370604&code=12598"
+    ]
   },
   {
     "code": "4205082",
@@ -59888,7 +60214,9 @@
     "language": "",
     "notes": "請排先鋒大樓教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4215008",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370641&code=11125"
+    ]
   },
   {
     "code": "4216001",
@@ -60059,7 +60387,9 @@
     "language": "",
     "notes": "土木 205",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4226008",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370648&code=11097"
+    ]
   },
   {
     "code": "4235012",
@@ -60116,7 +60446,9 @@
     "language": "",
     "notes": "土木 308",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4235012",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370652&code=10918"
+    ]
   },
   {
     "code": "4235013",
@@ -60720,7 +61052,9 @@
     "language": "",
     "notes": "車輛所和機電博含外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4406122",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370717&code=11020"
+    ]
   },
   {
     "code": "4406156",
@@ -60882,7 +61216,9 @@
     "language": "",
     "notes": "碩博合開 (碩班)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4505003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370736&code=11677"
+    ]
   },
   {
     "code": "4505207",
@@ -61165,7 +61501,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4506202",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370758&code=24509"
+    ]
   },
   {
     "code": "4906001",
@@ -61375,7 +61713,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4906250",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370772&code=11040"
+    ]
   },
   {
     "code": "4906409",
@@ -61937,7 +62277,9 @@
     "language": "",
     "notes": "一甲",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5105001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370797&code=10995"
+    ]
   },
   {
     "code": "5105002",
@@ -62092,7 +62434,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5105007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370800&code=12353"
+    ]
   },
   {
     "code": "5105040",
@@ -62537,7 +62881,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5211109",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370835&code=12200"
+    ]
   },
   {
     "code": "5221104",
@@ -62603,7 +62949,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5221104",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370836&code=12144"
+    ]
   },
   {
     "code": "5231411",
@@ -62934,7 +63282,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5415305",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370913&code=12233"
+    ]
   },
   {
     "code": "5605001",
@@ -63198,7 +63548,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4007006",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370933&code=11363"
+    ]
   },
   {
     "code": "4007010",
@@ -63260,7 +63612,9 @@
     "language": "",
     "notes": "機電、製科所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4007010",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370934&code=11299"
+    ]
   },
   {
     "code": "5605027",
@@ -63322,7 +63676,9 @@
     "language": "",
     "notes": "機電、製科所合開；製科◎",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5605027",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370941&code=11368"
+    ]
   },
   {
     "code": "5605092",
@@ -63860,7 +64216,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5705304",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370985&code=11073"
+    ]
   },
   {
     "code": "5705359",
@@ -63917,7 +64275,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5705359",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370986&code=11315"
+    ]
   },
   {
     "code": "5705405",
@@ -63979,7 +64339,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5705405",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370987&code=11117"
+    ]
   },
   {
     "code": "5705447",
@@ -64263,7 +64625,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5806046",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371031&code=22749"
+    ]
   },
   {
     "code": "5815005",
@@ -64473,7 +64837,9 @@
     "language": "",
     "notes": "資工四和資工所合開，兼任",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5905108",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371137&code=24381"
+    ]
   },
   {
     "code": "5905115",
@@ -64888,7 +65254,9 @@
     "language": "",
     "notes": "資工所、創新資安和電資外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5905210",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371194&code=12385"
+    ]
   },
   {
     "code": "5905212",
@@ -65005,7 +65373,9 @@
     "language": "",
     "notes": "綜合科館第三演講廳",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6006003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371199&code=11110"
+    ]
   },
   {
     "code": "6006005",
@@ -65060,7 +65430,10 @@
     "language": "",
     "notes": "綜合科館第三演講廳",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6006005",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371200&code=11725",
+      "ShowSyllabus.jsp?snum=371200&code=11110"
+    ]
   },
   {
     "code": "6007001",
@@ -65310,7 +65683,9 @@
     "language": "",
     "notes": "上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6030020",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371234&code=12492"
+    ]
   },
   {
     "code": "6105001",
@@ -65401,7 +65776,9 @@
     "language": "",
     "notes": "綜二演講廳",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6105002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371237&code=11127"
+    ]
   },
   {
     "code": "4005131",
@@ -65692,7 +66069,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6105085",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371272&code=11127"
+    ]
   },
   {
     "code": "6105092",
@@ -65796,7 +66175,9 @@
     "language": "",
     "notes": "教室：綜三演講廳",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6506003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371283&code=11369"
+    ]
   },
   {
     "code": "6505005",
@@ -65853,7 +66234,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6505005",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371286&code=11012"
+    ]
   },
   {
     "code": "6505040",
@@ -66012,7 +66395,9 @@
     "language": "",
     "notes": "大研合開。",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6505053",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371310&code=12247"
+    ]
   },
   {
     "code": "6505092",
@@ -66193,7 +66578,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6505134",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371327&code=11013"
+    ]
   },
   {
     "code": "6505135",
@@ -66250,7 +66637,9 @@
     "language": "",
     "notes": "大研合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6505135",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371328&code=11369"
+    ]
   },
   {
     "code": "6505156",
@@ -66374,7 +66763,9 @@
     "language": "",
     "notes": "光電四、光電所、電資外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6505163",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371340&code=12630"
+    ]
   },
   {
     "code": "6805037",
@@ -66552,7 +66943,9 @@
     "language": "",
     "notes": "上限 12 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6805070",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371360&code=11277"
+    ]
   },
   {
     "code": "6805075",
@@ -66791,7 +67184,9 @@
     "language": "",
     "notes": "網路預選限 80 人；化工所生化所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6805064",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371371&code=11357"
+    ]
   },
   {
     "code": "7305013",
@@ -67080,7 +67475,9 @@
     "language": "",
     "notes": "限碩一修習",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=7805004",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371420&code=11711"
+    ]
   },
   {
     "code": "7815101",
@@ -67451,7 +67848,9 @@
     "language": "",
     "notes": "EMI, 材資四甲、材料所和創新半導體合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=7815191",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371459&code=11929"
+    ]
   },
   {
     "code": "7905011",
@@ -67501,7 +67900,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=7905011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371467&code=11251"
+    ]
   },
   {
     "code": "7925103",
@@ -67715,7 +68116,10 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405012",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371562&code=11931",
+      "ShowSyllabus.jsp?snum=371562&code=11928"
+    ]
   },
   {
     "code": "A405112",
@@ -67772,7 +68176,9 @@
     "language": "",
     "notes": "日職智財所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405112",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371568&code=11931"
+    ]
   },
   {
     "code": "A405122",
@@ -67829,7 +68235,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405122",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371571&code=11931"
+    ]
   },
   {
     "code": "A405153",
@@ -67941,7 +68349,9 @@
     "language": "",
     "notes": "日職智財所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405181",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371582&code=11928"
+    ]
   },
   {
     "code": "A405189",
@@ -68054,7 +68464,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405190",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371586&code=11609"
+    ]
   },
   {
     "code": "A405196",
@@ -68165,7 +68577,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405204",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371589&code=11928"
+    ]
   },
   {
     "code": "A505204",
@@ -68397,7 +68811,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A505220",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371611&code=11222"
+    ]
   },
   {
     "code": "A505221",
@@ -68511,7 +68927,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AB05003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371613&code=11403"
+    ]
   },
   {
     "code": "AB05112",
@@ -68668,7 +69086,9 @@
     "language": "",
     "notes": "先鋒教室；；資財四甲和資財所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AB05117",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371644&code=12342"
+    ]
   },
   {
     "code": "AB05122",
@@ -68833,7 +69253,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AB05129",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371649&code=12677"
+    ]
   },
   {
     "code": "AC05005",
@@ -68894,7 +69316,9 @@
     "language": "",
     "notes": "一般教室, 限本班生 31 人修 (未開放非本班生及交換生選課",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC05005",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371655&code=11494"
+    ]
   },
   {
     "code": "AC05011",
@@ -69339,7 +69763,9 @@
     "language": "",
     "notes": "新老師 EMI 億光 405 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AY15002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371719&code=12500"
+    ]
   },
   {
     "code": "AY25003",
@@ -69390,7 +69816,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AY25003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371720&code=24521"
+    ]
   },
   {
     "code": "AY05002",
@@ -69604,7 +70032,9 @@
     "language": "",
     "notes": "億光 405 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AY15015",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371727&code=12500"
+    ]
   },
   {
     "code": "AY15022",
@@ -69761,7 +70191,9 @@
     "language": "",
     "notes": "新老師 EMI 億光 405 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AY25007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371732&code=12500"
+    ]
   },
   {
     "code": "AY25008",
@@ -69812,7 +70244,9 @@
     "language": "",
     "notes": "億光 405 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AY25008",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371733&code=12500"
+    ]
   },
   {
     "code": "C025001",
@@ -70202,7 +70636,9 @@
     "language": "",
     "notes": "創新 AI、創新資安和智慧鐵道合開；計網電腦教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5905187",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371775&code=12528"
+    ]
   },
   {
     "code": "C735005",
@@ -70253,7 +70689,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C735005",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371781&code=11394"
+    ]
   },
   {
     "code": "C755001",
@@ -71035,7 +71473,8 @@
     "notes": "★設計博核心選修",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=8517028",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=371871&code=11393"
+      "ShowSyllabus.jsp?snum=371871&code=11393",
+      "ShowSyllabus.jsp?snum=371871&code=12432"
     ]
   },
   {
@@ -71262,7 +71701,9 @@
     "language": "",
     "notes": "化工所 EOMP 合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=7305049",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371889&code=10786"
+    ]
   },
   {
     "code": "7815141",
@@ -71617,7 +72058,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5902314",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371988&code=12386"
+    ]
   },
   {
     "code": "5903320",
@@ -72112,7 +72555,9 @@
     "language": "",
     "notes": "電機所和電資外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3106007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372949&code=11342"
+    ]
   },
   {
     "code": "4505404",
@@ -72169,7 +72614,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4505404",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372953&code=10822"
+    ]
   },
   {
     "code": "3313134",
@@ -72221,7 +72668,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3313134",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372955&code=12175"
+    ]
   },
   {
     "code": "3313168",
@@ -72388,7 +72837,9 @@
     "language": "",
     "notes": "材資四甲和材料所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3314191",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372960&code=11929"
+    ]
   },
   {
     "code": "3314134",
@@ -72505,7 +72956,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3314113",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372964&code=24720"
+    ]
   },
   {
     "code": "7805005",
@@ -72618,7 +73071,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5904302",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372971&code=11247"
+    ]
   },
   {
     "code": "5925105",
@@ -72914,7 +73369,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405213",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372978&code=11931"
+    ]
   },
   {
     "code": "A405113",
@@ -73027,7 +73484,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405194",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372980&code=11609"
+    ]
   },
   {
     "code": "A405001",
@@ -73084,7 +73543,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372981&code=11609"
+    ]
   },
   {
     "code": "AW00001",
@@ -74116,7 +74577,9 @@
     "language": "",
     "notes": "博士生",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5107001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373021&code=12353"
+    ]
   },
   {
     "code": "5107002",
@@ -75176,7 +75639,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=7905010",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373046&code=11251"
+    ]
   },
   {
     "code": "7905009",
@@ -76270,7 +76735,9 @@
     "language": "",
     "notes": "碩博班英文門檻",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3104107",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373071&code=22396"
+    ]
   },
   {
     "code": "3201018",
@@ -76451,7 +76918,9 @@
     "language": "",
     "notes": "化工所和創新半導體合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=7305082",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373080&code=10786"
+    ]
   },
   {
     "code": "AW00001",
@@ -76620,7 +77089,9 @@
     "language": "",
     "notes": "機械三甲乙合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3003102",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373086&code=12351"
+    ]
   },
   {
     "code": "4005097",
@@ -76671,7 +77142,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4005097",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373087&code=11394"
+    ]
   },
   {
     "code": "5605080",
@@ -76726,7 +77199,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5605080",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373091&code=11840"
+    ]
   },
   {
     "code": "5605060",
@@ -76962,7 +77437,8 @@
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4906406",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=373100&code=10922"
+      "ShowSyllabus.jsp?snum=373100&code=10922",
+      "ShowSyllabus.jsp?snum=373100&code=11040"
     ]
   },
   {
@@ -77183,7 +77659,9 @@
     "language": "",
     "notes": "EMI, 材料所. 半導體碩班和 EOMP 合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=7815171",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373115&code=11929"
+    ]
   },
   {
     "code": "6105098",
@@ -77526,7 +78004,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5402105",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373123&code=11538"
+    ]
   },
   {
     "code": "5402211",
@@ -77638,7 +78118,9 @@
     "language": "",
     "notes": "C 組 - 學號尾號 3 的倍數，03/06/09 等，僅限英文系學生修",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5402211",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373125&code=24516"
+    ]
   },
   {
     "code": "5402113",
@@ -77927,7 +78409,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5403116",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373130&code=12233"
+    ]
   },
   {
     "code": "5403218",
@@ -78153,7 +78637,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5403221",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373135&code=11171"
+    ]
   },
   {
     "code": "5415311",
@@ -78423,7 +78909,9 @@
     "language": "",
     "notes": "建都所和設計博班合開, EMI",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5201439",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373146&code=12144"
+    ]
   },
   {
     "code": "3903481",
@@ -78586,7 +79074,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3903451",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373155&code=21522"
+    ]
   },
   {
     "code": "3908497",
@@ -78643,7 +79133,9 @@
     "language": "",
     "notes": "建築四和建都所合開, EMI",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3908497",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373157&code=12200"
+    ]
   },
   {
     "code": "5211427",
@@ -78762,7 +79254,9 @@
     "language": "",
     "notes": "建築四和建都所合開, EMI",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5211443",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373163&code=12200"
+    ]
   },
   {
     "code": "C300008",
@@ -78921,7 +79415,9 @@
     "language": "",
     "notes": "B 組 - 學號尾號除 3 餘 2，02/05/08 等，僅限英文系學生修讀",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5401210",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373168&code=11538"
+    ]
   },
   {
     "code": "5401210",
@@ -79364,7 +79860,9 @@
     "language": "",
     "notes": "上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6015029",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373177&code=11725"
+    ]
   },
   {
     "code": "6017030",
@@ -79415,7 +79913,9 @@
     "language": "",
     "notes": "上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6017030",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373178&code=11110"
+    ]
   },
   {
     "code": "A505222",
@@ -79466,7 +79966,9 @@
     "language": "",
     "notes": "共科 9 樓工藝教室；上限 10 人；密集授課",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A505222",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373180&code=11785"
+    ]
   },
   {
     "code": "A502252",
@@ -79691,7 +80193,9 @@
     "language": "",
     "notes": "電機所和創新 AI 合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105090",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373185&code=12528"
+    ]
   },
   {
     "code": "9806001",
@@ -80185,7 +80689,9 @@
     "language": "",
     "notes": "互動所 (含外生) 和設計博合開, PBL 教室 (40 人)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC06218",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373202&code=11494"
+    ]
   },
   {
     "code": "AC06211",
@@ -80245,7 +80751,9 @@
     "language": "",
     "notes": "互動所 (含外生) 和設計博合開, PBL 教室 (40 人)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC06211",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373203&code=11494"
+    ]
   },
   {
     "code": "1404007",
@@ -80557,7 +81065,9 @@
     "language": "",
     "notes": "限外國學生",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401036",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373213&code=23414"
+    ]
   },
   {
     "code": "1401036",
@@ -81104,7 +81614,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3903458",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373227&code=11014"
+    ]
   },
   {
     "code": "1420001",
@@ -81976,7 +82488,9 @@
     "language": "",
     "notes": "土木三甲乙合開/全英/上限 40 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3405146",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373247&code=12598"
+    ]
   },
   {
     "code": "3403108",
@@ -82343,7 +82857,9 @@
     "language": "",
     "notes": "預選限 50 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3113602",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373259&code=12083"
+    ]
   },
   {
     "code": "3105189",
@@ -82851,7 +83367,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3314107",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373293&code=12032"
+    ]
   },
   {
     "code": "B301005",
@@ -83306,7 +83824,9 @@
     "language": "",
     "notes": "家室組，設計館 B1 金工廠",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3802013",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373307&code=12434"
+    ]
   },
   {
     "code": "2B02023",
@@ -83577,7 +84097,9 @@
     "language": "",
     "notes": "科研 823",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AB03057",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373323&code=10662"
+    ]
   },
   {
     "code": "AB03068",
@@ -83633,7 +84155,9 @@
     "language": "",
     "notes": "先鋒教室；資財四甲和資財所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AB03068",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373324&code=12342"
+    ]
   },
   {
     "code": "AB04039",
@@ -83798,7 +84322,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AB05106",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373330&code=12342"
+    ]
   },
   {
     "code": "AB03071",
@@ -84537,7 +85063,9 @@
     "language": "",
     "notes": "製科所. 機械外生和機電博含外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5605105",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373347&code=12729"
+    ]
   },
   {
     "code": "3604171",
@@ -84837,7 +85365,9 @@
     "language": "",
     "notes": "電子大三合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3603096",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373364&code=24470"
+    ]
   },
   {
     "code": "3604050",
@@ -85665,7 +86195,9 @@
     "language": "",
     "notes": "光電所和電資外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6505148",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373395&code=12147"
+    ]
   },
   {
     "code": "6505038",
@@ -85721,7 +86253,9 @@
     "language": "",
     "notes": "光電四、光電所、電資外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6505038",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373396&code=11179"
+    ]
   },
   {
     "code": "6505044",
@@ -85899,6 +86433,7 @@
     "notes": "網路預選限 10 人生化所和化工所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6805077",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373410&code=11357",
       "ShowSyllabus.jsp?snum=373410&code=11975"
     ]
   },
@@ -86012,7 +86547,9 @@
     "language": "",
     "notes": "大研合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3204026",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373413&code=11337"
+    ]
   },
   {
     "code": "3405114",
@@ -86165,7 +86702,9 @@
     "language": "",
     "notes": "大研合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3204026",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373416&code=11337"
+    ]
   },
   {
     "code": "5107015",
@@ -86284,7 +86823,9 @@
     "language": "",
     "notes": "車輛三和半導體三合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4404001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373422&code=12684"
+    ]
   },
   {
     "code": "5105067",
@@ -86642,7 +87183,9 @@
     "language": "",
     "notes": "IMBA 和工管所、資財所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=9805138",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373434&code=21251"
+    ]
   },
   {
     "code": "3737006",
@@ -86816,7 +87359,9 @@
     "language": "",
     "notes": "825，工管所、IMBA 和管理博合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3737003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373437&code=10821"
+    ]
   },
   {
     "code": "AB05121",
@@ -87058,7 +87603,9 @@
     "language": "",
     "notes": "資工所和創新資安合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5905207",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373446&code=12385"
+    ]
   },
   {
     "code": "3105199",
@@ -87177,7 +87724,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3323161",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373450&code=12032"
+    ]
   },
   {
     "code": "3323173",
@@ -87229,7 +87778,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3323173",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373451&code=12032"
+    ]
   },
   {
     "code": "7815189",
@@ -87388,7 +87939,9 @@
     "language": "",
     "notes": "碩博合開 (博班)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4505003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373456&code=11677"
+    ]
   },
   {
     "code": "3403107",
@@ -87551,7 +88104,9 @@
     "language": "",
     "notes": "車輛二和機電二合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4402013",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373462&code=11321"
+    ]
   },
   {
     "code": "5605009",
@@ -87732,7 +88287,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3534049",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373478&code=10714"
+    ]
   },
   {
     "code": "5105008",
@@ -87789,7 +88346,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5105008",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373479&code=10714"
+    ]
   },
   {
     "code": "5105220",
@@ -88073,7 +88632,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3523005",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373508&code=12353"
+    ]
   },
   {
     "code": "3533229",
@@ -88470,7 +89031,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105019",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373517&code=10585"
+    ]
   },
   {
     "code": "5705518",
@@ -88914,7 +89477,9 @@
     "language": "",
     "notes": "大研合開、英語授課。",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6504600",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373567&code=12630"
+    ]
   },
   {
     "code": "6504601",
@@ -89562,7 +90127,9 @@
     "language": "",
     "notes": "不列入畢業學分",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1102011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373583&code=12599"
+    ]
   },
   {
     "code": "1102011",
@@ -89940,7 +90507,9 @@
     "language": "",
     "notes": "僅限英文系學生修讀，限 27 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=14E1034",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373591&code=24516"
+    ]
   },
   {
     "code": "14E3103",
@@ -92128,7 +92697,9 @@
     "language": "",
     "notes": "中級",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=14E2079",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373636&code=11538"
+    ]
   },
   {
     "code": "14E2085",
@@ -92328,7 +92899,9 @@
     "language": "",
     "notes": "高級",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=14E3103",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373640&code=12565"
+    ]
   },
   {
     "code": "14E1026",
@@ -92578,7 +93151,9 @@
     "language": "",
     "notes": "中級",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=14E2079",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373645&code=11538"
+    ]
   },
   {
     "code": "14E2085",
@@ -93528,7 +94103,9 @@
     "language": "",
     "notes": "初級",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=14E1032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373664&code=23854"
+    ]
   },
   {
     "code": "14E2079",
@@ -93628,7 +94205,9 @@
     "language": "",
     "notes": "中級",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=14E2083",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373666&code=22285"
+    ]
   },
   {
     "code": "14E2085",
@@ -93828,7 +94407,9 @@
     "language": "",
     "notes": "初級",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=14E1032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373670&code=23854"
+    ]
   },
   {
     "code": "14E2083",
@@ -94078,7 +94659,9 @@
     "language": "",
     "notes": "高級",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=14E3109",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373675&code=12233"
+    ]
   },
   {
     "code": "14E3103",
@@ -94178,7 +94761,9 @@
     "language": "",
     "notes": "新制多益",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1400520",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373677&code=22285"
+    ]
   },
   {
     "code": "1400520",
@@ -94228,7 +94813,9 @@
     "language": "",
     "notes": "新制全民英檢",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1400520",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373681&code=22285"
+    ]
   },
   {
     "code": "1400520",
@@ -94328,7 +94915,9 @@
     "language": "",
     "notes": "新制多益",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1400522",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373685&code=24517"
+    ]
   },
   {
     "code": "1400521",
@@ -94478,7 +95067,9 @@
     "language": "",
     "notes": "新制多益",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1400522",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373688&code=24517"
+    ]
   },
   {
     "code": "1400521",
@@ -94528,7 +95119,9 @@
     "language": "",
     "notes": "新制多益",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1400521",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373689&code=24517"
+    ]
   },
   {
     "code": "4005149",
@@ -94739,7 +95332,9 @@
     "language": "",
     "notes": "高級",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=14E0306",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373697&code=11679"
+    ]
   },
   {
     "code": "1400523",
@@ -95996,7 +96591,9 @@
     "language": "",
     "notes": "桌球 C",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1001002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373725&code=10627"
+    ]
   },
   {
     "code": "1001002",
@@ -97696,7 +98293,9 @@
     "language": "",
     "notes": "桌球 G",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1001002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373759&code=10627"
+    ]
   },
   {
     "code": "1001002",
@@ -97996,7 +98595,9 @@
     "language": "",
     "notes": "桌球 H",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1001002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373765&code=10627"
+    ]
   },
   {
     "code": "1001002",
@@ -99196,7 +99797,9 @@
     "language": "",
     "notes": "桌球 K",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1001002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373789&code=10627"
+    ]
   },
   {
     "code": "1001002",
@@ -99496,7 +100099,9 @@
     "language": "",
     "notes": "桌球 L",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1001002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373796&code=10627"
+    ]
   },
   {
     "code": "1001002",
@@ -100411,7 +101016,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=9100143",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373880&code=23437"
+    ]
   },
   {
     "code": "9100128",
@@ -100624,7 +101231,9 @@
     "language": "",
     "notes": "人文與藝術向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1412018",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373885&code=24689"
+    ]
   },
   {
     "code": "1412013",
@@ -100924,7 +101533,9 @@
     "language": "",
     "notes": "創新與創業向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1418021",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373891&code=11928"
+    ]
   },
   {
     "code": "1418003",
@@ -101224,7 +101835,9 @@
     "language": "",
     "notes": "社會與法治向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1415021",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373897&code=12379"
+    ]
   },
   {
     "code": "1418003",
@@ -101574,7 +102187,9 @@
     "language": "",
     "notes": "社會與法治向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1415021",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373904&code=12379"
+    ]
   },
   {
     "code": "1410170",
@@ -101924,7 +102539,9 @@
     "language": "",
     "notes": "社會與法治向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1415021",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373912&code=12379"
+    ]
   },
   {
     "code": "1416021",
@@ -101974,7 +102591,9 @@
     "language": "",
     "notes": "自然與科學向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1416021",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373913&code=23992"
+    ]
   },
   {
     "code": "1418001",
@@ -102224,7 +102843,9 @@
     "language": "",
     "notes": "自然與科學向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1416013",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373919&code=20778"
+    ]
   },
   {
     "code": "1416021",
@@ -102274,7 +102895,9 @@
     "language": "",
     "notes": "自然與科學向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1416021",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373920&code=23992"
+    ]
   },
   {
     "code": "1410081",
@@ -102524,7 +103147,9 @@
     "language": "",
     "notes": "社會與法治向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1415007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373925&code=12379"
+    ]
   },
   {
     "code": "1415021",
@@ -102624,7 +103249,9 @@
     "language": "",
     "notes": "自然與科學向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1416009",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373927&code=20778"
+    ]
   },
   {
     "code": "1418001",
@@ -102674,7 +103301,9 @@
     "language": "",
     "notes": "創新與創業向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1418001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373928&code=24602"
+    ]
   },
   {
     "code": "1410081",
@@ -102924,7 +103553,9 @@
     "language": "",
     "notes": "自然與科學向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1416016",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373933&code=22640"
+    ]
   },
   {
     "code": "1418008",
@@ -103024,7 +103655,9 @@
     "language": "",
     "notes": "創新與創業向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1418004",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373935&code=11928"
+    ]
   },
   {
     "code": "1410063",
@@ -103124,7 +103757,9 @@
     "language": "",
     "notes": "人文與藝術向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1410231",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373937&code=22357"
+    ]
   },
   {
     "code": "1411019",
@@ -103374,7 +104009,9 @@
     "language": "",
     "notes": "自然與科學向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1410170",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373942&code=22640"
+    ]
   },
   {
     "code": "1411021",
@@ -103474,7 +104111,9 @@
     "language": "",
     "notes": "人文與藝術向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1411022",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373944&code=22465"
+    ]
   },
   {
     "code": "1412021",
@@ -103624,7 +104263,9 @@
     "language": "",
     "notes": "社會與法治向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1410145",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373947&code=24534"
+    ]
   },
   {
     "code": "1416018",
@@ -103674,7 +104315,9 @@
     "language": "",
     "notes": "自然與科學向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1416018",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373948&code=24390"
+    ]
   },
   {
     "code": "1416020",
@@ -104324,7 +104967,9 @@
     "language": "",
     "notes": "創新與創業向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1418015",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373961&code=10662"
+    ]
   },
   {
     "code": "1410171",
@@ -104374,7 +105019,9 @@
     "language": "",
     "notes": "人文與藝術向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1410171",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373962&code=22487"
+    ]
   },
   {
     "code": "1411015",
@@ -104724,7 +105371,9 @@
     "language": "",
     "notes": "自然與科學向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1416018",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373969&code=24390"
+    ]
   },
   {
     "code": "1418003",
@@ -104924,7 +105573,9 @@
     "language": "",
     "notes": "人文與藝術向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1412019",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373973&code=24689"
+    ]
   },
   {
     "code": "1410072",
@@ -105074,7 +105725,9 @@
     "language": "",
     "notes": "自然與科學向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1410103",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373976&code=22640"
+    ]
   },
   {
     "code": "1416004",
@@ -105124,7 +105777,9 @@
     "language": "",
     "notes": "自然與科學向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1416004",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373977&code=23992"
+    ]
   },
   {
     "code": "1418003",
@@ -105324,7 +105979,9 @@
     "language": "",
     "notes": "人文與藝術向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1410081",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373981&code=11222"
+    ]
   },
   {
     "code": "1411029",
@@ -105624,7 +106281,9 @@
     "language": "",
     "notes": "創新與創業向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1418002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373987&code=10821"
+    ]
   },
   {
     "code": "1410081",
@@ -105674,7 +106333,9 @@
     "language": "",
     "notes": "人文與藝術向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1410081",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373988&code=11222"
+    ]
   },
   {
     "code": "1410082",
@@ -105974,7 +106635,9 @@
     "language": "",
     "notes": "社會與法治向度",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1415007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373994&code=12379"
+    ]
   },
   {
     "code": "1410192",
@@ -106284,7 +106947,9 @@
     "language": "",
     "notes": "創新與創業向度, 互動和半導體外生合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1418001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374004&code=24602"
+    ]
   },
   {
     "code": "1001002",

@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "陳柏全",
+    "email": "bochen@ntut.edu.tw",
+    "latestUpdate": "2026-12-01 21:18:27",
+    "objective": "1. Introduction of basic vehicle dynamics 2. Driver model 3. Engine/powertrain control 4. Cruise control 5. Traction Control/Anti-lockup brake control 6. Four-wheel steering control 7. Active/semi-active suspension 8. Advanced driver assistance system 9. Hybrid electric vehicle",
+    "schedule": "1\tIntroduction (ADAS and HEV)\n2\tMatlab/Simulink Tutorial\n3\tLongitudinal Vehicle Dynamics\n4\tLateral Vehicle Dynamics\n5\tVertical Vehicle Dynamics\n6\tTire Modeling and Simulation\n7\tDriver Modeling\n8\tMidterm Exam\n9\tReview of Automatic Control Concepts\n10\tEngine Transmission Control/Hybrid Electric Vehicle\n11\tCruise Control\n12\tABS Traction Control\n13\tFour Wheel Steering\n14\tActive Suspension\n15\tSecond Midterm Exam\n16\tTerm Project Presentation\n17    (彈性學習 1)\n18    (彈性學習 2)",
+    "scorePolicy": "Homework: 30%\nMidterm Exams: 40%\nTerm Project: 30%",
+    "materials": "1. ME 568 Vehicle Control Systems Lecture Notes by A.G. Ulsoy and H. Peng, University of Michigan, 1997.\n2. Automotive Control Systems by A. Galip Ulsoy, Huei Peng, and Melih Çakmakci, Cambridge University Press, 2012.\n3. Vehicle Dynamics and Control by Rajesh Rajamani, Springer, 2006. (e-book available)",
+    "consultation": "Curricular consultation is available during office hours or by appointment.",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "課程對應SDGs指標": "SDG7：可負擔的潔淨能源（Affordable and Clean Energy）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）SDG11：永續城市與社區（Sustainable Cities and Communities）SDG12：負責任的消費與生產（Responsible Consumption and Production）SDG13：氣候行動（Climate Action）",
+    "課程是否導入AI": "",
+    "remarks": "Highly Recommended Core Course by Industry Experts. Please click the following link for detailed recommendations. https://sites.google.com/a/mail.ntut.edu.tw/avcl/courses/recommendations",
+    "foreignLanguageTextbooks": true
+  }
+]

@@ -164,7 +164,9 @@
     "language": "",
     "notes": "綜科 318",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3115009",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371996&code=24589"
+    ]
   },
   {
     "code": "3105102",
@@ -221,7 +223,9 @@
     "language": "",
     "notes": "綜科 318",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105102",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371998&code=24541"
+    ]
   },
   {
     "code": "3105172",
@@ -575,7 +579,9 @@
     "language": "",
     "notes": "教室 625，工管四甲乙和丙合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3704055",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372008&code=22419"
+    ]
   },
   {
     "code": "3870004",
@@ -640,7 +646,23 @@
         "code": "3001"
       }
     ],
-    "teacher": [],
+    "teacher": [
+      {
+        "name": "陳明彥",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12627",
+        "code": "12627"
+      },
+      {
+        "name": "陳斌豪",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12143",
+        "code": "12143"
+      },
+      {
+        "name": "黃晟豪",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12234",
+        "code": "12234"
+      }
+    ],
     "time": {
       "sun": [],
       "mon": [],
@@ -655,7 +677,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "",
+    "notes": "徐福君 1",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4403007",
     "syllabusLinks": []
   },
@@ -1393,23 +1415,17 @@
         "code": "3111"
       }
     ],
-    "teacher": [
-      {
-        "name": "盧錫全",
-        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24685",
-        "code": "24685"
-      }
-    ],
+    "teacher": [],
     "time": {
       "sun": [],
-      "mon": [
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [
         "A",
         "B",
         "C"
       ],
-      "tue": [],
-      "wed": [],
-      "thu": [],
       "fri": [],
       "sat": []
     },
@@ -1418,7 +1434,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "",
+    "notes": "徐福君",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4402010",
     "syllabusLinks": []
   },
@@ -1503,21 +1519,21 @@
     ],
     "teacher": [
       {
-        "name": "蔣欣翰",
-        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12354",
-        "code": "12354"
+        "name": "蕭名宏",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=23509",
+        "code": "23509"
       }
     ],
     "time": {
       "sun": [],
-      "mon": [],
-      "tue": [],
-      "wed": [],
-      "thu": [
+      "mon": [
         "A",
         "B",
         "C"
       ],
+      "tue": [],
+      "wed": [],
+      "thu": [],
       "fri": [],
       "sat": []
     },
@@ -1710,7 +1726,10 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4503001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372073&code=10822",
+      "ShowSyllabus.jsp?snum=372073&code=11677"
+    ]
   },
   {
     "code": "4503509",
@@ -2824,7 +2843,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4401028",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372102&code=24404"
+    ]
   },
   {
     "code": "1400028",
@@ -2875,7 +2896,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1400028",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372103&code=22396"
+    ]
   },
   {
     "code": "1419998",
@@ -2970,7 +2993,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4502503",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372105&code=10822"
+    ]
   },
   {
     "code": "4502807",
@@ -3542,7 +3567,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4235011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372256&code=11097"
+    ]
   },
   {
     "code": "4406001",
@@ -3738,57 +3765,6 @@
     "syllabusLinks": []
   },
   {
-    "code": "4406123",
-    "description": {
-      "zh": "訊號擷取、訊號放大及濾波、離散傅立葉轉換及快速傅立葉轉換、Z- 轉換在訊號處理上之應用、相關函數、濾波器設計、工程應用。",
-      "en": "Signal acquisition, signal amplification and filtering, discrete Fourier Transformation and Fast Fourier Transformation, Z-transform in signal processing, filter design, application."
-    },
-    "id": "372283",
-    "name": {
-      "zh": "訊號處理",
-      "en": "Signal Processing"
-    },
-    "stage": "1",
-    "credit": "3.0",
-    "hours": "3",
-    "courseType": "★",
-    "class": [
-      {
-        "name": "職車輛所",
-        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3775",
-        "code": "3775"
-      }
-    ],
-    "teacher": [
-      {
-        "name": "陳明彥",
-        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12627",
-        "code": "12627"
-      }
-    ],
-    "time": {
-      "sun": [],
-      "mon": [],
-      "tue": [],
-      "wed": [],
-      "thu": [
-        "A",
-        "B",
-        "C"
-      ],
-      "fri": [],
-      "sat": []
-    },
-    "classroom": [],
-    "people": "0",
-    "peopleWithdraw": "0",
-    "ta": [],
-    "language": "",
-    "notes": "",
-    "courseDescriptionLink": "Curr.jsp?format=-2&code=4406123",
-    "syllabusLinks": []
-  },
-  {
     "code": "4406203",
     "description": {
       "zh": "工程最佳化方法導論, 線性規劃法, 非線性規劃法, 多目標函數最佳化, 近代數學規劃法介紹, 精密機電元件與系統之最佳設計。",
@@ -3837,7 +3813,9 @@
     "language": "",
     "notes": "英語授課",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4406203",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372291&code=11321"
+    ]
   },
   {
     "code": "4505002",
@@ -4041,7 +4019,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4505502",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372310&code=10822"
+    ]
   },
   {
     "code": "4906001",
@@ -4138,7 +4118,9 @@
     "language": "",
     "notes": "共同 302",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4906003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372325&code=11040"
+    ]
   },
   {
     "code": "4916007",
@@ -4372,7 +4354,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5105007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372369&code=12353"
+    ]
   },
   {
     "code": "5105040",
@@ -4895,7 +4879,9 @@
     "language": "",
     "notes": "734",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5705052",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372502&code=11609"
+    ]
   },
   {
     "code": "5705101",
@@ -5002,7 +4988,9 @@
     "language": "",
     "notes": "734",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5705102",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372504&code=11315"
+    ]
   },
   {
     "code": "5706001",
@@ -5332,7 +5320,9 @@
     "language": "",
     "notes": "新進教師 2 小時，上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6007007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372649&code=11725"
+    ]
   },
   {
     "code": "6027024",
@@ -5841,7 +5831,9 @@
     "language": "",
     "notes": "先鋒 1401 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405112",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372739&code=11931"
+    ]
   },
   {
     "code": "A405113",
@@ -5942,7 +5934,9 @@
     "language": "",
     "notes": "先鋒 1402 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405176",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372749&code=11609"
+    ]
   },
   {
     "code": "A405181",
@@ -5992,7 +5986,9 @@
     "language": "",
     "notes": "先鋒 1401 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405181",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372750&code=11928"
+    ]
   },
   {
     "code": "A405214",
@@ -7534,7 +7530,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "碩一必修 116/04/11-12 (在台上課) 實體與遠距教學",
+    "notes": "碩一必修 116/04/10-11 (在台上課) 實體與遠距教學",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C205029",
     "syllabusLinks": []
   },
@@ -7678,7 +7674,10 @@
     "language": "",
     "notes": "(群組 1) 經營與策略管理 (關聯群 3)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C215034",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372879&code=10821",
+      "ShowSyllabus.jsp?snum=372879&code=21251"
+    ]
   },
   {
     "code": "C215041",
@@ -8048,7 +8047,9 @@
     "language": "",
     "notes": "(群組 6) 財金管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C245005",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372891&code=11982"
+    ]
   },
   {
     "code": "C285022",
@@ -8114,7 +8115,9 @@
     "language": "",
     "notes": "(群組 3) 工業與科技管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C285022",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372892&code=11552"
+    ]
   },
   {
     "code": "1400027",
@@ -8409,7 +8412,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1400027",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372901&code=24242"
+    ]
   },
   {
     "code": "1404007",
@@ -8953,7 +8958,9 @@
     "language": "",
     "notes": "設計館 301 電腦教室及攝影棚",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3871211",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372915&code=22127"
+    ]
   },
   {
     "code": "1400027",
@@ -9004,7 +9011,9 @@
     "language": "",
     "notes": "於本校上課",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1400027",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372918&code=24516"
+    ]
   },
   {
     "code": "1404007",
@@ -9054,7 +9063,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1404007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372919&code=23487"
+    ]
   },
   {
     "code": "1419998",
@@ -9132,13 +9143,13 @@
     "time": {
       "sun": [],
       "mon": [],
-      "tue": [],
-      "wed": [],
-      "thu": [
+      "tue": [
         "A",
         "B",
         "C"
       ],
+      "wed": [],
+      "thu": [],
       "fri": [],
       "sat": []
     },
@@ -9149,7 +9160,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372921&code=23795"
+    ]
   },
   {
     "code": "1401041",
@@ -9200,7 +9213,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1401041",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372922&code=23839"
+    ]
   },
   {
     "code": "4402025",
@@ -9287,13 +9302,13 @@
     "time": {
       "sun": [],
       "mon": [],
-      "tue": [
+      "tue": [],
+      "wed": [],
+      "thu": [
         "A",
         "B",
         "C"
       ],
-      "wed": [],
-      "thu": [],
       "fri": [],
       "sat": []
     },
@@ -9412,7 +9427,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1400027",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372930&code=23854"
+    ]
   },
   {
     "code": "1404007",
@@ -10039,7 +10056,9 @@
     "language": "",
     "notes": "綜科 511",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105104",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372944&code=11342"
+    ]
   },
   {
     "code": "4505509",
@@ -10772,7 +10791,8 @@
     "notes": "共同 302",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4906406",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=373109&code=10922"
+      "ShowSyllabus.jsp?snum=373109&code=10922",
+      "ShowSyllabus.jsp?snum=373109&code=11040"
     ]
   },
   {
@@ -10937,7 +10957,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5415304",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373139&code=11679"
+    ]
   },
   {
     "code": "5415103",
@@ -10994,7 +11016,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5415103",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373140&code=12565"
+    ]
   },
   {
     "code": "AC05309",
@@ -11362,7 +11386,9 @@
     "language": "",
     "notes": "上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6015029",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373179&code=11725"
+    ]
   },
   {
     "code": "5211435",
@@ -11413,7 +11439,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5211435",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373226&code=11014"
+    ]
   },
   {
     "code": "6105066",
@@ -11515,7 +11543,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105210",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373264&code=12083"
+    ]
   },
   {
     "code": "3105186",
@@ -11731,7 +11761,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4006001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373278&code=11394"
+    ]
   },
   {
     "code": "4007003",
@@ -11788,7 +11820,9 @@
     "language": "",
     "notes": "綜科 110-2",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4007003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373279&code=11826"
+    ]
   },
   {
     "code": "4005022",
@@ -12017,7 +12051,9 @@
     "language": "",
     "notes": "職機電所、職製科所合開，綜科 110-1",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5605056",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373287&code=12310"
+    ]
   },
   {
     "code": "5607002",
@@ -12074,7 +12110,9 @@
     "language": "",
     "notes": "綜科 110-1",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5607002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373288&code=11363"
+    ]
   },
   {
     "code": "5605090",
@@ -12914,7 +12952,9 @@
     "language": "",
     "notes": "教室 525，工管四甲乙和丙合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3714012",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373392&code=11552"
+    ]
   },
   {
     "code": "3105129",
@@ -13336,7 +13376,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4404070",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373482&code=24404"
+    ]
   },
   {
     "code": "4403025",
@@ -13387,7 +13429,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4403025",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373483&code=12679"
+    ]
   },
   {
     "code": "C265008",
@@ -13647,7 +13691,9 @@
     "language": "",
     "notes": "(群組 5) 創新與創業管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C235011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373490&code=10821"
+    ]
   },
   {
     "code": "C235012",
@@ -13708,7 +13754,9 @@
     "language": "",
     "notes": "(群組 6) 財金管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C235012",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373491&code=11982"
+    ]
   },
   {
     "code": "C215032",
@@ -14697,7 +14745,9 @@
     "language": "",
     "notes": "B-2 班 碩一必修 (個案寫作或論文寫作 2 選 1)，集中上課",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C205028",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373545&code=11117"
+    ]
   },
   {
     "code": "C215051",
@@ -14838,7 +14888,9 @@
     "language": "",
     "notes": "(群組 1) 經營與策略管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C225019",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373551&code=11315"
+    ]
   },
   {
     "code": "C215048",
@@ -14909,7 +14961,9 @@
     "language": "",
     "notes": "(群組 3) 工業與科技管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C215048",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373554&code=12342"
+    ]
   },
   {
     "code": "C215028",
@@ -14976,7 +15030,9 @@
     "language": "",
     "notes": "(群組 3) 工業與科技管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C215028",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373557&code=10988"
+    ]
   },
   {
     "code": "C215049",
@@ -15115,7 +15171,9 @@
     "language": "",
     "notes": "(群組 6) 財金管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C235006",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373562&code=11403"
+    ]
   },
   {
     "code": "C215047",
@@ -15186,7 +15244,9 @@
     "language": "",
     "notes": "(群組 7) 資訊管理 (關聯群 6)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C215047",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373564&code=10662"
+    ]
   },
   {
     "code": "C275017",
@@ -15696,7 +15756,9 @@
     "language": "",
     "notes": "自然與科學",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1410094",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374007&code=20778"
+    ]
   },
   {
     "code": "1410082",
@@ -15746,6 +15808,106 @@
     "language": "",
     "notes": "人文與藝術",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1410082",
+    "syllabusLinks": []
+  },
+  {
+    "code": "1410101",
+    "description": {
+      "zh": "因是在大專教藝術欣賞的課程，我在設計課程上，即考慮雖同學們不是藝術本科學生，但秉持 \"雖創作，但會欣賞的原則\"，我的課程安排將從上古時代人類的美術創作活動進而引導解釋什麼是人類的美感經驗。讓他們明瞭東方藝術之同與不同，再介紹東西方的繪畫潮流，如西方：從文藝復興至寫實主義，印象主義，至超印象主義，東方：從漢的畫象磚開始至中國畫，書法之演進，中西繪畫之比較，內容是繁而多的。但我將用簡潔扼要的 \"重點教學法\",寓教於樂的方式，讓同學不再懼怕 \"Art'，甚至可以簡單的分辨出藝術品的年代，作者，及欣賞藝術作品的要領，這是我給此門課所訂的目標。另一個教學重點是：\" 理論和實際併重 \"。在每一單元中，我將設計一項簡的 [自己動手做] 大概祇花 20-30 分鐘讓學生體會和真正看見，明白，藝術家製造藝術品的過程。很希望能帶學生至博物院或美術館一趟，或至鶯砍參觀陶工廠。總之，一切課程計劃，乃配合學生之程度與興趣。",
+      "en": "Because most students taking this course are not art major; therefore, I adhere to the principle of \"Although not creation, appreciation will be instructed.\"  On course design, my class starts from the artistic creation of human beings in prehistoric time and further introduces the experience of beauty sensed by man and understand the similiar and difference of eastern and western art.  Moreover, I will introduce the fashion of priniting of eastern and western culture.  For example, the western culture: from the Renaissance to realism, impressionism and super impressionism.  Western culture: from a portrait stone of Han Dynasty to Chinese painting, the develpment of calligraphy and comparison of Chinese and western paintings. The teaching content is complicated, but I will simply it and highlight teaching way to let my students enjoy it."
+    },
+    "id": "374009",
+    "name": {
+      "zh": "藝術欣賞",
+      "en": "Art Appreciation"
+    },
+    "stage": "1",
+    "credit": "2.0",
+    "hours": "2",
+    "courseType": "△",
+    "class": [
+      {
+        "name": "訓通識課程(二)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2161",
+        "code": "2161"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "田麗虹",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=22058",
+        "code": "22058"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [],
+      "sat": [
+        "5",
+        "6"
+      ]
+    },
+    "classroom": [],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "人文與藝術",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=1410101",
+    "syllabusLinks": []
+  },
+  {
+    "code": "1410145",
+    "description": {
+      "zh": "新經濟與舊經濟的分野不是在有『e』還是沒有『e』，而是在有『i』還是沒有『i』，而『i』就是『Innovation，創新』。二十一世紀的『腦力經濟』最重要的戲規則就是『智慧財產權』，同時也是 WTO 會員國必須遵守的重要規範之一。課程內容主要包括三個最基本的智慧財產權課題：專利權，商標權，以及著作權；而為配合本校學生學科背景，本課程將較著重於『專利』方面的實務知識，並且講授『如何激發創意，以培養學生日後能好好應用『智慧財產權』的保護。",
+      "en": "The difference between New-economy and Old-economy is not caused by having \"e\" or not having \"e\", but caused by owining \"i\" or not owning \"i\". where \"I\" means \"Innovation:.  Intellectual Property is not only the most importance business rule of the :Brain economy era:, but also one of the most important agreements among WTO members.  This course includes the basic three subjects of Intellectual Property:Patent, Trademark, and Copyright.  In order to accommodate the learning background for most of NTUT students, the contents of this course will focus more on the practical practice of the Patennt.  In addition, it also includes the subject of \"how to activate your creativeness:so as to make students can use what they learn, \"Intellectual Property:, to protect their intellectual work."
+    },
+    "id": "374010",
+    "name": {
+      "zh": "智慧財產權",
+      "en": "Intellectual Property"
+    },
+    "stage": "1",
+    "credit": "2.0",
+    "hours": "2",
+    "courseType": "△",
+    "class": [
+      {
+        "name": "訓通識課程(二)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2161",
+        "code": "2161"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "簡啟煜",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=23688",
+        "code": "23688"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [],
+      "sat": [
+        "5",
+        "6"
+      ]
+    },
+    "classroom": [],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "社會與法治",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=1410145",
     "syllabusLinks": []
   }
 ]

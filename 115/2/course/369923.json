@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "黃明杰",
+    "email": "810190024@gms.tku.edu.tw",
+    "latestUpdate": "2026-11-30 22:54:36",
+    "objective": "本課程希望在一學年中，能使學生對微分及積分有充分的瞭解、培養邏輯推理、啟發思考創造、強化計算演繹並注重應用與作圖，以建立同學未來學習工程數學及相關專業課程之數學基礎，充分達到學以致用的目的。課程內容包括：1. 極限與連續，2. 導數及其應用，3. 不定積分與定積分，4. 超越函數及其反函數，5. 積分法則，6. 不定型與瑕積分，7. 定積分的應用，8. 空間幾何與向量微積分，9. 偏導數，10. 重積分，11. 級數。\nThis course aims at developing comprehension of Derivation and Integral、activating capabilities of Logic Inference and Induction、enlightening confidence and independence、strengthening calculating abilities with an emphasis on its application and diagram、furnishing a sound basis for future specialty. The content includes: 1.Limits and Continuity, 2.Derivative and Application, 3.Indefinite and Definite Integral, 4.Transcendental Functions and their Inverses, 5.Techniques of Integration, 6.Indeterminate Forms and Improper Integral, 7.Application of Integration, 8.Basic Vector Analysis, 9.Partial Derivative, 10.Multiple Integration, 11.Infinite Series.",
+    "schedule": "第 1 週: CH6-Applications of Integration -(2/22、2/26) (作業 1、2)\n第 2 週: CH6-Applications of Integration -(3/1 補假、2/26) (作業 3)\n第 3 週: CH7-Techniques of Integration -(3/8、3/12) (作業 4、5)\n第 4 週: CH7-Techniques of Integration -(3/15、3/19) (作業 6、7)\n第 5 週: CH7-Techniques of Integration -(3/22、3/26) (作業 8、9)\n第 6 週: CH9-Parametric Equations and Polar  Coordinates -(3/29、4/2) (作業 10、11)\n第 7 週: CH9-Parametric Equations and Polar  Coordinates -(4/5 清明節、4/9) (作業 12)\n第 8 週: CH10-Sequences. Series. and Power Series -(4/12、4/16) (作業 13)\n第 9 週: (4/19) 期中考 (考試範圍：CH6、CH7、CH9)、(4/23) CH10 (作業 14)\n第 10 週: CH10-Sequences. Series. and Power Series -(4/26、4/30 補假) (作業 15)\n第 11 週: CH10-Sequences. Series. and Power Series -(5/3、5/7) (作業 16、17)\n第 12 週: CH11-Vectors and the Geometric Space -(5/10、5/14) (作業 18、19)\n第 13 週: CH11-Vectors and the Geometric Space -(5/17、5/21) (作業 20、21)\n第 14 週: CH11: Vectors and the Geometric Space -(5/24、5/28) (作業 22、23)\n第 15 週: CH12: Partial Derivatives -(5/31、6/4) (作業 24、25)\n第 16 週: (6/7) CH12: Partial Derivatives 、(6/11) 期末考 (考試範圍：CH10、CH11、CH12)\n第 17 週: 彈性學習 (線上) -(6/14、6/18)\n第 18 週: 彈性學習 (線上) -(6/21、6/25)",
+    "scorePolicy": "1. 平時成績 30% 包含\n   (1) 隨堂作業成績 25%(扣除假日、考試與彈性學習，本學期實體上課次數 25 次，每次上課有隨堂作業 1~2 題，課後當場交，不接受補交，登記後發回)\n   (2) 彈性學習 4%(本課程彈性學習週有 4 次課)\n   (3) 學習表現 1%\n2. 期中考 35%\n3. 期末考 35%",
+    "materials": "1. 教科書書名 : Essential Calculus metric version Early Transcendentals (custom  solution 2e) : James Stewart, Daniel Clegg, Saleem Watson,2022\n2. 其它參考的書籍:\n (1) 書名: Calculus, 作者: 洪揮霖, 2025\n (2) 書名: Calculus 作者: 吳舜堂、洪春凰、林建洲、林建仲、林晶璟、劉國安",
+    "consultation": "同學若有與課程相關諮詢需求，可以在課堂與老師溝通，或透過電子郵件諮詢。老師信箱：huang24679@mail.ntut.edu.tw",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.",
+    "課程對應SDGs指標": "SDG1：消除貧窮（No Poverty）SDG2：消除飢餓（Zero Hunger）SDG3：良好健康和福祉（Good Health and Well-being）SDG4：優質教育（Quality Education）SDG5：性別平等（Gender Equality）SDG8：尊嚴就業與經濟發展（Decent Work and Economic Growth）SDG10：減少不平等（Reduced Inequalities）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": true
+  }
+]

@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "陳偉堯",
+    "email": "waltchen@ntut.edu.tw",
+    "latestUpdate": "2026-11-30 21:45:40",
+    "objective": "這是土木系大學部學生的第二門程式語言課程，將銜接基礎的 Fortran 程式設計，並準備學生進入 FIT-2。本課程將以 C / C++ 教導變數宣告、運算式撰寫、控制敘述、判斷敘述、分支敘述、重複迴圈、指標使用、檔案讀寫、函數宣告和陣列應用等課題。",
+    "schedule": "Week 01 (2/23)：課程說明；第 1 章預備知識；第 2 章用 C++ 解決問題；如何善用 AI；以 AI 協助安裝 Code::Blocks｜SFML Unit 1：建立可攜式 SFML 專案\nWeek 02 (3/2)：第 3 章指定、格式化與互動式輸入｜SFML Unit 2：時間與速度\nWeek 03 (3/9)：第 4 章選擇結構｜SFML Unit 3：邊界反彈、鍵盤事件\nWeek 04 (3/16)：第 5 章重複敘述｜SFML Unit 4：重力與遊戲迴圈；公布自由創作 1\nWeek 05 (3/23)：第 6 章以函式模組化｜以函式整理 SFML 程式\nWeek 06 (3/30)：SFML 整合週｜Unit 5：小球碰撞；自由創作 1 實作與諮詢\nWeek 07 (4/6)：兒童節補假，停課\nWeek 08 (4/13)：第二階段模擬考與檢討、期中複習\nWeek 09 (4/20)：期中考（第 1–6 章，兩階段）\nWeek 10 (4/27)：第 7 章陣列｜以陣列管理多顆球；生命遊戲\nWeek 11 (5/4)：第 8 章 I/O 檔案串流｜檔案讀取初始條件；自由創作 1 截止\nWeek 12 (5/11)：第 9 章例外處理與字串｜文字顯示、字型載入例外\nWeek 13 (5/18)：第 10 章指標｜動態產生與移除物件；公布自由創作 2\nWeek 14 (5/25)：第 11 章類別簡介｜以類別重寫「球」\nWeek 15 (6/1)：第 12 章為類別增加功能｜以繼承區分不同物件\nWeek 16 (6/8)：期末考（第 7–12 章，兩階段）\nWeek 17 (6/15)：彈性學習（非同步遠距）：在 AI 協助下完成 SFML 自由創作 2\nWeek 18 (6/22)：彈性學習（同步遠距）：線上作品展與同儕互評",
+    "scorePolicy": "期中考：30%（第 9 週，第 1–6 章，兩階段）\n期末考：30%（第 16 週，第 7–12 章，兩階段）\n每週測驗：15%（第 2–11 章共 10 次計分測驗之平均）\nSFML 自由創作 1：10%（第 11 週繳交）\nSFML 自由創作 2：15%（作品與講解影片 10%＋彈性學習週同儕互評與線上參與 5%）\n期中考、期末考於電腦教室斷網進行，分兩階段各 1 小時：第一階段閉書，單選 50 題；第二階段開書，單選 15 題，須實際編譯執行程式才能作答。考試成績為兩階段得分之平均。\n期中考與期末考比重將於第 1 週上課時確定。",
+    "materials": "Gary J. Bronson (2013). C++ for Scientists and Engineers, 4th ed., Cengage Learning. ISBN 978-1-133-18784-4（教科書，授課範圍第 1–12 章）\n教師依教科書逐章製作之中文投影片。\n軟體環境：Code::Blocks 20.03、WinLibs MinGW-w64、SFML 3.0（依教師提供之可攜式 SFML 專案流程建立）。",
+    "consultation": "上機實作時段可直接詢問教師與助教；第 17 週原上課時間於 Microsoft Teams 提供線上諮詢。其他時間請於 Office Hour 進行諮詢，並請事先以電子郵件預約：waltchen@ntut.edu.tw。",
+    "延伸教學與資源": "● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "本課程鼓勵使用 AI 學習與開發，但學生必須讀懂並能說明自己繳交的程式。上課實作與課後練習鼓勵使用 AI；每週線上測驗請以自己的理解作答；SFML 自由創作允許並鼓勵使用 AI，須繳交對話紀錄；期中考、期末考禁止使用（教室斷網）。自由創作若與他人作品高度相似，或講解影片無法說明自己的程式，該次作品不予計分。考試作弊依學校規定處理。向 AI 詢問 SFML 程式時，請明確指定「SFML 3.0、C++17」。",
+    "foreignLanguageTextbooks": true
+  }
+]
