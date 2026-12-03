@@ -4,6 +4,11 @@
     "href": "Subj.jsp?format=-3&year=115&sem=2&code=10",
     "class": [
       {
+        "id": "79",
+        "name": "適應體育",
+        "href": "Subj.jsp?format=-4&year=115&sem=2&code=79"
+      },
+      {
         "id": "158",
         "name": "體育選修",
         "href": "Subj.jsp?format=-4&year=115&sem=2&code=158"
