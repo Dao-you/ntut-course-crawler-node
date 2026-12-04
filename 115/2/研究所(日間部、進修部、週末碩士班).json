@@ -401,7 +401,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105088",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370306&code=11009"
+    ]
   },
   {
     "code": "3105149",
@@ -514,7 +516,9 @@
     "language": "",
     "notes": "電機所和電資外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105152",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370323&code=11493"
+    ]
   },
   {
     "code": "3105213",
@@ -660,7 +664,9 @@
     "language": "",
     "notes": "電機所. 自動化所. 創新 AI. 半導體和電資外生. 機械外生合",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105219",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370347&code=11007"
+    ]
   },
   {
     "code": "3105220",
@@ -772,7 +778,9 @@
     "language": "",
     "notes": "甲組",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3605004",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370352&code=12231"
+    ]
   },
   {
     "code": "3605005",
@@ -1083,7 +1091,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3635021",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370430&code=11271"
+    ]
   },
   {
     "code": "3635044",
@@ -1139,7 +1149,9 @@
     "language": "",
     "notes": "電子所和電資外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3635044",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370446&code=11678"
+    ]
   },
   {
     "code": "3635045",
@@ -1195,7 +1207,9 @@
     "language": "",
     "notes": "電子所和電資外生班合開，希望不排先",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3635045",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370447&code=12634"
+    ]
   },
   {
     "code": "3645032",
@@ -1257,7 +1271,9 @@
     "language": "",
     "notes": "電子所和創新半導體合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3645032",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370463&code=11246"
+    ]
   },
   {
     "code": "3645039",
@@ -1476,7 +1492,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3705009",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370471&code=12101"
+    ]
   },
   {
     "code": "3705014",
@@ -1871,7 +1889,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3725022",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370498&code=11088"
+    ]
   },
   {
     "code": "3735014",
@@ -1928,7 +1948,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3735014",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370503&code=12101"
+    ]
   },
   {
     "code": "4005104",
@@ -1979,7 +2001,9 @@
     "language": "",
     "notes": "丙組必修，限丙組學生，馬偕醫院上課",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4005104",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370508&code=21595"
+    ]
   },
   {
     "code": "4005145",
@@ -3223,7 +3247,9 @@
     "language": "",
     "notes": "全英授課",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4205003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370587&code=11397"
+    ]
   },
   {
     "code": "4205011",
@@ -3280,7 +3306,9 @@
     "language": "",
     "notes": "土木三 & 防災所合開/研究所 15 人/土木 205",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4205011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370590&code=11734"
+    ]
   },
   {
     "code": "4205037",
@@ -3453,7 +3481,9 @@
     "language": "",
     "notes": "全英授課",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4205082",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370623&code=11258"
+    ]
   },
   {
     "code": "4205085",
@@ -3624,7 +3654,9 @@
     "language": "",
     "notes": "土木三 & 防災所合開/研究所 20 人/全英授課",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4205094",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370630&code=12632"
+    ]
   },
   {
     "code": "4205096",
@@ -3791,7 +3823,9 @@
     "language": "",
     "notes": "土木 205",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4216001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370643&code=11734"
+    ]
   },
   {
     "code": "4226007",
@@ -4023,7 +4057,9 @@
     "language": "",
     "notes": "全英授課 / 土木 308",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4235013",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370653&code=11272"
+    ]
   },
   {
     "code": "4235014",
@@ -4080,7 +4116,9 @@
     "language": "",
     "notes": "土木 208",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4235014",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370654&code=10749"
+    ]
   },
   {
     "code": "4236075",
@@ -4301,7 +4339,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4406001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370696&code=12236"
+    ]
   },
   {
     "code": "4406002",
@@ -4962,7 +5002,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4505606",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370753&code=24343"
+    ]
   },
   {
     "code": "4506202",
@@ -6011,7 +6053,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5105040",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370801&code=11113"
+    ]
   },
   {
     "code": "5105019",
@@ -6590,7 +6634,9 @@
     "language": "",
     "notes": "建都所和設計博班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5235437",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370899&code=10467"
+    ]
   },
   {
     "code": "5415220",
@@ -7677,7 +7723,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5705270",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370984&code=10938"
+    ]
   },
   {
     "code": "5705304",
@@ -8086,7 +8134,9 @@
     "language": "",
     "notes": "碩一必修",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5816202",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370995&code=11578"
+    ]
   },
   {
     "code": "5806046",
@@ -8413,7 +8463,9 @@
     "language": "",
     "notes": "資工四、資工所和創新 AI 合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5905115",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371141&code=11634"
+    ]
   },
   {
     "code": "5905121",
@@ -10219,7 +10271,9 @@
     "language": "",
     "notes": "光電所和電資外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6505156",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371337&code=12242"
+    ]
   },
   {
     "code": "6505163",
@@ -10339,7 +10393,9 @@
     "language": "",
     "notes": "限生化碩選課; 和博班生化組合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6805037",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371342&code=11190"
+    ]
   },
   {
     "code": "6805071",
@@ -11495,13 +11551,7 @@
         "code": "3750"
       }
     ],
-    "teacher": [
-      {
-        "name": "陳志恆",
-        "link": "Teach.jsp?format=-3&year=115&sem=2&code=10871",
-        "code": "10871"
-      }
-    ],
+    "teacher": [],
     "time": {
       "sun": [],
       "mon": [],
@@ -11521,7 +11571,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "",
+    "notes": "陳志恆老師",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=7925109",
     "syllabusLinks": []
   },
@@ -11811,7 +11861,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405153",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371580&code=11968"
+    ]
   },
   {
     "code": "A405181",
@@ -11926,7 +11978,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405189",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371585&code=11968"
+    ]
   },
   {
     "code": "A405190",
@@ -12154,7 +12208,9 @@
     "language": "",
     "notes": "上限 7 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A505204",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371598&code=11731"
+    ]
   },
   {
     "code": "A505211",
@@ -12188,12 +12244,12 @@
     "time": {
       "sun": [],
       "mon": [],
-      "tue": [
+      "tue": [],
+      "wed": [
         "2",
         "3",
         "4"
       ],
-      "wed": [],
       "thu": [],
       "fri": [],
       "sat": []
@@ -12548,7 +12604,9 @@
     "language": "",
     "notes": "哈佛講堂；資財四甲和資財所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AB05096",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371633&code=12173"
+    ]
   },
   {
     "code": "AB05117",
@@ -12835,7 +12893,8 @@
     "notes": "一般教室, 限本班生 31 人修 (未開放非本班生及交換生選課",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC05005",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=371655&code=11494"
+      "ShowSyllabus.jsp?snum=371655&code=11494",
+      "ShowSyllabus.jsp?snum=371655&code=12304"
     ]
   },
   {
@@ -13230,7 +13289,9 @@
     "language": "",
     "notes": "限本班生 11 人, 外系及交換生勿選",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC05005",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371707&code=11533"
+    ]
   },
   {
     "code": "AY15002",
@@ -13608,7 +13669,9 @@
     "language": "",
     "notes": "太空所與電子系合開。億光 405 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AY15022",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371728&code=10823"
+    ]
   },
   {
     "code": "AY15023",
@@ -13658,7 +13721,9 @@
     "language": "",
     "notes": "億光 405 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AY15023",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371729&code=10823"
+    ]
   },
   {
     "code": "AY25007",
@@ -13875,7 +13940,9 @@
     "language": "",
     "notes": "電子所、智慧鐵道和創新 AI 合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3615001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371739&code=12231"
+    ]
   },
   {
     "code": "3615050",
@@ -15340,7 +15407,9 @@
     "language": "",
     "notes": "EMI, 材料所 EOMP 合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=7815143",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371893&code=11370"
+    ]
   },
   {
     "code": "A000011",
@@ -15581,7 +15650,9 @@
     "language": "",
     "notes": "綜科 511",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105037",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371994&code=24379"
+    ]
   },
   {
     "code": "3105187",
@@ -15814,7 +15885,9 @@
     "language": "",
     "notes": "綜科 511",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105172",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371999&code=10940"
+    ]
   },
   {
     "code": "3605001",
@@ -15956,7 +16029,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3635037",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372160&code=11462"
+    ]
   },
   {
     "code": "3645028",
@@ -16192,7 +16267,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4235008",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372255&code=11258"
+    ]
   },
   {
     "code": "4235011",
@@ -16387,7 +16464,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4405001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372268&code=12236"
+    ]
   },
   {
     "code": "4406042",
@@ -17853,7 +17932,9 @@
     "language": "",
     "notes": "碩一必修；設計 106",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5806003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372547&code=11578"
+    ]
   },
   {
     "code": "5855007",
@@ -18456,7 +18537,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=7305091",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372735&code=11588"
+    ]
   },
   {
     "code": "A405112",
@@ -18714,7 +18797,9 @@
     "language": "",
     "notes": "先鋒 1401 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405214",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372760&code=11968"
+    ]
   },
   {
     "code": "AC05105",
@@ -18775,7 +18860,9 @@
     "language": "",
     "notes": "進修部教室, 限本班生 13 人修 (非本班生勿選)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC05105",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372762&code=11533"
+    ]
   },
   {
     "code": "AC05106",
@@ -19950,7 +20037,9 @@
     "language": "",
     "notes": "(群組 7) 資訊管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C285002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372869&code=12173"
+    ]
   },
   {
     "code": "C205026",
@@ -20066,7 +20155,10 @@
     "language": "",
     "notes": "A 班 碩一必修 (個案寫作或論文寫作 2 選 1) 台北集中上課",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C205027",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372873&code=11429",
+      "ShowSyllabus.jsp?snum=372873&code=10938"
+    ]
   },
   {
     "code": "C205028",
@@ -20352,7 +20444,8 @@
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C215034",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=372879&code=10821",
-      "ShowSyllabus.jsp?snum=372879&code=21251"
+      "ShowSyllabus.jsp?snum=372879&code=21251",
+      "ShowSyllabus.jsp?snum=372879&code=11401"
     ]
   },
   {
@@ -20429,7 +20522,9 @@
     "language": "",
     "notes": "(群組 7) 資訊管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C215041",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372883&code=12391"
+    ]
   },
   {
     "code": "C215043",
@@ -20576,7 +20671,9 @@
     "language": "",
     "notes": "(群組 4) 行銷管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C225011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372888&code=10938"
+    ]
   },
   {
     "code": "C225017",
@@ -20724,6 +20821,7 @@
     "notes": "(群組 6) 財金管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C245005",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372891&code=12560",
       "ShowSyllabus.jsp?snum=372891&code=11982"
     ]
   },
@@ -20792,6 +20890,7 @@
     "notes": "(群組 3) 工業與科技管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C285022",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372892&code=11088",
       "ShowSyllabus.jsp?snum=372892&code=11552"
     ]
   },
@@ -21343,7 +21442,9 @@
     "language": "",
     "notes": "限碩二修習",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=7805005",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372969&code=12674"
+    ]
   },
   {
     "code": "5925105",
@@ -21405,7 +21506,9 @@
     "language": "",
     "notes": "資工所和電資外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5925105",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372972&code=12673"
+    ]
   },
   {
     "code": "5905107",
@@ -21462,7 +21565,9 @@
     "language": "",
     "notes": "兼任",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5905107",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372973&code=24671"
+    ]
   },
   {
     "code": "5905101",
@@ -23329,7 +23434,9 @@
     "language": "",
     "notes": "限博士班生化組選課, 和生化碩合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=7307006",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373038&code=11190"
+    ]
   },
   {
     "code": "7307001",
@@ -25145,7 +25252,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4406119",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373098&code=10992"
+    ]
   },
   {
     "code": "4906406",
@@ -25479,7 +25588,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4906743",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373106&code=11896"
+    ]
   },
   {
     "code": "4916620",
@@ -26645,7 +26756,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5231409",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373159&code=10467"
+    ]
   },
   {
     "code": "5211427",
@@ -27468,7 +27581,9 @@
     "language": "",
     "notes": "IMBA 和經管所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=9805001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373187&code=12101"
+    ]
   },
   {
     "code": "9805007",
@@ -28107,7 +28222,9 @@
     "language": "",
     "notes": "三教 309 (e)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6105066",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373255&code=12286"
+    ]
   },
   {
     "code": "3105189",
@@ -28546,7 +28663,9 @@
     "language": "",
     "notes": "綜科 511",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105074",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373269&code=11009"
+    ]
   },
   {
     "code": "4005022",
@@ -28612,7 +28731,9 @@
     "language": "",
     "notes": "機電、製科所合開；甲◎",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4005022",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373270&code=11273"
+    ]
   },
   {
     "code": "4005140",
@@ -29241,7 +29362,9 @@
     "language": "",
     "notes": "職機電所、職製科所合開，綜科 110-2",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4005059",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373290&code=23780"
+    ]
   },
   {
     "code": "3105216",
@@ -29370,7 +29493,9 @@
     "language": "",
     "notes": "自動化所和機電博含外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6105068",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373295&code=12286"
+    ]
   },
   {
     "code": "6105070",
@@ -29427,7 +29552,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6105070",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373297&code=12286"
+    ]
   },
   {
     "code": "4235056",
@@ -29592,7 +29719,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4205011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373303&code=11734"
+    ]
   },
   {
     "code": "7815112",
@@ -29989,7 +30118,9 @@
     "language": "",
     "notes": "資財四甲和資財所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AB05126",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373332&code=12173"
+    ]
   },
   {
     "code": "AB06043",
@@ -30605,7 +30736,9 @@
     "language": "",
     "notes": "電子所和電資外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3625053",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373370&code=11010"
+    ]
   },
   {
     "code": "3635016",
@@ -30714,7 +30847,9 @@
     "language": "",
     "notes": "希望不排先鋒",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3635048",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373373&code=12634"
+    ]
   },
   {
     "code": "3645013",
@@ -30889,7 +31024,9 @@
     "language": "",
     "notes": "綜科 104",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3615054",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373377&code=12231"
+    ]
   },
   {
     "code": "3615032",
@@ -31052,7 +31189,9 @@
     "language": "",
     "notes": "電機所和電資外生班合開, 請安排先鋒 90 人以上教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105204",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373394&code=11009"
+    ]
   },
   {
     "code": "6505148",
@@ -31423,7 +31562,9 @@
     "language": "",
     "notes": "上限 15 人，生化所和化工所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6805078",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373411&code=11190"
+    ]
   },
   {
     "code": "3105069",
@@ -31474,7 +31615,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105069",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373412&code=11438"
+    ]
   },
   {
     "code": "C104006",
@@ -31525,7 +31668,9 @@
     "language": "",
     "notes": "大研合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C104006",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373415&code=24673"
+    ]
   },
   {
     "code": "3204026",
@@ -32168,7 +32313,9 @@
     "language": "",
     "notes": "資財所、IMBA 和管理博合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AB05121",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373439&code=12560"
+    ]
   },
   {
     "code": "5705050",
@@ -32225,7 +32372,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5705050",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373440&code=11429"
+    ]
   },
   {
     "code": "AB05091",
@@ -32287,7 +32436,9 @@
     "language": "",
     "notes": "資財所和創新資安合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AB05091",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373444&code=12391"
+    ]
   },
   {
     "code": "5905207",
@@ -33045,7 +33196,9 @@
     "language": "",
     "notes": "(群組 4) 行銷管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C205003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373488&code=10938"
+    ]
   },
   {
     "code": "C215001",
@@ -33231,6 +33384,7 @@
     "notes": "(群組 6) 財金管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C235012",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373491&code=12560",
       "ShowSyllabus.jsp?snum=373491&code=11982"
     ]
   },
@@ -34549,6 +34703,7 @@
     "notes": "(群組 3) 工業與科技管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C215048",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373554&code=11401",
       "ShowSyllabus.jsp?snum=373554&code=12342"
     ]
   },
@@ -34606,7 +34761,11 @@
       "mon": [],
       "tue": [],
       "wed": [],
-      "thu": [],
+      "thu": [
+        "A",
+        "B",
+        "C"
+      ],
       "fri": [],
       "sat": []
     },
@@ -34832,7 +34991,8 @@
     "notes": "(群組 7) 資訊管理 (關聯群 6)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C215047",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=373564&code=10662"
+      "ShowSyllabus.jsp?snum=373564&code=10662",
+      "ShowSyllabus.jsp?snum=373564&code=12173"
     ]
   },
   {
@@ -34999,7 +35159,10 @@
     "language": "",
     "notes": "碩二必修",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C275022",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373571&code=11429",
+      "ShowSyllabus.jsp?snum=373571&code=12560"
+    ]
   },
   {
     "code": "C775008",
@@ -35105,7 +35268,9 @@
     "language": "",
     "notes": "電子大三、電子所合開，電子所限 10 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3645041",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373575&code=11246"
+    ]
   },
   {
     "code": "3615015",
@@ -35275,7 +35440,10 @@
     "language": "",
     "notes": "建築四和建都所合開, EMI",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5235440",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373579&code=12200",
+      "ShowSyllabus.jsp?snum=373579&code=12230"
+    ]
   },
   {
     "code": "5235441",
@@ -35438,7 +35606,9 @@
     "language": "",
     "notes": "太空所和光電四、光電所合開。EMI 億光 0835",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AY05007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373588&code=12461"
+    ]
   },
   {
     "code": "4005149",
@@ -35591,7 +35761,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3625053",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373696&code=11010"
+    ]
   },
   {
     "code": "C755009",
@@ -35790,7 +35962,9 @@
     "language": "",
     "notes": "共同 302",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4906409",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373811&code=11786"
+    ]
   },
   {
     "code": "C735004",
@@ -35943,6 +36117,525 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5905197",
+    "syllabusLinks": []
+  },
+  {
+    "code": "5805026",
+    "description": {
+      "zh": "圖像數位畫技術已然成熟，並朝多向度發展，深入各個應用領域。本課程重點是針對藝術與設計應用的相關技術，介紹相關的電腦圖像技術原理，並探討未來的發展趨勢。透過藝術創作與設計案例，協助學生建立對各類型數位圖像科技之整合能力。",
+      "en": "This course is directed to discuss the theories and applications of computer graphics and the future development of the technology. The students will be provided with integrating the related technologies of computer graphics through the real design cases in digital environment."
+    },
+    "id": "373883",
+    "name": {
+      "zh": "數位藝術與時尚設計",
+      "en": "Digital Art and Design Technology"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "3",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "創新所",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3742",
+        "code": "3742"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "黃銘智",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11079",
+        "code": "11079"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [
+        "3",
+        "4",
+        "8"
+      ],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [
+      {
+        "name": "設計306",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=392",
+        "code": "392"
+      }
+    ],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=5805026",
+    "syllabusLinks": []
+  },
+  {
+    "code": "5806006",
+    "description": {
+      "zh": "本課程旨在介紹研究電腦輔助設計軟硬體，並藉設計實例演練，以熟悉研究電腦輔助設計軟應體之操作與功能。",
+      "en": "To introduce and study the software of computer-aided-design. By the design project practice, to be adept at the operation and function of computer-aided-design software."
+    },
+    "id": "373884",
+    "name": {
+      "zh": "電腦輔助設計研究",
+      "en": "Study of Computer Aided Design"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "4",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "職創新所",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3783",
+        "code": "3783"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "黃銘智",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11079",
+        "code": "11079"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "設計 301",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=5806006",
+    "syllabusLinks": []
+  },
+  {
+    "code": "4406043",
+    "description": {
+      "zh": "產業環境隨著社會經濟活動的頻繁而愈趨複雜。尤其是車輛工程產業，面臨到自政府機關、環保團體、社區團體的壓力，希望該產業的營運能確實達到維持生態環境的永續性。現今產業的營運，不僅要考量國內各個環境層面，也需顧及國際整體環境。目前環境議題整合產業管理決策規劃，對於相關產業更是一大挑戰。本課程主要希望學生透過產業個案的研討去 (1) 確認問題、分析情況、進而從產業環境著手問題的解? 方向 (2) 評估、規劃與執行產業管理決策。確保產業營運與環境的永續共生。",
+      "en": "The environment of business enterprise is far more complex than before.  Firms, especially vehicle engineering business, are feeling increased pressure from government regulations, environmental organizations, and community groups to ensure that business practices comply with the rule of Mother Nature.  Today's organizations need to concern the changing environment in not only the national dimension but also the international dimension.  On the other hand, the increasing attentions in environmental issues create new set challenges in management and strategic planning.  This course is designed for students who expect to undertake vehicle engineering business management in their career paths.  It is designed to enable you from each case study to (1) identify, analyze, and resolve problems from business environment, and (2) formulate, implement, and evaluate managerial and related strategies at the level of the business unit."
+    },
+    "id": "374027",
+    "name": {
+      "zh": "車輛工程產業與環境管理",
+      "en": "Vehicle Engineering Business Management and the Environment"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "3",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "職車輛所",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3775",
+        "code": "3775"
+      }
+    ],
+    "teacher": [],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [
+        "A",
+        "B",
+        "C"
+      ],
+      "sat": []
+    },
+    "classroom": [],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "徐福君",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=4406043",
+    "syllabusLinks": []
+  },
+  {
+    "code": "AA02009",
+    "description": {
+      "zh": "本課程的主要目的在教授學生創新創業的實務，讓學生實際組成團隊進行創業，並有老師全程指導實踐創業，學校並提供基本創業基金與創業場地，輔導學生實際體會創業的過程。課程內容包括：創新創業精神、創新思考、自我了解、團隊組成、經營模式建立、創業財務、創業專題進行、創業競賽等。",
+      "en": "This course is to instruct students to practice the entrepreneurship and innovation. Students will form an entrepreneurship team. Teacher will guide the students throughout the entrepreneurship processes. University will offer students initial funds and incubation assistances. Students will gain practical experiences on how to establish entrepreneurship. The contents include entrepreneurial thoughts and actions, design thinking, self-understanding, team formation, business model development, entrepreneurship finance, entrepreneurship practices, entrepreneurship contests, and so on."
+    },
+    "id": "374034",
+    "name": {
+      "zh": "微型創業實戰",
+      "en": "Foundations of Management and Entrepreneurship"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "3",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "創新創業(研)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2398",
+        "code": "2398"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "洪揮霖",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11175",
+        "code": "11175"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [
+        "A",
+        "B",
+        "C"
+      ],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [
+      {
+        "name": "二教103",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=15",
+        "code": "15"
+      }
+    ],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=AA02009",
+    "syllabusLinks": []
+  },
+  {
+    "code": "AA04056",
+    "description": {
+      "zh": "本校為強化學生的就業能力，加強學生的職場競爭力，開設「職涯講座課程」，藉由業界主管與人員介紹不同種類的工作模式，如派遣、公職、舒活族、獵人頭公司、國外企業等，提升學生對於國內外職場的認識，並進一步提升學生的就業率與競爭力。",
+      "en": "This course is designed to enhance student’s competitive ability in the workplace. The course contents include tips of interview, self-marketing in the workplace and the planning of the career life etc. By the topics, students will be equipped with a variety of presentation skills that needed in the workplace to raise the employment rate."
+    },
+    "id": "374035",
+    "name": {
+      "zh": "職涯講座課程",
+      "en": "Career Lecture"
+    },
+    "stage": "1",
+    "credit": "1.0",
+    "hours": "1",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "創新創業(研)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2398",
+        "code": "2398"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "李穎玟",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11610",
+        "code": "11610"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [
+        "7"
+      ],
+      "thu": [],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [
+      {
+        "name": "綜三演講廳",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=343",
+        "code": "343"
+      }
+    ],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "六週密集授課",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=AA04056",
+    "syllabusLinks": []
+  },
+  {
+    "code": "AA02014",
+    "description": {
+      "zh": "本課程主要目的為培養學生將點子成功轉化為可行性募資提案，以柏克萊新創加速營模式，培養學生新創募資相關知識及提案簡報技能。課程內容包括：創新創業精神、創新思考、自我了解、團隊組成、顧客導向產品設計、提案規劃、簡報表達、募資、行銷、創業相關法律知識等。",
+      "en": "The primary goal of this course is to equip students with the ability to successfully transform ideas into feasible crowdfunding proposals. Using the Berkeley startup accelerator model, the course helps students develop knowledge related to startup fundraising and presentation skills for proposals. Course content includes topics such as entrepreneurial spirit, innovative thinking, self-awareness, team formation, customer-oriented product design, proposal planning, presentation skills, fundraising, marketing, and legal knowledge related to entrepreneurship."
+    },
+    "id": "374036",
+    "name": {
+      "zh": "矽谷新創都在用的一分鐘電梯簡報",
+      "en": "One-minute elevator pitches used by startups in Silicon Valley"
+    },
+    "stage": "1",
+    "credit": "1.0",
+    "hours": "1",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "創新創業(研)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2398",
+        "code": "2398"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "孔繁傑",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12564",
+        "code": "12564"
+      },
+      {
+        "name": "楊侑倫",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12276",
+        "code": "12276"
+      },
+      {
+        "name": "鄭建科",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12531",
+        "code": "12531"
+      },
+      {
+        "name": "蘇昱瑋",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12530",
+        "code": "12530"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [],
+      "sat": [
+        "1"
+      ]
+    },
+    "classroom": [
+      {
+        "name": "先鋒402 ",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=554",
+        "code": "554"
+      }
+    ],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "假日密集授課 116. 4 / 10-11 先鋒 403、先鋒 402",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=AA02014",
+    "syllabusLinks": []
+  },
+  {
+    "code": "AA02015",
+    "description": {
+      "zh": "隨著科技的發展與產值快速成長，網路、電商、商業新模式等各式創業大行其道，成為許多創業者的新選擇，本課程邀請國內知名創業楷模或創業成功典範之企業經理人分享創業成功之經驗。以真實具體的創業經驗為教材，讓學生更深刻體驗創業家之精神。希冀以觀摩學習典範企業的具體經驗，帶領學生學習企業創新與創業的思維，進而激發學生追求成就的渴望，強化青年學子對人生願景的規劃。",
+      "en": "Along with the prosperous development of Internet, the output value of E-commerce is growing fast. Launching a business on the internet has become a new choice for many entrepreneurs. We invite the domestic business manager, as the model of outstanding and successful enterprise, to share his experiences of achievement with students. By offering the real and specific examples, business manager will make students learn further about the enterprisers' entrepreneurship. Through their experiences, we hope students can learn innovations and creations of enterprise; furthermore, students can be inspired to pursue their ambition to strengthen their wills to plan the future."
+    },
+    "id": "374037",
+    "name": {
+      "zh": "創業講座",
+      "en": "Entrepreneurship Lectures"
+    },
+    "stage": "1",
+    "credit": "1.0",
+    "hours": "1",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "創新創業(研)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2398",
+        "code": "2398"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "吳斯偉",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11429",
+        "code": "11429"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [
+        "A"
+      ],
+      "thu": [],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "六週密集授課、科研大樓國際會議廳",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=AA02015",
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374037&code=11429"
+    ]
+  },
+  {
+    "code": "AA02002",
+    "description": {
+      "zh": "隨著高齡化社會的來臨與國家對於身心障礙者生活福祉的重視，輔助科技相關資源與人才需求日益倍增，各類輔具產品使用已成為這些族群在醫療照護上與生活品質提升上不可或缺的一環。本門課程為「生醫輔助科技跨域微學程」之入門基礎課程，建立學生對輔助科技有基本的通盤認識，期許未來具備相關能力投入輔助創新產品研發。若未來有志投入輔助科技相關產業工作，建議微學程可由此門課程開始選修。由於輔助科技涵蓋醫學與工程相關領域專業知識技術的整合，故由本校與臺北醫學大學攜手合作，兩校多位教師一同共授，提供兩校各 20 位學生選修，以促進學生或教師間的交流合作，本課程上課地點除了在本校，將有部分週次於北醫校園上課。",
+      "en": "With the advent of aging society and the country's emphasis on the well-being of people with physical and mental disabilities, the demand of assistive technology resources and manpower is getting increased. The use of various assistive products has become an indispensable part for these people in medical care and quality of life. Assistive technology covers and integrates expertise in medicine and engineering related fields. The aims of this course are to let students have the comprehensive understanding of the current status and future trends of assistive technology. This course is the basic course for the “Assistive Technology Interdisciplinary Program”. If students consider to involve assistive technology-related industries in the future, we encourage students to enroll this course."
+    },
+    "id": "374038",
+    "name": {
+      "zh": "輔助科技導論",
+      "en": "Introduction to Assistive Technology"
+    },
+    "stage": "1",
+    "credit": "2.0",
+    "hours": "2",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "創新創業(研)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2398",
+        "code": "2398"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "陳圳卿",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11334",
+        "code": "11334"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [
+        "5",
+        "6"
+      ],
+      "thu": [],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=AA02002",
+    "syllabusLinks": []
+  },
+  {
+    "code": "B405002",
+    "description": {
+      "zh": "本課程以可落地的醫療情境為核心，培養學生運用大型語言模型（LLM）建置智慧醫療輔助系統之能力，並以可重複、可量化的實驗流程強化工程實作與可靠性思維。課程從醫療任務定義與提示工程實驗出發，帶領學生將醫療資料轉譯為明確的模型規格，並透過對照測試比較不同提示策略在正確性、一致性與可讀性上的差異。接著進入醫療文本資料處理與去識別實作，涵蓋資料清理、敏感欄位遮罩與資料治理，確保資料使用符合隱私與合規要求。核心技術部分聚焦檢索增強生成 (RAG)，引導學生完成文件切分、向量化索引、檢索參數調校與引用證據回覆，建立可追溯、可驗證的回答機制以降低幻覺風險。此外本課程亦強調可靠性評估與安全防護，包含小型測試集建置、錯誤類型歸因、prompt injection 測試與拒答策略設計，建立可維運的風險控管能力。最後課程將以 6 小時期末專題進行實作展示與成果發表，要求學生交付可操作之實驗與技術報告，呈現端到端系統整合能力與醫療應用的實務價值。",
+      "en": "This course focuses on deployable healthcare use cases and trains students to build smart healthcare assistants with large language models (LLMs) through reproducible, measurable experiments. Students start with task definition and prompt-engineering labs, translating healthcare data into clear model input/output specifications and running controlled comparisons for correctness, consistency, and readability. The course then covers healthcare text processing and de-identification (data cleaning, sensitive-field masking, and governance) to meet privacy and compliance needs. Core modules emphasize Retrieval-Augmented Generation (RAG), including document chunking, embedding-based indexing, retrieval tuning, and evidence-cited answers to improve traceability and reduce hallucinations. Reliability and security are addressed via compact test sets, error attribution, prompt-injection testing, and refusal-policy design. The course ends with a 6-hour capstone demo and presentation, requiring exe"
+    },
+    "id": "374054",
+    "name": {
+      "zh": "智慧醫療大語言模型應用",
+      "en": "Large Language Model Applications for Smart Healthcare"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "3",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "電資學院(研)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2882",
+        "code": "2882"
+      }
+    ],
+    "teacher": [],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=B405002",
+    "syllabusLinks": []
+  },
+  {
+    "code": "C504011",
+    "description": {
+      "zh": "本課程介紹智慧醫療雲端物聯網之基本概念、系統架構與應用基礎。內容包括醫療感測資料蒐集、物聯網通訊傳輸、在地化伺服器與私有雲平台整合、醫療資料治理及安全管理等。透過理論與實作並重之教學方式，使學生瞭解智慧醫療物聯網系統之基本運作原理與建構方式，並具備後續修習智慧醫療、人工智慧應用及系統部署相關課程之基礎能力。",
+      "en": "This course introduces the fundamental concepts, system architectures, and basic applications of cloud-enabled Internet of Things (IoT) technologies in smart healthcare. The course covers medical sensing data acquisition, IoT communication and transmission, integration of on-premises servers with private cloud platforms, as well as healthcare data governance and security management. Through a balanced combination of theoretical instruction and hands-on practice, students will learn the basic operating principles and system construction methods of smart healthcare IoT systems and develop the foundational competencies required for further study in smart healthcare, artificial intelligence applications, and system deployment."
+    },
+    "id": "374055",
+    "name": {
+      "zh": "智慧醫療雲端物聯網概論",
+      "en": "Introduction to Smart Healthcare Cloud IoT"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "3",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "電資學院(研)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2882",
+        "code": "2882"
+      }
+    ],
+    "teacher": [],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=C504011",
     "syllabusLinks": []
   }
 ]

@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "尤信程",
+    "email": "scyou@ntut.edu.tw",
+    "latestUpdate": "2026-12-03 14:19:20",
+    "objective": "人類在從事數學演算、推理交談、觀察等各類動作時，均展現出 \"智慧\" 的現象。人工智慧即是利用電腦結合基本理論在有限度的範圍內從事上述各項工作，其中涵蓋了－自然語言了解、類神經網路、大語言模型、與強化學習等，而本課程則主要在於提供必要之基礎，主要內容包括：1. 搜尋法則，2. 知識系統與知識表達， 3. 馬可夫鍊及其應用，4. 最佳化技術，5. 深度學習， 6. 增強式學習，7. 大語言模型 。\nArtificial intelligence seeks to introduce the elements of intelligence into programs and systems in application domain. Topics will include 1. Searching methods 2. Knowledge-based systems and representation of knowledge 3. Markov chain and its applications, 4. Optimization techniques, 5.Deep learning, 6. Reinforcement learning, 7. LLMs.",
+    "schedule": "Week 1\n Class announcement\n Introduction to artificial intelligence\nWeek 2 \n Knowledge representation\n Semantic network\n Propositional logic & first-order logic\n Expert system\n Frames\n Problem solving & search\n BFS, DFS, UCS\nWeek 3 \n Problem solving & search (Cont’d)\n Heuristics Search and A*\n Game trees\n Minimax\n α-β pruning\n Dynamic programming\nWeek 4\n Overview of optimalization\n Continuous optimalization\n Gradient descent\n Lagrange multiplier\nWeek 5\n Discrete functions\n Branch-and-bound method\n Dynamic programming (again)\nWeek 6\n Metaheuristic optimization algorithms\n Genetic algorithm\n Simulated annealing\n Others\n Intro to probability\nWeek 7 Holiday\nWeek 8\n Markov chain\n Monte Carlo (MC) methods\n Computing pi via MC\nWeek 9\n MCMC (Markov Chain Monte Carlo) & Metropolis–Hastings algorithm\n Computing pi via MCMC \n Gibbs sampling\n Application in topic modeling (LDA) with Gibbs sampling\n Bayesian Networks & inference\nWeek 10 MT\nWeek 11 \n MT sol\n Quick review of feedforward neural networks\nWeek 12\n CNN and deep learning\n Markov decision process (MDP) \n Introduction to reinforcement learning\nWeek 13\n Q learning\n DQN\n Policy-based RL\n REINFORCE \nWeek 14\n More on reinforcement learning\n Applications of reinforcement learning\nWeek 15\n Large-language models (LLMs)\nWeek 16\n Final exam\nWeek 17\n Project in progress\nWeek 18\n Project presentation",
+    "scorePolicy": "MT 45 %\nFinal 45 %\nTerm Project 10 %",
+    "materials": "Lecture noted available.",
+    "consultation": "Contact me withEmail: scyou@mail.ntut.edu.twto arrange time for consulting.",
+    "延伸教學與資源": "● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "無（None）",
+    "課程是否導入AI": "",
+    "remarks": "Exam time is 3 hoursExam dates MT: 4/27Final 6/8Project presentation: 6/22 10:10 AM onlineProject 報告連結 TBA",
+    "foreignLanguageTextbooks": false
+  }
+]

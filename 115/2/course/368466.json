@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "黃志宏",
+    "email": "chhuang@ntut.edu.tw",
+    "latestUpdate": "2026-12-03 10:40:46",
+    "objective": "分子生物學為現代生物科技尤其是基因工程的基礎學問。課程內容深入探討生物的四大類分子：DNA 及 RNA，蛋白質，脂質，以及醣類分子。並且詳細探討現代分子生物學之中心思想，包含 DNA 複製、轉錄、轉譯等。",
+    "schedule": "第 01 周 The Mendelian View of the world\n第 02 周 Nucleic Acids Convey Genetic Information\n第 03 周 The importance of Weak Chemical Interaction\n第 04 周 The importance of High-energy Bonds\n第 05 周 Weak and Strong Bonds Determine Macromolecular Structure\n第 06 周 The Structure of DNA and RNA, (第 1 次段考)\n第 07 周 Genome Structure, Chromatin, and the Nucleosome\n第 08 周 The Replication of DNA\n第 09 周 The mutability and Repair of DNA\n第 10 周 Homolohous Recombination at the Molecular Level (第 2 次段考)\n第 11 周 Site Specific Recombination and Transposition of DNA\n第 12 周 Mechanisms of Transcription\n第 13 周 RNA Splicing\n第 14 周 Translation\n第 15 周 The Genetic Code\n第 16 周 Transcriptional Regulation in Prokaryotes and Eukaryotes (第 3 次段考)\n第 17 周 自我學習!\n第 18 周 自我學習 + 評量",
+    "scorePolicy": "考試成績 與 報告成績，用 AI 幫忙寫的，0 分。",
+    "materials": "Molecular Biology of the Gene    Watson et al.,     7th edition\n偉明圖書代理",
+    "consultation": "17-18 週 自我學習! 若是遠距較學，上課的網路連結 每次上課前一天即會用 LINE 傳給班代，再公告給大家。請大家務必準時上課。上課講義請於 北科 i 學園 PLUS 自行下載。諮詢位置: 辦公室 (生技館 102 室)",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "課程對應SDGs指標": "SDG1：消除貧窮（No Poverty）SDG3：良好健康和福祉（Good Health and Well-being）SDG4：優質教育（Quality Education）SDG14：水下生命（Life below Water）SDG15：陸域生命（Life on Land）",
+    "課程是否導入AI": "",
+    "remarks": "有上課問題 也可 email 給我:  chhuang@mail.ntut.edu.tw 期末考 之考卷，可以於線上課程檢討考卷後，來辦公室 (生技館 102 室) 翻閱。",
+    "foreignLanguageTextbooks": true
+  }
+]

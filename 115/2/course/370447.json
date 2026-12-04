@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "劉人瑋",
+    "email": "jwliu@ntut.edu.tw",
+    "latestUpdate": "2026-12-03 09:53:09",
+    "objective": "1.\t微分幾何基礎\n2.\t積分的漸近估計\n3.\t幾何光學\n4.\t幾何繞射理論\n1.\tFundamentals of Differential Geometry\n2.\tAsymptotic Evaluation of Integrals\n3.\tGeometrical Optics\n4.\tGeometrical Theory of Diffraction and Its Uniform Version",
+    "schedule": "Week 1-4: Fundamentals of Differential Geometry\n Week 5-7: Geometrical Optics\n*Week 8: Midterm\n Week 9-15: Geometrical Theory of Diffraction\n*Week 15: Presentation\n*Week 16: Final\n Week 17-18: Review",
+    "scorePolicy": "Midterm: 50%\nFinal: 50%",
+    "materials": "Course material can be downloaded from:\nhttps://jake-w-liu.github.io/courses/course_gtd/\n\nReferences:\n[1] C. A. Balanis, Advanced Engineering Electromagnetics, 2nd ed., Wiley, 2012.  \n[2] P. H. Pathak and R. J. Burkholder, Electromagnetic Radiation, Scattering, and Diffraction, Wiley, 2021.\n[3] D. A. McNamara, C. W. Pistorius, and J. A. G. Malherbe, Introduction to the Uniform Geometrical Theory of Diffraction, Artech House, 1990.",
+    "consultation": "Please contact first via email.",
+    "延伸教學與資源": "● 無 (None)",
+    "課程對應SDGs指標": "SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": true
+  }
+]

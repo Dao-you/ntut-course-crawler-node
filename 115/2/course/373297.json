@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "胡念祖",
+    "email": "nthu@ntut.edu.tw",
+    "latestUpdate": "2026-12-02 09:42:21",
+    "objective": "本課程主要介紹最佳控制之相關原理與應用，內容包括如下：最佳控制簡介，性能指標，動態規劃法，變分法, 變分法在最佳控制之應用，最佳控制之數值解與個案研究等。\nEnglish Description:  This subject is arranged to introduce the principles and applications of optimal control. The subject includes the following subtopics: introduction of optimal control, performance measure, dynamic programming, calculus of variations, variational approach to optimal control problems, numerical solution of optimal control, and case studies.",
+    "schedule": "1.\t02/22   INTRODUCTION\n2.\t03/01   HOLIDAY\n3.\t03/08   STATIC OPTIMIZATION\n4.\t03/15   OPTIMAL CONTROL OF DISCRETE-TIME SYSTEMS\n5.\t03/22   OPTIMAL CONTROL OF DISCRETE-TIME SYSTEMS\n6.\t03/29   OPTIMAL CONTROL OF DISCRETE-TIME SYSTEMS\n7.     04/05   HOLIDAY\n8.     04/12   OPTIMAL CONTROL OF DISCRETE-TIME SYSTEMS\n9.\t04/19   Midterm Exam\n10.\t04/26   OPTIMAL CONTROL OF CONTINUOUS-TIME SYSTEMS\n11.\t05/03   OPTIMAL CONTROL OF CONTINUOUS-TIME SYSTEMS \n12.\t05/10   THE TRACKING PROBLEM AND OTHER LQR EXTENSIONS \n13.\t05/17   THE TRACKING PROBLEM AND OTHER LQR EXTENSIONS\n14.\t05/24   THE TRACKING PROBLEM AND OTHER LQR EXTENSIONS\n15.\t05/31   FINAL-TIME-FREE AND CONSTRAINED INPUT CONTROL\n16.\t06/07   FINAL-TIME-FREE AND CONSTRAINED INPUT CONTROL\n17.\t06/14   Paper presentation & Final Project (Flexible Teaching Week, Distance learning)\n18.\t06/21   Paper presentation & Final Project (Flexible Teaching Week, Distance learning)\n\nPS: The contents will be adjusted according to actual needs",
+    "scorePolicy": "- Class participation: 15%\n- Assignments: 30% (No assignment turned in late will be accepted)\n- Midterm exam: 25%\n- Paper Presentation: 30%",
+    "materials": "1. Lewis & Vrabie & Syrmos, Optimal Control 3/E, WILEY, 2012.\n2. Belegundu, A., & Chandrupatla, T., Optimization Concepts and Applications in Engineering (3rd ed.). Cambridge: Cambridge University Press. 2019.",
+    "consultation": "TEL: (02)27712171 Ext. 4324Email: nthu@ntut.edu.twOffice Hours:Wednesday 09:00-17:00Integrate Technology Complex, Room 604-1",
+    "延伸教學與資源": "● 無 (None)",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）",
+    "課程是否導入AI": "",
+    "remarks": "Remote Learning will be performed via Microsoft Teams, if required (see https://news.ntut.edu.tw/p/422-1000-1085.php?Lang=zh-tw).",
+    "foreignLanguageTextbooks": true
+  }
+]

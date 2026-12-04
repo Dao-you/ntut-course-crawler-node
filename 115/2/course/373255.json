@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "胡念祖",
+    "email": "nthu@ntut.edu.tw",
+    "latestUpdate": "2026-12-02 09:18:32",
+    "objective": "本課程主要是介紹 H∞的理論及如何以精簡易懂的數學工具掌握強健控制設計，進而認識 H∞控制的物理特性及優缺點，並其他控制方法作比較。\nThis course mainly introduces the theory of H∞ and how to utilize the mathematical tool to design the H∞ controller. Besides, the physical meaning and the comparison with others control methods are also will be introduced in this course.",
+    "schedule": "1.\t02/25   Introduction\n2.\t03/04   Linear Algebra\n3.\t03/11   Linear Algebra\n4.\t03/18   LinearSystems\n5.\t03/25   LinearSystems\n6.\t04/01   LinearSystems\n7.\t04/08   H2 and Hinf Spaces\n8.\t04/15   H2 and Hinf Spaces\n9.\t04/22   Midterm Exam\n10.\t04/29   Internal Stability\n11.\t05/06   Internal Stability\n12.\t05/13   Performance Specifications and Limitations\n13.\t05/20   Holiday (運動會補假)\n14.\t05/27   Performance Specifications and Limitations\n15.\t06/03   Performance Specifications and Limitations\n16.\t06/10   Performance Specifications and Limitations\n17.\t06/17   Paper Presentation (彈性學習週，遠距教學)\n18.\t06/24   Paper Presentation (彈性學習週，遠距教學)\nPS: The contents will be adjusted according to actual needs",
+    "scorePolicy": "- Class participation: 15%\n- Assignments: 30% (No assignment turned in late will be accepted)\n- Midterm exam: 20%\n- Paper presentation & Final Project: 35%",
+    "materials": "1. K. Zhou and J. C. Doyle, Essentials of Robust Control, Prentice-Hall, Inc., Upper Saddle River, 1998.\n2. Kemin Zhou, Keith Glover, John C. Doyle, Robust and optimal control, Prentice Hall Upper Saddle River, NJ,1996.",
+    "consultation": "TEL: (02)27712171 Ext. 4324Email: nthu@ntut.edu.twOffice Hours:Wednesday 09:00-17:00Integrate Technology Complex, Room 604-1",
+    "延伸教學與資源": "● 無 (None)",
+    "課程對應SDGs指標": "無（None）",
+    "課程是否導入AI": "",
+    "remarks": "Remote Learning will be performed via Microsoft Teams, if required (see https://news.ntut.edu.tw/p/422-1000-1085.php?Lang=zh-tw).",
+    "foreignLanguageTextbooks": true
+  }
+]

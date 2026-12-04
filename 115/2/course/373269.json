@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "宋國明",
+    "email": "gmsung@ntut.edu.tw",
+    "latestUpdate": "2026-12-03 11:37:10",
+    "objective": "Differential Amplifier (差動放大器), Multistage Amplifier (多級放大器), Frequency Response (頻率響應), 頻率補償, Feedback (回授), Filter (濾波器), 電路模擬、電阻佈局、電容佈局、二極體佈局、場效電晶體佈局等。",
+    "schedule": "第 1 週: 簡介\n第 2-3 週：差動放大器\n第 4-5 週：多級放大器\n第 6-7 週：頻率響應\n第 8 週：期中考\n第 9-10 週：頻率補償\n第 11-12 週：回授\n第 13-14 週：Hspice 模擬\n第 15 週：電阻佈局、電容佈局、二極體佈局、場效電晶體佈局\n第 16：期末考\n第 17-18 週：電路佈局練習",
+    "scorePolicy": "(1). 平常成績佔 20% (含點名、作業與上課狀況等)。\n(2). 期中考試佔 40% (Close book, 2 小時)。\n(3). 期末考試佔 40% (Open book, 3 小時)。",
+    "materials": "(1). Behzad Razavi 著, Design of Analog CMOS Integrated Circuits, 滄海書局 (2709-0781)。",
+    "consultation": "1. 彈性週期指定電路佈局與參數分析。2. 利用 AI 進行電路模擬分析。3. 彈性週期指定工作的學習結果不列入總成績。",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "課程對應SDGs指標": "SDG2：消除飢餓（Zero Hunger）SDG8：尊嚴就業與經濟發展（Decent Work and Economic Growth）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "1. 因應學校教室調整，第 17-18 週改為自主學習。2. 請自行利用 AI 下載教學佈局影片。3. 老師連絡方式：(02) 27712171#2121、0939-941496 或　gmsung@ntut.edu.tw。",
+    "foreignLanguageTextbooks": true
+  }
+]
