@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "蘇文達",
+    "email": "f10549@ntut.edu.tw",
+    "latestUpdate": "2026-12-04 12:56:08",
+    "objective": "邀請校內外學者專家 (視情況安排) 至校針對某一專長領域進行專題演講，讓學生藉由聽講及心得報告之寫作，開展視野，並與時代之脈動相契合。或由學生進行研究題目報告。",
+    "schedule": "第一週: 課程介紹\n第二週: 專題報告組別分組\n第三~ 七週: 學生主題式報告\n第八週: 期中考\n第十~ 十六週: 學生主題式報告\n第十七與十八週: 期末心得書面報告繳交",
+    "scorePolicy": "專題報告 70%\n出席 30%",
+    "materials": "投影片",
+    "consultation": "可 mail 或親洽生技館 206 詢問",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG7：可負擔的潔淨能源（Affordable and Clean Energy）SDG8：尊嚴就業與經濟發展（Decent Work and Economic Growth）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "如因疫情影響, 需遠距教學時, 則使用 Microsoft Teams 方式進行有需要可透過校內電話分機 2554 或 e-mail:f10549@ntut.edu.tw 聯繫",
+    "foreignLanguageTextbooks": false
+  }
+]

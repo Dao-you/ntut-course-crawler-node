@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "李穎玟",
+    "email": "ywlee@ntut.edu.tw",
+    "latestUpdate": "2026-12-04 08:44:39",
+    "objective": "本課程將介紹：1. 電磁波光學 2. 高斯光束 3. 雷射與放大器原理４.雷射特性 ５.雷射的應用",
+    "schedule": "週次\t課程主題\t\n\n1\t說明此課程之執行細節並了解學生背景\n\t確認學生可配合執行教學實踐研究計畫\t\n\n2-3\t基礎概念\t光的二向性與相關物理定義\n\t雷射光束的同調性\n\t生活中的雷射\n\n4-8\t雷射系統的三要素及設計要點\n\t雷射增益計算與共振腔設計\n\t雷射輸出之功率最佳化與效率優化\t\n\n9\t期中團體口頭報告\t\n\n10-16 固態與光纖雷射系統設計、優化與應用\n\t半導體雷射系統設計、優化與應用\n\t高功率 CW 雷射之設計、優化與應用\n\tQ 開關雷射之設計、優化與應用\n\t鎖模雷射之設計、優化與應用\t\n\t\n17-18 期末個人口頭報告",
+    "scorePolicy": "1. 期中團體口頭報告: 25%\n2. 期末個人口頭報告 :45%\n3. 課堂活動與出席 30%",
+    "materials": "教師自編教材",
+    "consultation": "請聯絡老師: 分機４６２７ywlee@ntut.edu.tw",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  }
+]

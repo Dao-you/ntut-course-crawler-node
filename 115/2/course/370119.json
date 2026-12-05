@@ -2,7 +2,7 @@
   {
     "name": "伊柏文",
     "email": "yibeltal_chanie@mail.ntut.edu.tw",
-    "latestUpdate": "2026-12-03 15:14:46",
+    "latestUpdate": "2026-12-04 10:25:56",
     "objective": "1. 各程式語言之發展由來 2. 語法與語意之描述 3. 識別字, 形態檢查及範疇 4. 資料形態 5. 運算式及設定敘述 6. 敘述層級之控制架構 7. 副程式 8. 抽象資料形態 9. 並行及例行處理 10. 各程式語言之比較\n1.evolution of the major programming languages 2.description syntax and sanmantics 3.names(identifier),type checking, and scope 4.data types 5.expressions and the assigning statement 6.statement-level control structure 7.subprograms 8.abstract data types 9.concurrency and exception handling 10.comparison of the major programming languages",
     "schedule": "1\tIntroduction to Programming Languages and Their Evolution\n2\tHistory and Development of Major Programming Languages\n3\tProgramming Language Syntax and Semantics\n4\tIdentifiers, Variables, Type Checking, and Scope\n5\tData Types and Data Type Systems\n6-7\tExpressions, Operators, and Assignment Statements\n8-9\tStatement-Level Control Structures: Selection and Iteration\n10-11\tSubprograms, Functions, Procedures, and Parameter Passing\n12\tAbstract Data Types and Data Encapsulation\n13\tFunctional and Logic Programming Paradigms\n14\tException Handling and Error Management\n15\tComparison and Evaluation of Major Programming Languages\n16\tFinal project",
     "scorePolicy": "Class Attendance and Participation:15%\n\nHomework and Programming Assignments: 40%\n\nLab Programming Project and Implementation: 20%\n\nFinal Examination: 25%",

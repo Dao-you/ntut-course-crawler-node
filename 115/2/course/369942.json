@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "許益瑞",
+    "email": "ijuihsu@ntut.edu.tw",
+    "latestUpdate": "2026-12-04 15:30:53",
+    "objective": "The course will be started from the review of senior high school chemistry. Then, the modern quantum chemistry will be introduced to make students familiarized the modern chemistry approach on the interpretation of the physical chemistry phenomena in material and biological science. This includes the introduction to quantum world, Schrodinger equation, chemical bonding, molecular shape and structure and so on. Later, the thermodynamics be applied to the interpretation of  physical and chemical equilibrium, acids and bases, aqueous equilibrium and electrochemistry.",
+    "schedule": "week 1 The shape of molecules\nweek 2  Theory of Covalent Bonding-Molecular Orbital Theory\nweek 3  The Transition Elements and Their Coordination Compounds (I)\nweek 4  The Transition Elements and Their Coordination Compounds (II)\nweek 5 Gas Kinetic Theory\nweek 6 Gas Kinetic Theory\nweek 7  Intermolecular Forces: Liquids, Solids, and Phase Changes\nweek 8  The properties of Mixtures: Solutions and Colloids\nweek 9  Midterm\nweek 10  Rates and Mechanisms of Chemical Reactions(I)\nweek 11 Rates and Mechanisms of Chemical Reactions(II)\nweek 12 Thermodynamics : Entropy, Free Energy, and the Direction of Chemical Reactions (I)\nweek 13 Thermodynamics : Entropy, Free Energy, and the Direction of Chemical Reactions (II)\nweek 14 Electrochemistry : Chemical Change and Electrical Work\nweek 15 Electrochemistry : Chemical Change and Electrical Work\nweek 16 Final Exam.\nweek 17 Special Selected Topic (I)\nweek 18 Special Selected Topic (II)",
+    "scorePolicy": "(1) 期中考 : 40%\n(2) 期末考:  40%\n(3) 平時成績: 15%\n(4) 彈性學習: 5%",
+    "materials": "Textbook : Martin S. Silberberg, CHEMISTRY- The Molecular Nature of Matter and Change  8th ed.",
+    "consultation": "1. Office Hours : Mon. 34; Fri. 342. By appointment",
+    "延伸教學與資源": "● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "課程對應SDGs指標": "SDG1：消除貧窮（No Poverty）SDG3：良好健康和福祉（Good Health and Well-being）SDG4：優質教育（Quality Education）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）SDG11：永續城市與社區（Sustainable Cities and Communities）SDG13：氣候行動（Climate Action）SDG15：陸域生命（Life on Land）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": true
+  }
+]

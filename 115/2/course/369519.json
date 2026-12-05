@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "郭五鳳",
+    "email": "ckuo66ntut@ntut.edu.tw",
+    "latestUpdate": "2026-12-04 18:59:41",
+    "objective": "Integrated Business Management (code: 369519)\n\nThis course provides an integrated overview of core business management functions, including marketing management, sales management, project management, supply chain and logistics management. The course emphasizes cross-functional coordination, managerial decision-making, and leadership skills necessary for effective organizational performance. Students will learn why integration is critical in competitive business environments. Real-world examples will demonstrate the consequences of poor coordination. Students develop analytical and practical competencies through case studies, applied exercises, and a team-based capstone project.",
+    "schedule": "W01   2/22\t Integrated & cross-functional Business Management\nW02\t  3/01\t National Holiday\nW03\t  3/08\t Marketing management fundamentals \nW04\t  3/15\t Sales management and revenue generation  \nW05\t  3/22        Sales-Marketing alignment and CRM systems \nW06\t  3/29\t Project management principles \nW07\t  4/05\t National Holiday\nW08\t  4/12        Project leadership and risk management\nW09\t  4/19\t Mid-term Exam.\nW10\t  4/26\t Supply chain management fundamentals\nW11\t  5/03\t Logistics and operations management\nW12\t  5/10\t Global supply chain risk and ethics\nW13\t  5/17\t Cross-functional decision making \nW14\t  5/24\t Data-driven management and analytics\nW15\t  5/31\t Leadership and Organizational Integration\nW16\t  6/07\t Final Exam.\nW17\t  6/14        Industry case study I\nW18  6/21\t Industry case study II",
+    "scorePolicy": "Students will engage in team and individual presentations, contributing 30% to the midterm and 40% to the final exam. The remaining 30% of the overall grade will be determined by class attendance.",
+    "materials": "Business in Action (Bovee/Thill)  \nUnderstanding Management (Daft)",
+    "consultation": "Catherine W. Kuo, Ph.D. (ckuo66ntut@ntut.edu.tw)",
+    "延伸教學與資源": "● 無 (None)",
+    "課程對應SDGs指標": "SDG1：消除貧窮（No Poverty）SDG3：良好健康和福祉（Good Health and Well-being）SDG4：優質教育（Quality Education）SDG8：尊嚴就業與經濟發展（Decent Work and Economic Growth）SDG17：夥伴關係（Partnerships for the Goals）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": true
+  }
+]

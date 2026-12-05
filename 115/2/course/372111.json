@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "陳澤興",
+    "email": "tzershing.chen@ntut.edu.tw",
+    "latestUpdate": "2026-12-04 14:52:11",
+    "objective": "探討各種電機特性及工作原理，內容包含：(1) 磁路分析 (2) 電機 - 機械能量轉換 (3) 繞組及氣隙磁動勢 (4) 繞組電感及電壓方程式 (5) 繞組因數 (6) 直流機 (7) 感應機 (8) 同步機。\nPrinciples, Construction and Application of transformer,\nDC motors, DC generators, induction motors, induction generators, synchronous motors and synchronous generators.",
+    "schedule": "第 01 週 02/27 : 教學大綱與進度說明\n第 02 週 03/06 : 第一講_電機機械的原理 (磁場與磁路、旋轉體功率與轉矩)\n第 03 週 03/13 : 第一講_電機機械的原理 (磁場與磁路、旋轉體功率與轉矩)\n第 04 週 03/20 : 第二講_單相變壓器 (原理、試驗、電壓調整率、效率計算)\n第 05 週 03/27 : 第三講_單相變壓器效率 (並聯運轉、特殊變壓器、小考 1)\n第 06 週 04/03 : 第三講_單相變壓器效率 (並聯運轉、特殊變壓器\n第 07 週 04/10 : 第四講_三相變壓器 (構造、繞組、一般性質)\n第 08 週 04/17 : 期中考\n第 09 週 04/24 : 第五講_直流電機原理 (種類、特性與用途)\n第 10 週 05/01 : 勞動節放假\n第 11 週 05/08 : 第六講_直流發電機 (電壓調整率、並聯運轉)\n第 12 週 05/15 : 第七講_交流電基本概念 (種類、特性、轉速控制)\n第 13 週 05/22 : 第八講_直流電動機 (應用、轉速控制)\n第 14 週 05/29 : 第九講_交流同步發電機 (優點、並聯運轉、短路暫態)\n第 15 週 06/05 : 第九講_交流同步發電機 (優點、並聯運轉、短路暫態)\n第 16 週 06/12 : 期末考\n第 17 週 06/19 : 彈性學習 1 (非同步遠距教學)\n第 18 週 06/26 : 彈性學習 2 (非同步遠距教學)\n※課程進度與小考要求將視學生學習情況適度調整。",
+    "scorePolicy": "1. 出缺席狀況 (18 %):無故缺席扣 3% /次 (向教務處請事假扣 2%/次)\n2. 期中考 (25 %)\n3. 期末考 (25 %)\n4. 小考 1 次 (22 %)\n5. 彈性學習 (10 %)\n※評量項目與配分將視學生學習情況適度調整。",
+    "materials": "使用教材: \n個人自編之講義\n參考書目: \n參考課堂講義內容之參考書目",
+    "consultation": "1. 課程諮詢時間 Office hour: 每周四 (第 A 節 : 19:00~20:00)※如有任何問題，請事先與授課教師約定時間與地點研究室地點：綜合科館 611-4 室研究室分機：35282. 開學後組成線上群組 Line group discussion: to be announced.",
+    "延伸教學與資源": "● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）SDG12：負責任的消費與生產（Responsible Consumption and Production）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  }
+]

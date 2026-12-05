@@ -2,7 +2,7 @@
   {
     "name": "伊柏文",
     "email": "yibeltal_chanie@mail.ntut.edu.tw",
-    "latestUpdate": "2026-12-03 15:33:05",
+    "latestUpdate": "2026-12-04 10:13:38",
     "objective": "1. 人工智慧簡介及基本概念\n2. 各種人工智慧技術介紹\n3. 人工智慧工具和框架\n4. 人工智慧在光電領域的應用\n1.\tIntroduction and basic concepts of artificial intelligence\n2.\tIntroduction to various artificial intelligence technologies\n3.\tArtificial intelligence tools and frameworks\n4.\tApplication of artificial intelligence in the field of optoelectronics",
     "schedule": "Week    Topics \n1\tIntroduction to Artificial Intelligence\n2\tFundamentals of AI: Intelligent Agents and Knowledge Representation\n3\tIntroduction to Machine Learning\n4\tData Preprocessing, Feature Extraction, and Data Visualization\n5-7\tMachine Learning Algorithms\n8\tModel Training, Evaluation, and Hyperparameter Optimization\n9-11\tArtificial Neural Networks and Deep Learning Fundamentals\n12\tConvolutional Neural Networks (CNN) and Computer Vision\n13\tGenerative AI and Large Language Models (LLMs)\n14\tAI Tools and Frameworks for Engineering Applications\n15\tAI Applications in Optoelectronics: Optical Sensing, FBG Sensors, and Intelligent Measurement\n16\tProject Demonstration",
     "scorePolicy": "Class Participation and Attendance:  15%\n\nHomework and Programming Assignments:   30%\n\nMini-lab project:  25%\n\nFinal Examination and Project Presentation:   30%",

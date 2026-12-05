@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "陳澤興",
+    "email": "tzershing.chen@ntut.edu.tw",
+    "latestUpdate": "2026-12-04 13:43:37",
+    "objective": "內容包括第二定律、各種動力循環以及冷凍循環。\nTo provide students with the concepts and abilities of analyzing second law of thermodynamics, power cycles, refrigeration cycles and heat pump cycles.",
+    "schedule": "第 01 週 : 課程簡介、熱力學第二定律\n第 02 週 : 有用能\n第 03 週 : 可用性\n第 04 週 : 第二定律效率 、小考 1\n第 05 週 : 奧圖循環 1 (汽油機原理)\n第 06 週 : 奧圖循環 2 (汽油機應用)\n第 07 週 : 迪塞爾循環 1 (柴油機原理)\n第 08 週 : 迪塞爾循環 2 (柴油機應用)\n第 09 週 : 期中考 \n第 10 週 : 蒸汽動力循環 1 (史特靈循環)\n第 11 週 : 蒸汽動力循環 2 (布雷頓循環)\n第 12 週 : 蒸汽動力循環 3 (朗肯循環)、小考 2\n第 13 週 : 蒸汽動力循環 4 (朗肯循環的性能提升 1)\n第 14 週 : 蒸汽動力循環 4 (朗肯循環的性能提升 2)\n第 15 週 : 冷凍與熱泵系統 (理想冷凍循環)\n第 16 週 : 期末考\n第 17 週 : 彈性學習 1 (非同步遠距教學)\n第 18 週 : 彈性學習 2 (非同步遠距教學)\n實際會適情況調整課程內容",
+    "scorePolicy": "1. 出缺席狀況 (18 %):無故缺席扣 3% /次 (向教務處請事假扣 2%/次)\n2. 期中考 (25 %)\n3. 期末考 (25 %)\n4. 小考 2 次 (22 %)\n5. 彈性學習 (10 %)\n※評量項目與配分將視學生學習情況適度調整。",
+    "materials": "使用教材: \n1. 個人自編之數位教材。\n參考書目:\n1. 各講義別之參考書目\n2.Cengel, Yunus A., and Boles, Michael A., Thermodynamics An Engineering Approach,  McGraw-Hill, 2015.",
+    "consultation": "1. 課程諮詢時間 Office hour: 每周一 (17:00~21:00) 2. 開學後組成線上群組 Line group discussion: to be announced.",
+    "延伸教學與資源": "● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "課程對應SDGs指標": "SDG1：消除貧窮（No Poverty）SDG3：良好健康和福祉（Good Health and Well-being）SDG5：性別平等（Gender Equality）SDG6：潔淨水與衛生（Clean Water and Sanitation）SDG7：可負擔的潔淨能源（Affordable and Clean Energy）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  }
+]

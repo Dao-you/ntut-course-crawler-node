@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "陳清祺",
+    "email": "newmanch2012@gmail.com",
+    "latestUpdate": "2026-12-04 20:18:59",
+    "objective": "本課程是應用電子學進階課程。主要重點在教授微處理器應用於電動車與冷凍空調系統，並強調以實務練習及範例設計為主的方式。本課程介紹 Arduino 與 Freescale 系統的開發與實驗開發平台，介紹微處理器電路設計最重要的觀念，以及系統程式的應用等相關重點。",
+    "schedule": "1\t微處理器概論與課程介紹\n2\tArduino 微處理器與程式介紹\n3\t利用溫度感測器控制風扇的運轉及轉速\n4\t使用可變電阻控制燈光的明暗\n5\t利用紅外線遙控家電\n6\tFreescale 微處理器與程式介紹\n7\tTimer & Interrupt 介紹\n8\t馬達轉速控制\n9\tLine image sensor 介紹與實作\n10\t車體組裝與測試\n11\t車控程式設計\n12\t單迴圈賽車道測試\n13\t多變化賽車道測試\n14\tFreescale 微處理器應用於空調系統設計\n15\tI2C 序列傳輸介紹\n16\t期末考試",
+    "scorePolicy": "1. 平時成績 (含出席): 30%\n2. 期中考: 30%\n3. 期末專題: 30%\n4. 彈性學習: 10%",
+    "materials": "教科書: 自編講義\n參考書目: \n智慧車載資通訊, 潘正祥, 台灣優奎士有限公司\n嵌入式系統概論 - 以 S3C2440 核心為架構 , 許永和, 旗標出版社",
+    "consultation": "請事先 email 預約時間, 並於請益時間到綜合科館 609 室討論!",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG17：夥伴關係（Partnerships for the Goals）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  }
+]

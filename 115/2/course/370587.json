@@ -2,7 +2,7 @@
   {
     "name": "楊元森",
     "email": "ysyang@ntut.edu.tw",
-    "latestUpdate": "2026-12-02 17:42:32",
+    "latestUpdate": "2026-12-04 11:50:55",
     "objective": "Theoretical and computational aspects of finite element method include rod, beam, frame, triangular and quadrilateral elements, assembly process, solution techniques, iso-parametric formulation, and plane stress applications. Program development and modification are expected as well as learning the use of existing codes.",
     "schedule": "W1-W3. Introduction to finite element analysis software\nW4-W5. Fundamental mathematics of finite element method \nW6-W7. Basic applications in structural analysis\nW8. Midterm\nW9-W11. 2D and 3D three dimensional linear elasticity\nW12-W13. Finite element solution of two dimensional elasticity problems\nW14-W15. Higher order and mapped elements in two and three dimensions\nW16. Final examination",
     "scorePolicy": "Activity in class: 20% +/- 5%\nMidterm with aids from AI:  25% +/- 5%\nFlexible learning: 5%\nFinal project: 50%  +/- 10%",

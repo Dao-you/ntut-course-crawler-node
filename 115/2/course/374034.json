@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "洪揮霖",
+    "email": "honger@ntut.edu.tw",
+    "latestUpdate": "2026-12-04 10:07:40",
+    "objective": "本課程的主要目的在教授學生創新創業的實務，讓學生實際組成團隊進行創業，並有老師全程指導實踐創業，學校並提供基本創業基金與創業場地，輔導學生實際體會創業的過程。課程內容包括：創新創業精神、創新思考、自我了解、團隊組成、經營模式建立、創業財務、創業專題進行、創業競賽等。\nThis course is to instruct students to practice the entrepreneurship and innovation. Students will form an entrepreneurship team. Teacher will guide the students throughout the entrepreneurship processes. University will offer students initial funds and incubation assistances. Students will gain practical experiences on how to establish entrepreneurship. The contents include entrepreneurial thoughts and actions, design thinking, self-understanding, team formation, business model development, entrepreneurship finance, entrepreneurship practices, entrepreneurship contests, and so on.",
+    "schedule": "日期\t 課程內容\t                                               授課老師   授課時間    授課時數\n2/25\t精實創業實戰\t                                        姚長安     四 A、B、C\t3 小時\n3/4\t報告 1：可行性評估\t                                姚長安     四 A、B、C\t3 小時\n3/11\tPrompt Engineering 與 Vibe Coding 實戰（Claude Code + Figma MAKE）\t                      \n                                                                        姚長安     四 A、B、C\t3 小時\n3/18\t品牌設計工作坊\t                                姚長安     四 A、B、C\t3 小時\n3/25\tPrompt Engineering 與 Vibe Coding 實戰（Claude Code + Figma MAKE）\t                               \n                                                                        姚長安     四 A、B、C\t3 小時\n4/1\t報告 2：可行性評估報告與網站、Line 官方帳號\t\n                                                                        姚長安     四 A、B、C\t3 小時\n4/8\t讓人無法拒絕的合作提案\t                姚長安     四 A、B、C\t3 小時\n4/15\t報告 3：異業合作提案與規劃\t                姚長安     四 A、B、C\t3 小時\n4/22\t廣告影片腳本工作坊\t                        姚長安     四 A、B、C\t3 小時\n4/29\t報告 4：異業合作提案與規劃\t                姚長安     四 A、B、C\t3 小時\n5/6\t推動成效報告 1\t                                姚長安\t四 A、B、C\t3 小時\n5/13\t推動成效報告 1\t                                姚長安\t四 A、B、C\t3 小時\n5/20\t推動成效報告 2\t                                姚長安\t四 A、B、C\t3 小時\n5/27\t推動成效報告 3\t                                姚長安\t四 A、B、C\t3 小時\n6/3\t推動成效報告 4\t                                姚長安\t四 A、B、C\t3 小時\n6/10\t簡報提案的技術\t                                姚長安\t四 A、B、C\t3 小時\n6/17\t校園擺攤 1\t姚長安\t四 A、B、C\t3 小時\n6/24\t校園擺攤 2\t姚長安\t四 A、B、C\t3 小時",
+    "scorePolicy": "根據各報告成果和出席狀況評分",
+    "materials": "使用授課講師自編教材",
+    "consultation": "可利用上課時間提問，或第一次上課提供 email 諮詢管道",
+    "延伸教學與資源": "● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "SDG8：尊嚴就業與經濟發展（Decent Work and Economic Growth）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  }
+]

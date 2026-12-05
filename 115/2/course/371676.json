@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "陳圳卿",
+    "email": "cceugene@ntut.edu.tw",
+    "latestUpdate": "2026-12-04 23:26:10",
+    "objective": "本課程之目標在於介紹人機介面設計過程中所需了解之相關專業知識，俾使學生能在進行互動介面設計中，具備充分之理論基礎，同時了解人機介面設計之相關研究與應用，使其具有能進行人機使用者介面實務製作與企劃之能力。課程內容包含介面設計概念模式、介面使用性、人機介面設計程序、使用者需求、介面原型設計、介面設計原則以及使用者測試與評估等。教學將以課堂講授、個案研討以及實作等方式進行，並以報告繳交與課堂發表及作品為評量依據。\nThis course is focused on introducing the knowledge for human-computer interaction (HCI) design. Students can understand the basic knowledge, application and research relevant to HCI design, which make them to be capable of practical interface design and planning. This course is set up under the structure of Human-Machine-Scenario theory and case study. The contents include concept model of interface design, interface usability, HCI process, user requirements, interface prototyping, principles of interface design and user testing. The course is preceded by means of lecturing, case study and practical work, and evaluated by students' reports, oral presentation and desi",
+    "schedule": "Week\tMonth/Date\tContent\n1\t2/25\tCourse introduction 課程介紹\n2\t3/4\tHuman computer system, display interface, control interface 人機系統、顯示介面、控制介面\n3\t3/11\tHCI theory, human cognition and mental model 人機介面設計基礎理論、認知與心智模型\n4\t3/18\tUsability engineering, website usability, usability testing 使用性研究、網頁使用性、使用性測試\n5\t3/25\tInformation architecture, card sorting 資訊架構、卡片排序\n6\t4/1\tHeuristic evaluation 啟發式評估操作\n7\t4/8\tInvited speech 演講\n8\t4/15\tGraphic User Interface、Mood board 圖形使用者介面設計、情緒看板製作\n9\t4/22\tOther HCI, micro interaction, NUI 科技與人機介面 (微互動、自然人機介面)\n10\t4/29\tHCI paper study and report 介面設計研究論文研讀報告\n11\t5/6\tHCI paper study and report 介面設計研究論文研讀報告\n12\t5/13\tHCI, usability study project proposal 人機介面、使用性測試專題研究提案\n13\t5/20\tCompensatory day off for Sports Day 運動會補假\n14\t5/27\tProgress discussion 進度討論\n15\t6/3\tProgress discussion 進度討論\n16\t6/10\tHCI, usability study project presentation 人機介面、使用性測試專題研究報告\n17\t6/17\tFlexible learning 彈性學習\n18\t6/24\tFlexible learning 彈性學習",
+    "scorePolicy": "Paper study and report 40%, Final project 50%, Attendance 10%",
+    "materials": "Jenny Preece, 1994, Human-Computer Interaction, Pearson: London.\nJakob Nielsen, 1993, Usability Engineering. Morgan Kaufmann: San Francisco.\nLouis Rosenfeld, Peter Morville, Jorge Arango, 1998, Information Architecture. O'Reilly Media Inc: Sebastopol.\nMark Sanders, Ernest McCormick, 1986, Human Factors In Engineering and Design. McGraw-Hill Education.",
+    "consultation": "Chun-Ching Chencceugene@ntut.edu.twGoogle Classroom",
+    "延伸教學與資源": "● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "課程對應SDGs指標": "SDG3：良好健康和福祉（Good Health and Well-being）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）SDG12：負責任的消費與生產（Responsible Consumption and Production）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": true
+  }
+]

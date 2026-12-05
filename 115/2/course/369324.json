@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "蔡福裕",
+    "email": "fuyutsai@ntut.edu.tw",
+    "latestUpdate": "2026-12-04 10:05:12",
+    "objective": "本課程旨在教導學生具備獨立思考有機化學的能力; 因此課程分為基本觀念 (結構式與鍵結),有機化學反應與反應機構以及化合物的製備與分析等三大部分。\nThe aim of this course is to educate students to think independently about organic chemistry. The course is divided into three parts;introductory material (concepts of structure and bonding);organic reactions and mechanism (sigma-bond chemistry followed by  pi-bond chemistry);and topics of more specialized interest.",
+    "schedule": "第 1 週: 進度概述及評分標準說明\nDelocalized Electrons\n第 2-3 週: Delocalized Electrons\n第 4-6 週: Substitution and Elimination Reactions\n第 7-8 週: Reactions of Alcohol, Ethers, Epoxides, Amines, and S-Containing compounds.\n第 9 週: 期中考\n第 10-12 週: Mass Spectrometry; Infrared Spectroscopy; UV / Vis Spectroscopy\n第 13-15 週: NMR Spectroscopy\n第 16 週: 期末考",
+    "scorePolicy": "出缺席: 10%\n期中考: 40%\n期末考: 40%\n彈性學習: 10%",
+    "materials": "Organic Chemistry\nNinth Edition\nPaula Yurkanis Bruice",
+    "consultation": "可至分子館 402 室或 4 樓教師辦公室諮詢",
+    "延伸教學與資源": "● 無 (None)",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": true
+  }
+]
