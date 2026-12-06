@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "蔡逸萍",
+    "email": "ctsai@ntut.edu.tw",
+    "latestUpdate": "2026-12-06 00:16:01",
+    "objective": "This is an introductory course to English-Chinese interpreting. The course provides a practical insight into different modes of interpreting and introduces skills and aptitude integral to interpreting progressively. Students learn basics of sight translation and short consecutive interpreting. Topics include public speaking, active listening skills, paraphrasing, multitasking, recall and memory, and gist extraction followed by basic CI note-taking techniques.",
+    "schedule": "WEEK\tSESSION THEME\n1\tIntroduction\n2     \tInterpreting as a Profession\n3     \tPublic speaking/Paraphrasing \n4     \tParaphrasing/Sight Translation (ST) \n5    \tST I\n6\tST II\n7\tST III \n8   \tST IV \n9    \tMidterm \n10    Review of Midterm  \n11    Active listening and analysis\n12   \tMemory retention and recall \n13   \tShort Consecutive Interpreting (CI)\n14   \tNote-taking for CI: Skills and strategies I\n15   \tNote-taking for CI: Skills and strategies II\n16   \tFinal examination",
+    "scorePolicy": "Assessment\n\t30% on midterm\n\t30% on finals\n\t10% on attendance\n\t10% on practice logs  \n          5% on self-review and peer-review (finals)\n\t15% on continual assessments: in-class performance; homework assignments",
+    "materials": "See class handouts.",
+    "consultation": "Office Hours (RM810):12.00-15.00 (Wed.)15.00-16.00 (Thurs.)",
+    "延伸教學與資源": "● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "課程對應SDGs指標": "SDG3：良好健康和福祉（Good Health and Well-being）SDG4：優質教育（Quality Education）SDG5：性別平等（Gender Equality）SDG11：永續城市與社區（Sustainable Cities and Communities）SDG16：和平正義與有力的制度（Peace, Justice and Strong Institutions）SDG17：夥伴關係（Partnerships for the Goals）",
+    "課程是否導入AI": "",
+    "remarks": "1. For Interpreting courses or classes requiring comparative analysis, Chinese source texts may be used as materials for instruction.2. Lectures, discussions, and classroom interactions are conducted 75% in English, meeting the standards for EMI courses, with all handouts, slides, and assignment instructions provided in English.",
+    "foreignLanguageTextbooks": false
+  }
+]

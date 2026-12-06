@@ -2,10 +2,10 @@
   {
     "name": "陳維昌",
     "email": "wcchen@ntut.edu.tw",
-    "latestUpdate": "2026-11-30 00:16:07",
+    "latestUpdate": "2026-12-05 22:16:17",
     "objective": "The course aims to provide an introduction to probability which is a useful and fundamental mathematical tool for EE students. The course contains the following topics:\n\n1. Experiments, Models, and Probabilities\n2. Discrete Random Variables \n3. Continuous Random Variables\n4. Pairs of Random Variables\n5. Random Vectors\n6. Sums of Random Variables",
     "schedule": "Week 01. Experiments, Models, and Probabilities\nWeek 02. Experiments, Models, and Probabilities\nWeek 03. Experiments, Models, and Probabilities\nWeek 04. Discrete Random Variables\nWeek 05. Discrete Random Variables\nWeek 06. Discrete Random Variables\nWeek 07. Continuous Random Variables\nWeek 08. Midterm Exam, Continuous Random Variables\nWeek 09. Continuous Random Variables\nWeek 10. Continuous Random Variables, Compensatory holiday for Labor Day\nWeek 11. Continuous Random Variables\nWeek 12. Pairs of Random Variables\nWeek 13. Pairs of Random Variables\nWeek 14. Random Vectors\nWeek 15. Final Exam, Sums of Random Variables \nWeek 16. Dragon Boat Festival, Sums of Random Variables\n\nThe schedule may be adjusted if necessary.",
-    "scorePolicy": "Matlab Assignment 20%\nMidterm Exam      30%\nFinal Exam        30%\nFlexible Learning 20%",
+    "scorePolicy": "Matlab Assignment 20%\nMidterm Exam      35%\nFinal Exam        35%\nFlexible Learning 10%",
     "materials": "Roy D. Yates and David J. Goodman, Probability and Stochastic Processes: A Friendly Introduction for Electrical and Computer Engineers, 2nd Edition, Wiley, 2004.",
     "consultation": "1. 本課程以北科 i 學園 plus 做為課程網頁，並設 Line 群方便同學聯繫與討論，Line 群連結於開學時公告。2. 如有加退選或課程問題請寄 email 給老師 (wcchen@mail.ntut.edu.tw)",
     "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",

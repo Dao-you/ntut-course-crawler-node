@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "陳詩雯",
+    "email": "shihwen@mail.ntut.edu.tw",
+    "latestUpdate": "2026-12-06 14:28:47",
+    "objective": "Introduction to machine learning by Python programming. Regression analysis, dimension reduction, feature extraction, classification methods, neural networks, and LLM. Python examples to improve students' knowledge of machine learning.",
+    "schedule": "week1:\tIntroduction to machine learning\nweek2:\tFeature Extraction\nweek3:\tBayesian decision theory\nweek4:\tRegression\nweek5:\tNeural Networks \nweek6:\tCNNs\nweek7:\tHoliday\nweek8:\tHidden Markov Models\nweek9:\tMid-term presentation\nweek10:\tLSTM and RNN\nweek11:   Transformers\nweek12:\tGenerative Models\nweek13:\tAutoencoders\nweek14:\tGraphical NN\nweek15:\tFew-shot Models\nweek16:\tFinal exam\nweek17:\tCoding\nweek18:\tReport",
+    "scorePolicy": "Homework 30%\nMid-term project 30%\nFinal Exam 20%\nFinal project 20%",
+    "materials": "1. Hui Jiang, Machine learning Fundamentals A Concise Introduction, Cambridge, 2021",
+    "consultation": "Email: shihwen@mail.ntut.edu.twOffice Hours:Thursday 13:30-17:30Integrate Technology Complex, Room B09-1",
+    "延伸教學與資源": "● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "SDG3：良好健康和福祉（Good Health and Well-being）SDG4：優質教育（Quality Education）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": true
+  }
+]

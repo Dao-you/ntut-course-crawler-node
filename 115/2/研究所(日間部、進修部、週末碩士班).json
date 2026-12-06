@@ -2306,7 +2306,9 @@
     "language": "",
     "notes": "機電、機械自動外生專班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4005084",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370528&code=12643"
+    ]
   },
   {
     "code": "4005098",
@@ -3729,7 +3731,9 @@
     "language": "",
     "notes": "土木三 & 防災所合開 / 研究所 10 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4205096",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370631&code=23012"
+    ]
   },
   {
     "code": "4215008",
@@ -4248,7 +4252,9 @@
     "language": "",
     "notes": "土木 308",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4236100",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370686&code=11461"
+    ]
   },
   {
     "code": "4236107",
@@ -5473,7 +5479,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4906555",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370779&code=11049"
+    ]
   },
   {
     "code": "4906587",
@@ -7705,7 +7713,9 @@
     "language": "",
     "notes": "PBL 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5705269",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370983&code=12532"
+    ]
   },
   {
     "code": "5705270",
@@ -9454,7 +9464,9 @@
     "language": "",
     "notes": "自動化所和機電博含外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4005131",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371240&code=12394"
+    ]
   },
   {
     "code": "6105040",
@@ -9737,7 +9749,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6105092",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371277&code=12394"
+    ]
   },
   {
     "code": "6506003",
@@ -10134,7 +10148,9 @@
     "language": "",
     "notes": "光電所和電資外生班合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6505132",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371326&code=11291"
+    ]
   },
   {
     "code": "6505134",
@@ -12947,6 +12963,7 @@
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC05005",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=371655&code=11494",
+      "ShowSyllabus.jsp?snum=371655&code=11334",
       "ShowSyllabus.jsp?snum=371655&code=12304"
     ]
   },
@@ -14222,7 +14239,9 @@
     "language": "",
     "notes": "碩士生修讀 (碩博合開)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C735001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371760&code=10458"
+    ]
   },
   {
     "code": "5905187",
@@ -15067,6 +15086,7 @@
     "courseDescriptionLink": "Curr.jsp?format=-2&code=8507002",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=371862&code=11004",
+      "ShowSyllabus.jsp?snum=371862&code=12035",
       "ShowSyllabus.jsp?snum=371862&code=11334",
       "ShowSyllabus.jsp?snum=371862&code=12235"
     ]
@@ -15246,7 +15266,9 @@
     "language": "",
     "notes": "first grade",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A000001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371879&code=10913"
+    ]
   },
   {
     "code": "7305003",
@@ -20767,7 +20789,8 @@
     "notes": "(群組 4) 行銷管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C225011",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=372888&code=10938"
+      "ShowSyllabus.jsp?snum=372888&code=10938",
+      "ShowSyllabus.jsp?snum=372888&code=12532"
     ]
   },
   {
@@ -22785,7 +22808,9 @@
     "language": "",
     "notes": "博二",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4907003",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373020&code=11049"
+    ]
   },
   {
     "code": "5107001",
@@ -24021,6 +24046,7 @@
     "courseDescriptionLink": "Curr.jsp?format=-2&code=8507004",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373048&code=11004",
+      "ShowSyllabus.jsp?snum=373048&code=12035",
       "ShowSyllabus.jsp?snum=373048&code=11334",
       "ShowSyllabus.jsp?snum=373048&code=12235"
     ]
@@ -24483,7 +24509,9 @@
     "language": "",
     "notes": "博士生修讀 (碩博合開)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C747001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373059&code=10458"
+    ]
   },
   {
     "code": "C747002",
@@ -25546,7 +25574,9 @@
     "language": "",
     "notes": "共同 302",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4906555",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373103&code=11049"
+    ]
   },
   {
     "code": "4916015",
@@ -26347,7 +26377,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5415311",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373136&code=11436"
+    ]
   },
   {
     "code": "5415223",
@@ -26572,7 +26604,9 @@
     "language": "",
     "notes": "光華 409 室, 共 15 人 (互動四/外生四/日碩合開)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC05239",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373143&code=11633"
+    ]
   },
   {
     "code": "AC05309",
@@ -26629,7 +26663,9 @@
     "language": "",
     "notes": "排進修部教室, 限本班 13 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC05309",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373144&code=12721"
+    ]
   },
   {
     "code": "4205096",
@@ -26680,7 +26716,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4205096",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373145&code=23012"
+    ]
   },
   {
     "code": "5201439",
@@ -26789,7 +26827,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5201440",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373150&code=24025"
+    ]
   },
   {
     "code": "5211416",
@@ -27076,7 +27116,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405197",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373170&code=12720"
+    ]
   },
   {
     "code": "A405198",
@@ -27133,7 +27175,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=A405198",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373171&code=12720"
+    ]
   },
   {
     "code": "5235436",
@@ -28649,7 +28693,9 @@
     "language": "",
     "notes": "綜科 514, 限職電機所電力組學生修讀。限 8 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105186",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373265&code=11980"
+    ]
   },
   {
     "code": "3105196",
@@ -30709,7 +30755,9 @@
     "language": "",
     "notes": "機電、製科所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4005936",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373343&code=12383"
+    ]
   },
   {
     "code": "4005937",
@@ -31950,7 +31998,9 @@
     "language": "",
     "notes": "高分所 EOMP 合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5107015",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373419&code=10913"
+    ]
   },
   {
     "code": "5105067",
@@ -33370,7 +33420,8 @@
     "notes": "(群組 4) 行銷管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C205003",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=373488&code=10938"
+      "ShowSyllabus.jsp?snum=373488&code=10938",
+      "ShowSyllabus.jsp?snum=373488&code=12532"
     ]
   },
   {
@@ -36747,7 +36798,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AA02002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374038&code=11334"
+    ]
   },
   {
     "code": "B405002",

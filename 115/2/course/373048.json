@@ -15,6 +15,21 @@
     "foreignLanguageTextbooks": true
   },
   {
+    "name": "李易叡",
+    "email": "iammimosa@gmail.com",
+    "latestUpdate": "2026-12-05 21:34:04",
+    "objective": "本課程透過創新科技之電腦，心理學，人機互動應用多學科類期刊文導讀，來建構學生對設計研究者在投稿專業期刊時所應具備的專業背景理論知識的探索，透過廣泛閱讀與師生討論的形式引導學生能夠對其感興趣的研究進行論文撰寫與期刊投稿。建構學生基本概念與專業技能，並引導其發展具有創意潛力的研究題目，訂立，與主題發展，最終引導到資料分析與評估，並讓學生能夠藉由對該研究主題的瞭解與實際操作進而具有撰寫國際頂尖一流期刊的專業能力。\n\n1. 給予修課同學在收集、閱讀及分析學術期刊文獻上的訓練。 \n2. 透過現場討論的方式培養積極參與學術活動的動機與辯證態度。 \n3. 了解其他學術單位的成就及最新學術發展方向。",
+    "schedule": "1\t\t課程簡介\n2\t\t英文期刊與論文寫作\n3\t\t期刊議題的重要性\n4\t\t創新與創造力的運用\n5\t\t實驗規劃與記錄\n6\t\t論文工具的找尋與應用\n7\t\t期刊選擇與屬性\n8\t\t期刊選定與議題確認\n9\t\t期中報告繳交\n10\t\t期刊格式撰寫與歸納\n11\t\t期刊發表與寫作技巧\n12\t\t期刊論文撰寫的重要性與功用\n13\t\t期刊論文發表的道德與功能性\n14\t\t論文寫作與議題討論\n15\t\t論文寫作與議題討論\n16\t\t論文投稿與期刊選定\n17\t\t跨域自學 - 論文發表與修訂\n18\t\t跨域自學 - 期末報告繳交",
+    "scorePolicy": "報告與討論 (50%) 與論文撰寫 (50%)",
+    "materials": "1.\t從字句到結構：學術論文寫作指引 (中文)\n2.\t從段落到篇章：學術寫作分析與討論技巧 (中文)\n3.\t英文論文寫作不求人：教授推薦你 20 個專業網站和語料庫\n4.\tPublish, don’t perish: The scholar’s guide to academic writing and publishing\n5.\tWriting Clearly: An Editing Guide 2nd Edition",
+    "consultation": "可直接到 206 教室預約時間進行研討",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）SDG10：減少不平等（Reduced Inequalities）SDG11：永續城市與社區（Sustainable Cities and Communities）",
+    "課程是否導入AI": "",
+    "remarks": "如遇疫情三級警戒或學校通知因應疫情規定須採線上教學時，本課程遠距教學期間使用 google meets 授課，上課網址為 https://meet.google.com/ihm-jvmn-ewd?pli = 1&authuser = 1",
+    "foreignLanguageTextbooks": false
+  },
+  {
     "name": "陳圳卿",
     "email": "cceugene@ntut.edu.tw",
     "latestUpdate": "2026-12-04 22:34:24",

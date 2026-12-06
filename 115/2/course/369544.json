@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "鄭鈺潔",
+    "email": "milu775199@gmail.com",
+    "latestUpdate": "2026-12-06 07:32:15",
+    "objective": "The purpose of this course is to understand the fundamental wave theory which describes how light propagates in the form of waves. During the 3-hour weekly practicals, we will be working in small teams on exercises and exploring some simulation tool to help with the material in the lectures. For example, we will introduce a sophisticated tool for studying the propagation of light, transmission of light through a medium, polarization, interference of waves and diffraction.",
+    "schedule": "1. The Wave Theory of Light\nMaxwell’s equations. Complex representation. Phase and group velocity. Coherence superposition. Polarization.\n2. Intereference\nWave splitting. Interference fringes. Dielectric films. Multiple-beam interference. Fabry-Perot interferometer .\n3. Diffraction\nKirchhoff’s diffraction formula. Fresnel and Fraunhofer patterns for a single and double slit. Babinet’s principle. Diffraction gratings.\n4. Coherence\nCoherence function and degree of coherence. Stellar interferometry. Imagery. Lasers and holography.",
+    "scorePolicy": "Midterm Exam 20%\nThree teamwork exercises by using simulation tools 60 %\nFinal presentation 20%（5% for peer reviews)",
+    "materials": "Optics (Hecht)",
+    "consultation": "Please access me via LineID: ariel050188",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "1. 同學如有課程問題請 email: yu-chieh.cheng@mail.ntut.edu.tw 或 line: Ariel0501882. 可能會調整授課方式、進度與評量方式。若無法實體上課，將使用 Google Meet 遠距上課，連結請於上課前跟老師聯繫，細節再另行公佈。",
+    "foreignLanguageTextbooks": true
+  }
+]

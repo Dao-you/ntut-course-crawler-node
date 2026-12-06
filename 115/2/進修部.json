@@ -481,7 +481,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3603074",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372003&code=12442"
+    ]
   },
   {
     "code": "3603099",
@@ -532,7 +534,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3603099",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372004&code=12442"
+    ]
   },
   {
     "code": "3704055",
@@ -683,7 +687,9 @@
     "language": "",
     "notes": "徐福君 1",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4403007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372015&code=12627"
+    ]
   },
   {
     "code": "4404079",
@@ -1503,7 +1509,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4403033",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372067&code=23803"
+    ]
   },
   {
     "code": "4404024",
@@ -7984,7 +7992,8 @@
     "notes": "(群組 4) 行銷管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C225011",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=372888&code=10938"
+      "ShowSyllabus.jsp?snum=372888&code=10938",
+      "ShowSyllabus.jsp?snum=372888&code=12532"
     ]
   },
   {
@@ -8768,7 +8777,9 @@
     "language": "",
     "notes": "設計館地下一樓木工廠 (B02)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3871214",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372906&code=22933"
+    ]
   },
   {
     "code": "3871203",
@@ -8882,7 +8893,9 @@
     "language": "",
     "notes": "設計館 205 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3871205",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372909&code=22933"
+    ]
   },
   {
     "code": "3871208",
@@ -10450,7 +10463,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4403030",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373097&code=23803"
+    ]
   },
   {
     "code": "4906751",
@@ -10562,7 +10577,9 @@
     "language": "",
     "notes": "共同 302",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4906555",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373103&code=11049"
+    ]
   },
   {
     "code": "4916015",
@@ -11206,7 +11223,9 @@
     "language": "",
     "notes": "排進修部教室, 限本班 13 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC05309",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373144&code=12721"
+    ]
   },
   {
     "code": "4205096",
@@ -11257,7 +11276,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4205096",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373145&code=23012"
+    ]
   },
   {
     "code": "5201440",
@@ -11308,7 +11329,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5201440",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373150&code=24025"
+    ]
   },
   {
     "code": "5211416",
@@ -11739,7 +11762,9 @@
     "language": "",
     "notes": "綜科 514, 限職電機所電力組學生修讀。限 8 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105186",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373265&code=11980"
+    ]
   },
   {
     "code": "3105196",
@@ -13729,7 +13754,8 @@
     "notes": "(群組 4) 行銷管理",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C205003",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=373488&code=10938"
+      "ShowSyllabus.jsp?snum=373488&code=10938",
+      "ShowSyllabus.jsp?snum=373488&code=12532"
     ]
   },
   {
@@ -14416,7 +14442,9 @@
     "language": "",
     "notes": "綜科 306",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3603005",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373528&code=12442"
+    ]
   },
   {
     "code": "C205001",

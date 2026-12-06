@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "李宜庭",
+    "email": "ytlee@ntut.edu.tw",
+    "latestUpdate": "2026-12-06 13:40:05",
+    "objective": "先修課程：3002011 或負責教授同意。特徵值、特徵向量及特徵函數，向量分析、向量微積分、傅立葉級數與邊界值問題、偏微分方程、複變函數。\nEigenvalue and Eigenfunction Problems, Vector Analyses, Calculus of Vectors, Fourier Series, Boundary Value Problems, Partial Differential Equations, Complex Analyses.",
+    "schedule": "週次\t章節內容\t\n01\tCourse introduction & Matrices and Vectors.\t\n02\tMatrix Multiplication & Linear Systems of Equations.\t\n03\tLinear Independence & Solutions of Linear Systems.\t\n04\tDeterminants (Second-/Third-order; Properties; Cramer’s Rule). (Quiz)\t\n05\tInverse of a Matrix & Gauss–Jordan Elimination.\t\n06\tThe Matrix Eigenvalue Problem & Applications.\t\n07 \tSymmetric/Skew-symmetric/Orthogonal Matrices & Eigenbases.\t\n08 \tMid-term exam\t\n09\tVectors in 2-Space and 3-Space; Inner Product; Vector Product.\t\n10 \tCurves; Gradient; Directional Derivative.\t\n11\tDivergence; Curl; Line Integrals; Path Independence; \t\n12 \tDouble Integrals; Green’s Theorem; Surfaces for Surface Integrals; Surface Integrals. \n        (Quiz)\t\n13 \tFourier Series; Arbitrary Period.\t\n14 \tEven/Odd Functions; Half-range Expansions; Fourier Integral.\t\n15 \tBasic Concepts of PDEs; Separation of Variables; Wave Equation Modeling; Solution of PDEs by Fourier Series.\t\n16 \tFinal exam\t\n17\t透過提講義，協助學生進行自主學習\n(Short Impulses; Convolution. Integral Equations)\t自主學習\n18 \t透過提講義，協助學生進行自主學習\n(Differentiation and Integration of Transforms)\t自主學習",
+    "scorePolicy": "平時 40%(內含小考 30%，平時出缺席考核與課堂行為觀察 10%，點名缺席一次扣 1%，最多扣至 10%)，期中考 25%，期末考 25%，自主學習作業 10%。",
+    "materials": "1.\t自編教材\n2.\tErwin Kreyszig, Advanced Engineering Mathematics, 10th edition",
+    "consultation": "學生可利用 office hours 現場或使用 email 聯繫討論。",
+    "延伸教學與資源": "● 無 (None)",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）",
+    "課程是否導入AI": "",
+    "remarks": "彈性學習 / Flexible Learning 一、類別 (可複選)□學生自主學習二、內容 (1) 第 17 週: 依照當週課程提供講義供學生自主學習。(2) 第 18 週: 依照當週課程提供講義供學生自主學習。三、時數總共 6 小時。四、學習成果第 17 週繳交相關習題作業；第 18 週繳交相關習題作業。五、評量比例習題作業: 10%",
+    "foreignLanguageTextbooks": true
+  }
+]

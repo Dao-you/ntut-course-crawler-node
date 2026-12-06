@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "林子喬",
+    "email": "tclin@ntut.edu.tw",
+    "latestUpdate": "2026-12-05 18:34:42",
+    "objective": "實驗室設備與儀器介紹，步進馬達實驗，直流伺服馬達實驗，動力計實驗（EC & DC），感應電動機變頻特性實驗，變壓器類應用（Slidac，IVR 等特性），同步機滑差實驗，固態華德黎翁那式速率控制特性，電機參數測量與模擬。\nCourse Title:Electrical Machinery Lab.\nDescription:This course offers the students an experience in the field\nof electric machinery. It includes no-load characteristic tests, torque\nmeasurement and parallel operation of generators, etc.",
+    "schedule": "1. 第 1 週－單元主題課程簡介：\n(1) 實驗安全說明 (2) 儀器設備使用說明 (3) 實驗報告撰寫說明\n\n2.  第 2~6 週－單元主題_單相變壓器實驗：\n(1) 預備實驗 (2) 開路及短路實驗 (3) 負載實驗 (4) 並聯應用\n\n3. 第 7~10 週－單元主題_三相變壓器實驗：\n(1) 三相結線實驗 (2) 相數變換實驗 (3) 短路實驗 (4) 負載實驗\n\n4. 第 11~13 週－單元主題_感應電動機實驗：\n(1) 預備實驗 (2) 無載實驗 (3) 堵轉實驗 (4) 負載特性實驗 (5) 速率控制\n\n5. 第 14~16 週－實驗成果簡報與測驗",
+    "scorePolicy": "1. 實驗結果與出席情形：40%。\n2. 實驗報告：40%。\n3. 期末測驗：20%。",
+    "materials": "1. 電機機械實習, 陳國堂 編著, 全華圖書, 2008 出版。\n2. 補充教材 (儀器使用手冊)。",
+    "consultation": "1. Office Hours: Wed. from 1030~430 in Rm.505, Integrated Complex Building2. Email: tclin@ntut.edu.tw3. Other information about this course will be released through NTUT i-schoolPlus.",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "課程對應SDGs指標": "SDG7：可負擔的潔淨能源（Affordable and Clean Energy）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  }
+]
