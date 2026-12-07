@@ -2,7 +2,7 @@
   {
     "name": "張仁家",
     "email": "jc5839@ntut.edu.tw",
-    "latestUpdate": "2026-12-06 01:35:48",
+    "latestUpdate": "2026-12-06 22:57:09",
     "objective": "專題報告、專題演講、研究小組討論\nPaper Presentation of special topics on education, giving lectures, and group meeting.",
     "schedule": "02/24 01 課程說明\n03/03 02 AI 工具在教育研究的應用 I\n03/10 03 AI 工具在教育研究的應用 II\n03/17 04 AI 工具在教育研究的應用 III\n03/24 05 專題演講 (一)\n03/31 06 AI 工具在教育研究的應用 IV\n04/07 07 AI 工具在教育研究的應用 V\n04/14 08 期刊報告 (一)\n04/21 09 期中考週 (獨立研究)\n04/28 10 期刊報告 (二)\n05/05 11 專題演講 (二)\n05/12 12 期刊報告 (三)\n05/19 13 期刊報告 (四)\n05/26 14 研究計畫內容撰寫與討論 (一)\n06/02 15 研究計畫內容撰寫與討論 (二) \n06/09 16 端午節放假\n06/16 17. 研究計畫報告\n06/23 18 期末考週 (獨立研究)",
     "scorePolicy": "1. 出席參與 20% \n2. 心得報告 20%\n3. 期刊報告 30% \n4. 研究計畫報告 30%",
@@ -11,7 +11,7 @@
     "延伸教學與資源": "● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
     "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG5：性別平等（Gender Equality）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）SDG17：夥伴關係（Partnerships for the Goals）",
     "課程是否導入AI": "",
-    "remarks": "博士班學術誠信與引文零幻覺規範 - **AI 引文零幻覺條款（Zero-Hallucination Policy）**：博士班研究不容許任何未經查證的引用。指導教授與評審抽查參考文獻時，若發現由 AI 憑空捏造之假論文、錯誤期刊名或不存在的 DOI，該專題直接扣減總分 20 分，並須於第 17 週重寫稽核後方得及格。- ** 資料隱私與未發表研究保密原則 **：將受訪者逐字稿、企業機密資料或尚未發表的個人核心數據上傳外部商用 AI 平台前，必須完成徹底去識別化並關閉模型訓練權限；違反 IRB 或企業保密條款者視同研究倫理重大失當。期刊要求提供 AI 相關必備交付內容與分析項目 01.《AI 使用透明聲明表》（工具名稱、版本、使用階段、具體目的與人工審核方式）02. 關鍵 Prompt 迭代與人工修正對照範例（至少 2 組：展示如何識破 AI 錯誤推論或改寫生硬文字）03.《引文真偽稽核確認單》（確認內文 100% 參考文獻皆經由原始期刊資料庫查證 DOI 與頁碼存在，零 AI 幻覺引用）",
+    "remarks": "學術誠信與引文零幻覺規範 - **AI 引文零幻覺條款（Zero-Hallucination Policy）:研究生不容許任何未經查證的引用。指導教授與評審抽查參考文獻時，若發現由 AI 憑空捏造之假論文、錯誤期刊名或不存在的 DOI，該專題直接扣減總分 20 分，並須於第 17 週重寫稽核後方得及格。- ** 資料隱私與未發表研究保密原則 **：將受訪者逐字稿、企業機密資料或尚未發表的個人核心數據上傳外部商用 AI 平台前，必須完成徹底去識別化並關閉模型訓練權限；違反 IRB 或企業保密條款者視同研究倫理重大失當。期刊要求提供 AI 相關必備交付內容與分析項目 01.《AI 使用透明聲明表》（工具名稱、版本、使用階段、具體目的與人工審核方式）02. 關鍵 Prompt 迭代與人工修正對照範例（至少 2 組：展示如何識破 AI 錯誤推論或改寫生硬文字）03.《引文真偽稽核確認單》（確認內文 100% 參考文獻皆經由原始期刊資料庫查證 DOI 與頁碼存在，零 AI 幻覺引用）",
     "foreignLanguageTextbooks": false
   }
 ]

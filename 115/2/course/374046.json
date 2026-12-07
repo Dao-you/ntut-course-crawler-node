@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "吳",
+    "email": "138388@mail.tku.edu.tw",
+    "latestUpdate": "2026-12-06 22:39:01",
+    "objective": "本課程使學生具有基礎德語能力，並加強會話及閱讀能力訓練。",
+    "schedule": "W1 Wiederholung\nW2 L5\nW3 L5\nW4 L6\nW5 L6\nW6 L7\nW7 F7\nW8 Zwischenpruefung\nW9 L8\nW10 L8\nW11 L9\nW12 L9\nW13 L10\nW14 L10\nW15 Wiederholung\nW16 Endpruefung",
+    "scorePolicy": "期中口試 35%\n期末口試 40%\n出席 5%（遲到五分鐘以上記一次扣五分，無故缺席一次扣十分。）\n上課表現 10%（不符上課規定記一次扣三分。搶答正確加兩分。）\n期末作業 10%",
+    "materials": "Momente A1.1 Kursbuch, Hueber Verlag",
+    "consultation": "MS Teams: 24191@cc.ntut.edu.tw",
+    "延伸教學與資源": "● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）",
+    "課程是否導入AI": "",
+    "remarks": "※「二級」以上警戒，授課方式說明如下：● 上課方式： 遠距上課 課程與教材提供平台：MS Teams: 24191@cc.ntut.edu.tw",
+    "foreignLanguageTextbooks": false
+  }
+]

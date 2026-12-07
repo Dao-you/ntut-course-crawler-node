@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "譚旦旭",
+    "email": "thtan@ntut.edu.tw",
+    "latestUpdate": "2026-12-06 17:56:49",
+    "objective": "本課程說明通訊系統之基本原理，著重於訊號分析、類比與數位訊號調變技術，主要內容包括：1. 通訊系統簡介，2. 傅立葉轉換，3. 隨機程序，4. 類比調變 (AM, FM, PM)，5. 脈衝調變 (PAM,PPM, PWM 及 PCM)，6. 數位調變 (ASK, FSK, PSK) 等。\n\nThis course introduces the fundamental principles of communication systems, with an emphasis on signal analysis and analog and digital modulation techniques. The major topics covered include:\n1.Introduction to Communication Systems\n2.Fourier Transform\n3.Random Processes\n4.Analog Modulation (AM, FM, and PM)\n5.Pulse Modulation (PAM, PPM, PWM, and PCM)\n6.Digital Modulation (ASK, FSK, and PSK)",
+    "schedule": "第 1 周:  Introduction to Communication Systems\n第 2-3 周: Fourier Transform\n第 4-5 周: Random Processes\n第 6-7 周: Analog Modulation (AM) \n第 8 周: 期中考\n第 9-12 周: Analog Modulation (AM, FM, and PM)\n第 13-15 周: Pulse Modulation (PAM, PPM, PWM, and PCM)\n第 16 周: 期末考\n第 17-18 周: 彈性學習 Digital Modulation (ASK, FSK, and PSK)",
+    "scorePolicy": "作業及出席率 20%、期中考 40%、期末考 40%",
+    "materials": "Simon Haykin, Communication Systems, 4th edition, 2000\n自編教材",
+    "consultation": "thtan@ntut.edu.tw",
+    "延伸教學與資源": "● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG8：尊嚴就業與經濟發展（Decent Work and Economic Growth）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": true
+  }
+]

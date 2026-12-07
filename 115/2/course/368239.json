@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "蔣欣翰",
+    "email": "hsinhan1001@gmail.com",
+    "latestUpdate": "2026-12-07 00:51:14",
+    "objective": "藉由本課程學習自動控制系統分析與設計的數學基礎，以及物理系統模式化方式與控制系統分析方式；課程內容包括：自動控制簡介、控制系統設計與時間 / 頻率響應分析、轉移函數與穩定性分析、以及特性方程式與根軌跡技巧等。",
+    "schedule": "第 1 週－自動控制系統的需求與簡介、架構分析\n第 2-3 週－控制系統的數學基礎：微分方程式、拉式轉換及其重要定理\n第 4-5 週－控制系統的數學基礎：轉移函數、方塊圖、信號流程圖\n第 6-7 週－控制系統穩定度分析、時間響應分析、程式實驗分析\n第 8 週   期中考\n\n第 9-11 週－控制系統之根軌跡分析與設計、程式實驗分析\n第 12-13 週－控制系統頻率響應分析與設計、程式實驗分析\n第 14-15 週－控制系統的設計與控制\n第 16 週   期末考\n\n第 17-18 週  彈性學習",
+    "scorePolicy": "出缺席：10 %\n期中考：25 %\n期末考：25 %\n自動控制程式設計與報告：30 %\n彈性學習期末專題：10%\n(實際比率依課程學習狀況再調整)",
+    "materials": "1. Automatic Control Systems, 10 / e, Farid Golnaraghi, Benjamin C. Kuo\n2. 自編教材",
+    "consultation": "可在 office hour 或者透過 email、i 學園聯繫老師，討論課程相關問題。任課教師連絡方式：電子郵件：hsinhan@mail.ntut.edu.tw 校內分機：3615",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）",
+    "課程是否導入AI": "",
+    "remarks": "需自備筆電",
+    "foreignLanguageTextbooks": true
+  }
+]
