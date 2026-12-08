@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "陳斌豪",
+    "email": "binhao17@mail.ntut.edu.tw",
+    "latestUpdate": "2026-12-07 19:27:37",
+    "objective": "專題報告，專題演講，研究小組討論\n\nCase Study, Seminar\nCase Study, Seminar",
+    "schedule": "車輛專題討論 I\n車輛專題討論 II\n車輛專題討論 III",
+    "scorePolicy": "平時 30%\n期中 30%\n期末 40%",
+    "materials": "自編",
+    "consultation": "建立課堂群組",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "課程對應SDGs指標": "SDG7：可負擔的潔淨能源（Affordable and Clean Energy）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）SDG11：永續城市與社區（Sustainable Cities and Communities）",
+    "課程是否導入AI": "",
+    "remarks": "無",
+    "foreignLanguageTextbooks": false
+  }
+]

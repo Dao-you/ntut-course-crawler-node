@@ -30,6 +30,21 @@
     "foreignLanguageTextbooks": true
   },
   {
+    "name": "呂志誠",
+    "email": "cclu23@ntut.edu.tw",
+    "latestUpdate": "2026-12-08 17:32:27",
+    "objective": "讀書報告、專題討論、人工智慧、機電系統產品介紹與討論、Seminar 心得等。可重覆修習。",
+    "schedule": "每 1-2 週排定由 3-5 位同學簡報個人之專題研究進度或相關研究概況, \n並回答參與師生之提問.\n小組討論",
+    "scorePolicy": "每週簡報技巧  :  30%\n小組期末心得報告與實驗成果呈現 :  60%\n出席  :  10%",
+    "materials": "無",
+    "consultation": "本課程必要時將以北科 i 學園 plus 做為課程輔助網頁，並另設 line 群方便同學聯繫與討論。",
+    "延伸教學與資源": "● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG5：性別平等（Gender Equality）SDG11：永續城市與社區（Sustainable Cities and Communities）SDG12：負責任的消費與生產（Responsible Consumption and Production）SDG13：氣候行動（Climate Action）SDG17：夥伴關係（Partnerships for the Goals）",
+    "課程是否導入AI": "",
+    "remarks": "1. 如有加退選或課程問題請寄 email 給老師 (cclu23@mail.ntut.edu.tw)。2. 若無法實體上課，預計使用 Google Meet 於原定上課時間遠距上課，細節將再另行公布。",
+    "foreignLanguageTextbooks": false
+  },
+  {
     "name": "莊賀喬",
     "email": "hchuang@ntut.edu.tw",
     "latestUpdate": "2026-12-04 17:31:49",
@@ -73,6 +88,21 @@
     "課程是否導入AI": "",
     "remarks": "",
     "foreignLanguageTextbooks": false
+  },
+  {
+    "name": "黃榮堂",
+    "email": "jthuang@ntut.edu.tw",
+    "latestUpdate": "2026-12-08 09:46:51",
+    "objective": "先修課程：負責教授同意。學生與教授討論擬定專題研究的題目，在教授的個別指導下進行實驗研究，並將研究結果寫成報告。經選定後之題目在第一學期修完時如欲換題目時須在第一學期成績打出後，再徵求原來及新接手老師都同意才可更換題目。\nThe topic of the special project is discussed and decided together by the students and the advisor. Under the face-to-face instruction of the advisor the student will conduct the research and experiments, and the final report at the end of the semester. The students can't change their chosen topic during the semester, except after the grade of the term being filed and under the consents of the original advisor and new advisor.",
+    "schedule": "每周與學生約定一固定時段，讓學生做進度報告，同時也成立一個 LINE 群組，隨時與學生討論， 同時讓相關的研究生協助學生",
+    "scorePolicy": "平常報告 40%\n期末報告 60%",
+    "materials": "國內外專利與論文",
+    "consultation": "jthuang007@gmail.com",
+    "延伸教學與資源": "● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "SDG3：良好健康和福祉（Good Health and Well-being）SDG4：優質教育（Quality Education）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": true
   },
   {
     "name": "顏毅廣",

@@ -60,6 +60,21 @@
     "foreignLanguageTextbooks": false
   },
   {
+    "name": "張元震",
+    "email": "yjchang@ntut.edu.tw",
+    "latestUpdate": "2026-12-08 09:27:18",
+    "objective": "學生與教授討論擬定專題研究的題目、在教授的個別指導下、進行實驗研究、並將研究結果寫成報告。\nThe topic of the special project is discussed and together by the students and the advisor. Under the face-to-face instruction of the advisor the student will conduct the research and experiments, and the final report at the end of the semester.",
+    "schedule": "依實驗進度進行討論",
+    "scorePolicy": "以每次實驗進度報告及最後報告進行評分",
+    "materials": "實驗進度報告",
+    "consultation": "請以 email 約定時間",
+    "延伸教學與資源": "● 無 (None)",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG7：可負擔的潔淨能源（Affordable and Clean Energy）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）SDG17：夥伴關係（Partnerships for the Goals）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  },
+  {
     "name": "廖以勒",
     "email": "ylliao@ntut.edu.tw",
     "latestUpdate": "2026-12-07 08:28:08",

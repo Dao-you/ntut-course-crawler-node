@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "王甡",
+    "email": "argus@sfi.org.tw",
+    "latestUpdate": "2026-12-08 10:26:45",
+    "objective": "教學目標為幫助學生瞭解多國企業所面對的國際財務管理的議題、其理論及實務。內容包括外匯市場、國際套利、外匯衍生性商品、外匯風險暴露管理、境外市場及國際投資組合管理。\nThe goal is to help students understand the theory and practice of the international financial management issues faced by multinational corporations. The course includes the following topics: foreign exchange, foreign exchange arbitrage, foreign exchange derivatives, risk exposure management, offshore market, and the international portfolio management.",
+    "schedule": "第 1 週\t課程簡介 course introduction\n第 2 週\t國際貨幣制度 International Monetary System\n第 3 週\t國際貨幣制度 International Monetary System\n第 4 週\t外匯市場 the Market for Foreign Exchange\n第 5 週\t外匯市場 the Market for Foreign Exchange\n第 6 週\t匯率之國際等價關係 International Parity Relationships of Foreign Exchange Rates\n第 7 週\t匯率之國際等價關係 International Parity Relationships of Foreign Exchange Rates\n第 8 週\t匯率之國際等價關係 International Parity Relationships of Foreign Exchange Rates\n第 9 週\t期中考 Mid-term Exam\n第 10 週\t交易風險外曝管理 Management of Transaction Exposure\n第 11 週\t交易風險外曝管理 Management of Transaction Exposure\n第 12 週\t交易風險外曝管理 Management of Transaction Exposure\n第 13 週\t全校運動會補假日 Make-up day for the sport day\n第 14 週\t經濟風險外曝管理 Management of Economic Exposure\n第 15 週\t經濟風險外曝管理 Management of Economic Exposure\n第 16 週\t期末考 Final Exam\n第 17 週\t線上學習 learning on line\n第 18 週\t跨領域學習 interdisciplinary learning",
+    "scorePolicy": "期中考 (40%)、期末考 (40%)，小考與課程參與 (20%)\nMid-term exam (40%), Final exam (40%), quiz and course participation (20%)",
+    "materials": "Eun C. S., B. G. Resnick and T. Chuluun, 2024, International Financial Management, 10th Edition, McGraw Hill LLC. (華泰書局代理銷售)\n\n上課使用自編講義 self-edited material would be applied during lecturing",
+    "consultation": "成立 LINE 群組, 學生可留訊發問 students can leave the messages in LINE group for inquiring questions if any.",
+    "延伸教學與資源": "● 無 (None)",
+    "課程對應SDGs指標": "SDG1：消除貧窮（No Poverty）SDG2：消除飢餓（Zero Hunger）SDG4：優質教育（Quality Education）SDG8：尊嚴就業與經濟發展（Decent Work and Economic Growth）SDG10：減少不平等（Reduced Inequalities）",
+    "課程是否導入AI": "",
+    "remarks": "AI 是學習上的輔助工具, 學習必須學會思考, 不是只會請 AI 回答問題",
+    "foreignLanguageTextbooks": true
+  }
+]

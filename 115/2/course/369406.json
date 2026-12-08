@@ -30,6 +30,21 @@
     "foreignLanguageTextbooks": true
   },
   {
+    "name": "彭瑞玟",
+    "email": "jpeng@ntut.edu.tw",
+    "latestUpdate": "2026-12-08 14:07:58",
+    "objective": "講解新產品開發流程的企畫、設計、製造等知識，並演練運用解決複雜的產品設計開發問題之系統化設計方法、快速手繪以及立體電腦模型表現，延續並運用大一與大二課程所學之美學、人因工程、工學、電腦繪圖等各方面知識與技能。\nCourse projects are chosen to give students an opportunity to use their creative, technical and theoretical skills in a business application. The primary emphasis is on the use of a systematic process for the design and development of products.",
+    "schedule": "W1\tUI/UX 優化設計說明\nW2\t確認對象與 SUS/NASA - TLX 評估\nW3\t結果與定義優化策略\nW4\t改版製作檢討\nW5\t二次測試與評估\nW6\t週一共評 \n\nW07\t題目說明＋情境設定\nW08\t使用者情境＋概念發想\nW09\t造型與操作方式確立\nW10\t模型製作（比例模型）\nW11\t完成品修正＋測試\nW12\t週一共評成果發表\n\t\nW13\t寵物玩具設計主題說明\nW14\t市場調查及產品分析討論\nW15\t使用者及動物研究討論、idea sketch\nW16\t數位繪圖、2D、3D 討論\n\n\n.......................................................\nW17: 成果展板設計製作\nW18: 線上期末發表   \n\n註:\n1. 以上課程會依學習狀況彈性調整。\n2. 需自備筆電及 3D 繪圖軟體。",
+    "scorePolicy": "1. 出席 (40%)\n2. 期中報告 (20%)\n3. 期末成果評量 (40%)",
+    "materials": "自編教材",
+    "consultation": "jpeng@ntut.edu.tw",
+    "延伸教學與資源": "● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "SDG1：消除貧窮（No Poverty）SDG2：消除飢餓（Zero Hunger）SDG3：良好健康和福祉（Good Health and Well-being）SDG4：優質教育（Quality Education）SDG5：性別平等（Gender Equality）SDG6：潔淨水與衛生（Clean Water and Sanitation）SDG7：可負擔的潔淨能源（Affordable and Clean Energy）SDG8：尊嚴就業與經濟發展（Decent Work and Economic Growth）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）SDG10：減少不平等（Reduced Inequalities）SDG11：永續城市與社區（Sustainable Cities and Communities）SDG12：負責任的消費與生產（Responsible Consumption and Production）SDG13：氣候行動（Climate Action）SDG14：水下生命（Life below Water）SDG15：陸域生命（Life on Land）SDG16：和平正義與有力的制度（Peace, Justice and Strong Institutions）SDG17：夥伴關係（Partnerships for the Goals）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  },
+  {
     "name": "黃孟帆",
     "email": "mfhuang@ntut.edu.tw",
     "latestUpdate": "2026-11-26 10:11:58",
