@@ -30,6 +30,21 @@
     "foreignLanguageTextbooks": false
   },
   {
+    "name": "劉躍",
+    "email": "liuyao.film@gmail.com",
+    "latestUpdate": "2026-12-09 08:29:17",
+    "objective": "本課程透過特定主題的設定，傳授互動設計原理、人機設計觀念、AI 運用、使用者行為探索、對各種媒材特性的應用經驗、以及提案發表等操練以達到對媒體設計感覺的養成，並提高計畫性創造能力，是發展實用性及機能性之互動媒體設計訓練基礎。\nhrough a series of thematic projects, this course introduces students to the fundamental principles of interactive design, human–computer interaction (HCI), AI applications, user behavior analysis, and the creative use of diverse media. Emphasis is placed on hands-on practice, creative ideation, design planning, and proposal development and presentation. The course aims to cultivate students’ sensitivity to media design, enhance their creative thinking and strategic planning abilities, and establish a solid foundation for developing practical, functional, and user-centered interactive media design solutions.",
+    "schedule": "週 01.\t課程開題\n週 02.\t設計實務\n週 03.\t設計實務\n週 04.\t設計實務\n週 05.\t設計實務\n週 06.\t第一次評圖 (初步提案)\n週 07.\t設計實務\n週 08.\t設計實務\n週 09.\t設計實務\n週 10.\t設計實務\n週 11.\t第二次評圖 (進階提案)\n週 12.\t設計實務\n週 13.\t設計實務\n週 14.\t設計實務\n週 15.\t設計實務\n週 16.\t第三次評圖 (邀請外審終評)",
+    "scorePolicy": "學期總成績將包含: \n三次評圖: 65%(第一次 15% 第二次 20% 第三次 30%)\n 彈性學習周: 15% \n平時成績: 20%",
+    "materials": "依小組導師專業及題目決定。",
+    "consultation": "1. email : ythuang@mail.ntut.edu.tw2. office phone: #89143. facebook: Evie Huang",
+    "延伸教學與資源": "● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG10：減少不平等（Reduced Inequalities）",
+    "課程是否導入AI": "",
+    "remarks": "本課專題規定融入 AI 工具並於使用者介面結合 AI 大語言模型。",
+    "foreignLanguageTextbooks": false
+  },
+  {
     "name": "蔡欣蓓",
     "email": "jb_tsai@hotmail.com",
     "latestUpdate": "2026-12-08 16:35:00",
