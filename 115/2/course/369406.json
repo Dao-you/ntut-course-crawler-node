@@ -15,6 +15,21 @@
     "foreignLanguageTextbooks": true
   },
   {
+    "name": "何孟珣",
+    "email": "mengxunho@ntut.edu.tw",
+    "latestUpdate": "2026-12-11 15:18:48",
+    "objective": "講授並整合產品設計之基本理論、方法及程序。藉設計題目之演練，以分組討論之方式，引導同學學習組織表達及分析思考之能力；並以個別指導之方式，引導同學磨練創意之思考及熟練之表達技巧。\nThis course intergral the theoretical principle methodology and the process of produces design Guide the design student to work on design projects through group discussion and individual practice with creative thinking and presentation technique.",
+    "schedule": "<課題 1：交通工具>\n第 1 週   紙模造型/燒造型\n第 2 週   交通工具三視圖/紙板草模\n第 3 週   紙板草模檢討/3D 模型 1\n第 4 週   紙板草模檢討/3D 模型 2\n第 5 週   紙板草模檢討/3D 模型 3\n第 6 週   3D 模型/送雷切\n第 7 週   雷切組裝/發泡鋪土 1\n第 8 週   雷切組裝/發泡鋪土 2\n第 9 週   模型修正/共評檢討\n\n<課題 2：玩具設計>\n第 10 週  造型發想 / Image Board\n第 11 週  Ideal Sketch / Detail Sketch 1\n第 12 週  Ideal Sketch / Detail Sketch 2\n第 14 週  三視圖 (尺寸、機構)  / 3D 外觀圖\n第 15 週  草模製作檢討 / 精模製作 1\n第 16 週  草模製作檢討 / 精模製作 2\n第 17 週  共評檢討 （彈性週次）\n第 18 週  共評檢討 （彈性週次）\n\n以上課程得依學習狀況彈性調整",
+    "scorePolicy": "平時成績：20%\n作業：2 個，每個作業各 40%",
+    "materials": "隨著課題，會使用不同的自編教材授課。",
+    "consultation": "mengxunho@ntut.edu.tw",
+    "延伸教學與資源": "● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "SDG3：良好健康和福祉（Good Health and Well-being）SDG4：優質教育（Quality Education）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）SDG11：永續城市與社區（Sustainable Cities and Communities）SDG12：負責任的消費與生產（Responsible Consumption and Production）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  },
+  {
     "name": "范政揆",
     "email": "ericfan@ntut.edu.tw",
     "latestUpdate": "2026-12-04 14:54:52",
@@ -43,6 +58,21 @@
     "課程是否導入AI": "",
     "remarks": "",
     "foreignLanguageTextbooks": false
+  },
+  {
+    "name": "曾俊儒",
+    "email": "ktseng@pddlab.org",
+    "latestUpdate": "2026-12-11 12:24:38",
+    "objective": "講授並整合產品設計之基本理論、方法及程序。藉設計題目之演練，以分組討論之方式，引導同學學習組織表達及分析思考之能力；並以個別指導之方式，引導同學磨練創意之思考及熟練之表達技巧。\n\nThis course integrates the theoretical principle methodology and the process of producing design. Guide the design student to work on design projects through group discussion and individual practice with creative thinking and presentation techniques.",
+    "schedule": "解說題目及提案說明\n提案研究與發想定案，Image Board\n題目討論、Ideal Sketch \n設計討論、Detail Sketch\n造型討論、Detail Sketch\n草模製作、發表 PPT 製作 \n精模製作及錶版製作\n提案發表與檢討",
+    "scorePolicy": "Assignments:\t50%\nClass participation:   20%\nFinal presentation:\t25%",
+    "materials": "•\tReading pack.\n•\tUlrich KT, Eppinger SD, 2003. “Product Design and Development”, McGraw-Hill.\n•\tKelley T, 2005. “The Ten Faces of Innovation”, Doubleday.\n•\tKelly T, 2001. .“The Art of of Innovation”, Doubleday.\n•\tMaddock M. and Uriarte L. (2011). Brand New: Solving the Innovation Paradox – How Great Brands Invent and Launch New Products, Services and Business Models. John Wiley & Sons, Inc., Hoboken, New Jersey.",
+    "consultation": "Friday discussion by appointment",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "課程對應SDGs指標": "SDG3：良好健康和福祉（Good Health and Well-being）",
+    "課程是否導入AI": "",
+    "remarks": "無",
+    "foreignLanguageTextbooks": true
   },
   {
     "name": "黃孟帆",
