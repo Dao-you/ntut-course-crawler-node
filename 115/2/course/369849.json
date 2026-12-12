@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "李文亞",
+    "email": "wenyalee@ntut.edu.tw",
+    "latestUpdate": "2026-12-12 10:05:51",
+    "objective": "分析化學包含物質組成的分離, 確認與測定. 定性分析旨在化學確認物質之物種, 定量分析則在測定其含量. 分離操作步驟在定性與定量分析中通常是必要的. \nAnalytical chemistry involves the separation, identification, and measurement of substance composition. Qualitative analysis aims to identify the species of substances chemically, while quantitative analysis involves measuring their quantities. The separation steps are typically necessary in both qualitative and quantitative analyses",
+    "schedule": "第一週 Basic introduction\n第二週 Experimental Error / Statics\n第三週 Statics \n第四週 Chemical Equilibrium Titrimetry\n第五週 Gravimetric Analysis\n第六週 Buffers & Acid-Base Titrations\n第七週 Acid-Base Titrations\n第八週 EDTA Titrations\n第九週 期中考\n第十週 Electrode Potentials\n第十一週 Potentiometry\n第十二週 Electrochemistry I\n第十三週 Electrochemistry II\n第十四週 Spectrophometry I\n第十五週 Spectrophometry II\n第十六週 Atomic Spectroscopy\n第十七週 Chromatoography\n第十八週 期末考",
+    "scorePolicy": "平時小考與出席 quiz 20%\n期中考  midtern        30%\n期末考  final       40%\n報告      Oral presentation 10 %",
+    "materials": "Holler and Skoog et al., “ANALYTICAL CHEMISTRY (ANNOTATED EDITION)”, 歐亞書局有限公司",
+    "consultation": "可用 email 聯絡, 線上報告會以 google meet 方式進行。",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）SDG11：永續城市與社區（Sustainable Cities and Communities）SDG14：水下生命（Life below Water）",
+    "課程是否導入AI": "",
+    "remarks": "分析化學與健康福祉有關，若有重大疫情發生需要線上教學，會以 google classroom 通知。",
+    "foreignLanguageTextbooks": true
+  }
+]
