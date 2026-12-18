@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "許哲奇",
+    "email": "cshu@ntut.edu.tw",
+    "latestUpdate": "2026-12-17 17:21:24",
+    "objective": "化工實務是一門針對進入化工領域之初學者，提供全面性介紹的課程，引導學生瞭解化學工程的內容及未來的化工生涯，並介紹我國化工業的現況及未來展望。此外，本課程還提供許多專業以外的知識, 以加強一個化學工程師的訓練。",
+    "schedule": "第 1 週: 導論\n第 2-8 週: 邀請演講 (由業界專家或學界老師擔任講者、內容包含化工與生化領域)\n第 9 週: 期中考週\n第 10-15 週: 邀請演講 (由業界專家或學界老師擔任講者、內容包含化工與生化領域)\n第 16 週: 期末考\n第 17 週: 個案研究\n第 18 週: 期末考檢討 \n[邀請演講的題目依各學期邀請到的講員可能有所不同，以開學後的課程大綱為主]",
+    "scorePolicy": "出席與心得筆記：64%\n期末考：30%\n數位教材學習: 6%\n\n上課請遵守以下規範，否則可能導致扣分:\n1. 尊重別人、不做任何妨礙他人學習的行為\n2. 嚴禁講手機，戴耳機，吃東西，大聲交談，趴著睡覺",
+    "materials": "工業化學 (2008)，林俊一 著，全威出版",
+    "consultation": "強烈建議在課堂上提問。 當然你也可以 email 方式預約教師諮商時間、到辦公室來問問題。",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "課程對應SDGs指標": "SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "課程有緊急異動時會刊登於北科 i 學園的課程公告",
+    "foreignLanguageTextbooks": false
+  }
+]
