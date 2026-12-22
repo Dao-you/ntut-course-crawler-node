@@ -1,5 +1,20 @@
 [
   {
+    "name": "曾昭衡",
+    "email": "tsengco@ntut.edu.tw",
+    "latestUpdate": "2026-12-21 16:58:07",
+    "objective": "妥善規劃與管理自然資源永續發展，本課程依此宗旨討論數學工具的應用，落實理論於實際應用之中。\nThis is intented as a brief introduction to the subject of the substainable development of natural resource. Main subject are water conservation, solid waste management and air pollution control. Many overall regional case studies will be discussed. It must be technologic, economic and social environmental change or a new factural data are developed",
+    "schedule": "1. 數學工具簡介 Mathematic tools for system analysis\n\t線性規劃\n\t時間序列、啟發式演算法、灰色理論/模糊理論\n2.\n\t類神經網路、賽局理論、小世界理論、AI\n3. Models of Growth and Decay (week 3 交 HW1)\n\tSimple Logistic Model\n\tLogistic Model with Carrying Capacity\n\tLogistic Model with Carrying Capacity and Migration\n\tButterfly effect 蝴蝶效應\n4.Class OFF, move to 6/4. 混沌 Chaotic Behavior \n\tDynamics of species\n\tCritical Reproduction Rate\n\tBifurcation\n5. Attractors 吸子, Fractal 碎形, Deterministic or Random? (week 5 交 HW2)\n6.  Final Exam (close book)",
+    "scorePolicy": "HW 2*33%+ 1 Exam 34%",
+    "materials": "PPT",
+    "consultation": "tsengco@ntut.edu.tw",
+    "延伸教學與資源": "● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.",
+    "課程對應SDGs指標": "SDG6：潔淨水與衛生（Clean Water and Sanitation）SDG7：可負擔的潔淨能源（Affordable and Clean Energy）SDG11：永續城市與社區（Sustainable Cities and Communities）SDG13：氣候行動（Climate Action）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  },
+  {
     "name": "楊任軒",
     "email": "rxyang@ntut.edu.tw",
     "latestUpdate": "2026-12-07 10:44:29",

@@ -14769,16 +14769,16 @@
     },
     "classroom": [
       {
-        "name": "綜科513",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=213",
-        "code": "213"
+        "name": "綜科610",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=301",
+        "code": "301"
       }
     ],
     "people": "47",
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "綜科 513",
+    "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4503907",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=368907&code=11167",
@@ -15165,6 +15165,11 @@
     ],
     "teacher": [
       {
+        "name": "王敏旭",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24731",
+        "code": "24731"
+      },
+      {
         "name": "陳建丞",
         "link": "Teach.jsp?format=-3&year=115&sem=2&code=11224",
         "code": "11224"
@@ -15194,7 +15199,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "王敏旭 2.5",
+    "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5703020",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=368941&code=11224"
@@ -21996,7 +22001,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3202011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369206&code=12302"
+    ]
   },
   {
     "code": "3202028",
@@ -23383,7 +23390,9 @@
     "language": "",
     "notes": "核心三選二",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3202012",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369242&code=12302"
+    ]
   },
   {
     "code": "3202038",
@@ -25205,7 +25214,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "土木二甲乙合開 / 全英",
+    "notes": "土木二甲乙合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3402037",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=369300&code=12632"
@@ -25435,7 +25444,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "全英 / 限 40 人",
+    "notes": "限 40 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3403074",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=369304&code=12339"
@@ -25946,7 +25955,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "全英 / 限 40 人",
+    "notes": "限 40 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3403074",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=369318&code=12081"
@@ -26371,7 +26380,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3534066",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369327&code=10914"
+    ]
   },
   {
     "code": "3512024",
@@ -31901,7 +31912,9 @@
     "language": "",
     "notes": "計網電腦教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5702004",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369513&code=11492"
+    ]
   },
   {
     "code": "5702006",
@@ -31987,6 +32000,11 @@
     ],
     "teacher": [
       {
+        "name": "朱建州",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24729",
+        "code": "24729"
+      },
+      {
         "name": "林鳳儀",
         "link": "Teach.jsp?format=-3&year=115&sem=2&code=11315",
         "code": "11315"
@@ -32016,9 +32034,10 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "朱建州 2.5",
+    "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5703016",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369515&code=24729",
       "ShowSyllabus.jsp?snum=369515&code=11315"
     ]
   },
@@ -37331,7 +37350,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "英語授課",
+    "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=B203022",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=369697&code=11765"
@@ -38493,9 +38512,9 @@
     ],
     "teacher": [
       {
-        "name": "周峻忠",
-        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11829",
-        "code": "11829"
+        "name": "陳人瑜",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12685",
+        "code": "12685"
       }
     ],
     "time": {
@@ -38517,9 +38536,7 @@
     "language": "",
     "notes": "限專科部學生修習",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=2A00011",
-    "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=369739&code=11829"
-    ]
+    "syllabusLinks": []
   },
   {
     "code": "2A00015",
@@ -43794,7 +43811,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3201002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369880&code=12302"
+    ]
   },
   {
     "code": "3201003",
@@ -57683,7 +57702,9 @@
     "language": "",
     "notes": "丙組及己組 (指導教授為丙組)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105097",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370274&code=11323"
+    ]
   },
   {
     "code": "3105217",
@@ -57838,7 +57859,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3105069",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370296&code=11323"
+    ]
   },
   {
     "code": "3105088",
@@ -60763,7 +60786,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "全英授課",
+    "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4205003",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=370587&code=11397"
@@ -60938,7 +60961,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "全英授課 / 土木 205",
+    "notes": "土木 205",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4205039",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=370604&code=12598"
@@ -60997,7 +61020,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "全英授課",
+    "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4205082",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=370623&code=11258"
@@ -61056,7 +61079,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "全英授課 / 土木 106",
+    "notes": "土木 106",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4205085",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=370625&code=12388"
@@ -61174,7 +61197,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "土木三 & 防災所合開/研究所 20 人/全英授課",
+    "notes": "土木三",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4205094",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=370630&code=12632"
@@ -63835,7 +63858,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5105218",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370829&code=10914"
+    ]
   },
   {
     "code": "5105219",
@@ -65553,7 +65578,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5705447",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370988&code=11492"
+    ]
   },
   {
     "code": "5705479",
@@ -66707,6 +66734,7 @@
     "notes": "新進教師 1 小時，上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6007007",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371202&code=11021",
       "ShowSyllabus.jsp?snum=371202&code=12305"
     ]
   },
@@ -66812,7 +66840,9 @@
     "language": "",
     "notes": "上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6030001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371227&code=11021"
+    ]
   },
   {
     "code": "6030020",
@@ -76235,7 +76265,9 @@
     "language": "",
     "notes": "新進教師 1 小時，上課: 億光大樓 1207 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6007101",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373028&code=11021"
+    ]
   },
   {
     "code": "6007102",
@@ -81165,7 +81197,8 @@
     "notes": "新進教師 1 小時，上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6027028",
     "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=373175&code=22601"
+      "ShowSyllabus.jsp?snum=373175&code=22601",
+      "ShowSyllabus.jsp?snum=373175&code=11021"
     ]
   },
   {
@@ -82618,7 +82651,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "土木一甲乙合開/限 40 人/全英",
+    "notes": "土木一甲乙合開 / 限 40 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3401036",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373216&code=11258",
@@ -83941,7 +83974,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "土木三甲乙合開/全英/上限 40 人",
+    "notes": "土木三甲乙合開 / 上限 40 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3405146",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373247&code=12598"
@@ -84063,7 +84096,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "土木三 & 防災所合開/大學部 20 人/全英授課",
+    "notes": "土木三",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3403109",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373249&code=12632"
@@ -85077,7 +85110,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "全英授課 / 土木 208",
+    "notes": "土木 208",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4235056",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373300&code=12723"
@@ -85136,7 +85169,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "上限 20 人/全英授課/土木 308",
+    "notes": "上限 20 人 / 土木 308",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4235015",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373302&code=12339"
@@ -89570,7 +89603,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "土木三甲乙合開/全英授課/上限 25 人",
+    "notes": "土木三甲乙合開 / 上限 25 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3403107",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373457&code=11258"
@@ -91607,6 +91640,7 @@
     "notes": "先鋒 1 樓 城市科學實驗室 創新 AI 和建都所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5235441",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373580&code=24550",
       "ShowSyllabus.jsp?snum=373580&code=12078"
     ]
   },
@@ -97628,13 +97662,7 @@
         "code": "447"
       }
     ],
-    "teacher": [
-      {
-        "name": "王永順",
-        "link": "Teach.jsp?format=-3&year=115&sem=2&code=23277",
-        "code": "23277"
-      }
-    ],
+    "teacher": [],
     "time": {
       "sun": [],
       "mon": [],
@@ -110628,7 +110656,11 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C504011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374050&code=12564",
+      "ShowSyllabus.jsp?snum=374050&code=11369",
+      "ShowSyllabus.jsp?snum=374050&code=11324"
+    ]
   },
   {
     "code": "B405002",
@@ -110690,7 +110722,10 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=B405002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374054&code=12605",
+      "ShowSyllabus.jsp?snum=374054&code=12672"
+    ]
   },
   {
     "code": "C504011",
@@ -110757,7 +110792,11 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C504011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374055&code=12564",
+      "ShowSyllabus.jsp?snum=374055&code=11369",
+      "ShowSyllabus.jsp?snum=374055&code=11324"
+    ]
   },
   {
     "code": "C504012",
@@ -111032,7 +111071,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C505011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374060&code=12461"
+    ]
   },
   {
     "code": "C505011",
@@ -111089,7 +111130,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C505011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374061&code=12461"
+    ]
   },
   {
     "code": "C403002",
@@ -111150,7 +111193,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C403002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374062&code=12099"
+    ]
   },
   {
     "code": "AVZ0002",
@@ -111323,5 +111368,57 @@
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C003016",
     "syllabusLinks": []
+  },
+  {
+    "code": "1001002",
+    "description": {
+      "zh": "本校體育課程目標為鍛鍊健全身心、促進身心健全發展、培養運動道德、發揚團隊精神及養成終身運動習慣。四技一、二年級實施專項分組教學，由具有專長之教師授課。開課項目：籃球、排球、桌球、羽球、保齡球、射箭、高爾夫球、網球、體操遊戲、慢速壘球、太極拳、國際標準舞、體適能、國術。學生得按自己興趣選擇修習。",
+      "en": "All students are required to attend two hours per week of Physical Education class. This requirement applies to Freshman and Sophomore students, classes are interest-oriented, thus giving students the opportunity to select specific activities they are interested in. Choices include Basketball, Volleyball, Table Tennis, Badminton, Bowling, Archery, Golf, Tennis, Gymnastics, Slow pitch, Tai Chi Chuan, Ballroom Dancing, Physical Fitness and martial arts, to mention a few."
+    },
+    "id": "374067",
+    "name": {
+      "zh": "體育",
+      "en": "Physical Education"
+    },
+    "stage": "2",
+    "credit": "0.0",
+    "hours": "2",
+    "courseType": "△",
+    "class": [
+      {
+        "name": "適應體育",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=79",
+        "code": "79"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "蔣憶德",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11081",
+        "code": "11081"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [
+        "A",
+        "B"
+      ],
+      "thu": [],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "適應體育",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=1001002",
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374067&code=11081"
+    ]
   }
 ]

@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "高淩菁",
+    "email": "lingjingkao@ntut.edu.tw",
+    "latestUpdate": "2026-12-20 23:46:52",
+    "objective": "本課程的重點在於闡述統計學之基本概念，主要的內容涵蓋三個領域：敘述統計、機率理論與推論統計，其中包含概念介紹、敘述統計、機率理論、推論統計。另有統計學的應用領域於推論未知的情況以作為相關決策之依據，並包含統計軟體使用介紹。\nThe purpose of Statistics is to give students an introductory of statistical thinking, methods development and the assessment of credibility and value of inferences made from data.  A conceptual introduction to the field of statistics and its many applications with extensive coverage of data collection and analysis as needed to evaluate the reported results of statistical students and make a good decision will be included as well. The statistical software introduction will also be introduced in the class.",
+    "schedule": "1\t2/22\tCourse Overview\n                Ch7 Sampling & Sampling Distributions\n2\t3/1\tClass Recess\n3\t3/8\tCh7 Sampling & Sampling Distributions\n4\t3/15\tCh8 Interval Estimation\n5\t3/22\tCh8 Interval Estimation\n6\t3/29\tExam 1 (Ch7 & Ch8)\n7\t4/5\tClass Recess\n8\t4/12\tCh9 Hypothesis Testing\n9\t4/19\tCh9 Hypothesis Testing\n10\t4/26\tCh10 Inference about Means and Proportions with Two Populations \n11\t5/3\tExam 2 (Ch9 & Ch10)\n12\t5/10\tCh11 Inference about Population Variances\n13\t5/17\tCh11 Inference about Population Variances\n14\t5/24\tCh13 Experimental Design and Analysis of Variance\n15\t5/31\tCh13 Experimental Design and Analysis of Variance\n16\t6/7\tExam 3 (Ch11 & Ch13)",
+    "scorePolicy": "Exam1: 30%\nExam2: 30%\nExam3: 35%\nStatistics Applications: 5%",
+    "materials": "Statistics for Business and Economics, by Anderson, Sweeney, Williams, Camm, Cochran, Fry, and Ohlmann, 15th Edition",
+    "consultation": "1. Office hour 詢問 2. Teams 遠距討論",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG8：尊嚴就業與經濟發展（Decent Work and Economic Growth）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": true
+  }
+]

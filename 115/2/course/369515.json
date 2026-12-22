@@ -1,5 +1,20 @@
 [
   {
+    "name": "朱建州",
+    "email": "julian.cpa@gmail.com",
+    "latestUpdate": "2026-12-22 12:05:27",
+    "objective": "建立學生對成本計算與管理控制之系統性觀念。課程內容涵蓋成本基本概念與習性分析、分批與分步成本制、作業基礎成本制（ABC）及標準成本與差異分析等核心理論，進而延伸至損益兩平點、攸關決策、資本支出與責任會計等管理應用。透過實務案例演練與報表解析，培養學員精準掌握企業營運成本結構、評估績效及提供管理決策支援之專業能力。\nThis course aims to establish a systematic understanding of cost accounting and management control. Core topics include fundamental cost concepts and behavior analysis, job-order and process costing, activity-based costing (ABC), and standard costing with variance analysis. Building on these foundations, the course extends to managerial applications such as break-even analysis, relevant decision-making, capital expenditure budgeting, and responsibility accounting. Through practical case studies and financial report analysis, students will develop the professional competencies to accurately assess corporate cost structures, evaluate performance, and provide effective decision-making support for management.",
+    "schedule": "第 1 週 緒論\n第 2 週 成本之概念與製造業成本會計制度\n第 3 週 原料成本與人工成本\n第 4 週 製造費用\n第 5 週 分批成本會計制度\n第 6 週 分步成本會計制度\n第 7 週 標準成本會計制度\n第 8 週 變動成本法\n第 9 週 期中考\n第 10 週 作業基礎成本制\n第 11 週 營業預算與財務預算\n第 12 週 成本 — 數量 — 利潤分析\n第 13 週 攸關資訊與決策\n第 14 週 長期投資決策 — 資本預算\n第 15 週 期末考\n第 16 週 端午節\n第 17 週 遠距教學\n第 18 週 遠距教學\n\nWeek 1: Introduction\nWeek 2: Cost Concepts and Cost Accounting Systems for Manufacturing Firms\nWeek 3: Material Costs and Labor Costs\nWeek 4: Manufacturing Overhead\nWeek 5: Job-Order Costing System\nWeek 6: Process Costing System\nWeek 7: Standard Costing System\nWeek 8: Variable Costing\nWeek 9: Midterm Exam\nWeek 10: Activity-Based Costing (ABC)\nWeek 11: Operating Budgets and Financial Budgets\nWeek 12: Cost-Volume-Profit (CVP) Analysis\nWeek 13: Relevant Information and Decision Making\nWeek 14: Long-Term Investment Decisions: Capital Budgeting\nWeek 15: Final Exam\nWeek 16: Dragon Boat Festival (No Class)\nWeek 17: Distance learning\nWeek 18: Distance learning",
+    "scorePolicy": "Homework and Assignments: 25 %\nClass participation: 15%\nMidterm Exam: 30 %\nFinal Exam: 30 %",
+    "materials": "林蕙真/成本會計學 - 理論與應用/7 版\nISBN：9786269885732",
+    "consultation": "Email: julian.cpa@gmail.com",
+    "延伸教學與資源": "● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.",
+    "課程對應SDGs指標": "SDG1：消除貧窮（No Poverty）SDG4：優質教育（Quality Education）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）SDG12：負責任的消費與生產（Responsible Consumption and Production）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  },
+  {
     "name": "林鳳儀",
     "email": "fengyi@ntut.edu.tw",
     "latestUpdate": "2026-11-30 17:21:33",

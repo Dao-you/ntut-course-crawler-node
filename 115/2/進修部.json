@@ -4519,7 +4519,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5105218",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372388&code=10914"
+    ]
   },
   {
     "code": "5202101",
@@ -5184,7 +5186,13 @@
         "code": "3782"
       }
     ],
-    "teacher": [],
+    "teacher": [
+      {
+        "name": "朱泰霖",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24732",
+        "code": "24732"
+      }
+    ],
     "time": {
       "sun": [],
       "mon": [],
@@ -5205,7 +5213,9 @@
     "language": "",
     "notes": "732",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5705498",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372541&code=24732"
+    ]
   },
   {
     "code": "5806003",

@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "曾昭衡",
+    "email": "tsengco@ntut.edu.tw",
+    "latestUpdate": "2026-12-21 17:14:32",
+    "objective": "本課程將透過每週專題演講方式，讓學生了解環境工程與管理之最新理論, 技術及最先進之研究成果。演講者之安排將以校外知名專家學者及校內各計畫執行者為主。\nThis course will provide important information regarding to the latest development or application on the environmental engineering and management. Invited Speakers are well-known scholars in areas related to environmental engineering and management. Graduate students or thesis advisors are also invited to report research results of their graduate studies.",
+    "schedule": "seminar",
+    "scorePolicy": "2 reports",
+    "materials": "PPT",
+    "consultation": "tsengco@ntut.edu.tw",
+    "延伸教學與資源": "● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG6：潔淨水與衛生（Clean Water and Sanitation）SDG7：可負擔的潔淨能源（Affordable and Clean Energy）SDG11：永續城市與社區（Sustainable Cities and Communities）SDG13：氣候行動（Climate Action）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  }
+]

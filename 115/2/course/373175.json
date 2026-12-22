@@ -13,5 +13,20 @@
     "課程是否導入AI": "",
     "remarks": "若因疫情而暫停實體上課時, 將使用 Google Meet 視訊上課, 會議網址將公告於北科 i 學園, 或請洽 chihmei.chou@gmail.com  詢問。",
     "foreignLanguageTextbooks": false
+  },
+  {
+    "name": "曾昭衡",
+    "email": "tsengco@ntut.edu.tw",
+    "latestUpdate": "2026-12-21 17:17:53",
+    "objective": "室內空氣品質及室內空氣污染對人體之危害、空氣環境汙染物、換氣與通風、檢測方法、污染源診斷、空氣品質控制及改善、國內外法規、管理計劃規劃。含室內空氣污染物之移除技術、室內空氣清淨機原理應用於室內空氣品質之控制。\nIndoor and outside air conditions, air pollutants, fresh air and air conditioning & ventilation, indoor air quality control, management and regulation, indoor air cleaners.",
+    "schedule": "1\t00 簡介, 分類, 單位\tIntroduction, Definition\n2\t01 室內空氣污染源\tSources, Effects, risk \n3\t02 室內空氣品質標準/法規/指標\tAir Quality Standards, Criteria, Index, Laws and Regulations,\n4\t08 室內空氣品質模式\tAir Quality Modeling\n5\t05 換氣與通風 HVAC\tControl: ventilation & air conditioning, HVAC\n6\t05 換氣與通風 HVAC\nOn site inspection\tControl: ventilation & air conditioning, HVAC",
+    "scorePolicy": "HW 20% + Mid Term /final Exam 2*20% + Term Project 2*20%",
+    "materials": "powerpoint",
+    "consultation": "tsengco@ntut.edu.tw",
+    "延伸教學與資源": "● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.",
+    "課程對應SDGs指標": "SDG6：潔淨水與衛生（Clean Water and Sanitation）SDG11：永續城市與社區（Sustainable Cities and Communities）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
   }
 ]

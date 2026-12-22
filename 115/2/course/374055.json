@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "name": "孔繁傑",
+    "email": "fjkung@ntut.edu.tw",
+    "latestUpdate": "2026-12-22 07:25:16",
+    "objective": "本課程介紹智慧醫療雲端物聯網之基本概念、系統架構與應用基礎。內容包括醫療感測資料蒐集、物聯網通訊傳輸、在地化伺服器與私有雲平台整合、醫療資料治理及安全管理等。透過理論與實作並重之教學方式，使學生瞭解智慧醫療物聯網系統之基本運作原理與建構方式，並具備後續修習智慧醫療、人工智慧應用及系統部署相關課程之基礎能力。\nThis course introduces the fundamental concepts, system architectures, and basic applications of cloud-enabled Internet of Things (IoT) technologies in smart healthcare. The course covers medical sensing data acquisition, IoT communication and transmission, integration of on-premises servers with private cloud platforms, as well as healthcare data governance and security management. Through a balanced combination of theoretical instruction and hands-on practice, students will learn the basic operating principles and system construction methods of smart healthcare IoT systems and develop the foundational competencies required for further study in smart healthcare, artificial intelligence applications, and system deployment.",
+    "schedule": "Week 1. Fundamental concepts of speech signal processing\nWeek 2. AI and Signal Processing in Smart Healthcare \nWeek 3. Talk (Expected invited speaker: Yi-Sheng Lin, M.D.)\nWeek 4. Talk (Expected invited speaker: Yi-Sheng Lin, M.D.)\nWeek 5 – Week 16: Taught by co-instructors (TBD: Cloud Computing, IoT Systems, and Final Project in Smart Healthcare).",
+    "scorePolicy": "Weeks 1-4 are graded by Fan-Jie Kung\nNote: The grading policy and weekly schedule for Weeks 5–16 are subject to minor adjustment upon confirmation by all co-instructors.",
+    "materials": "Slides are provided by the instructor",
+    "consultation": "Email: fjkung@ntut.edu.tw; fjkung@mail.ntut.edu.tw",
+    "延伸教學與資源": "● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG17：夥伴關係（Partnerships for the Goals）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  },
+  {
+    "name": "彭朋群",
+    "email": "pcpeng@ntut.edu.tw",
+    "latestUpdate": "2026-12-21 19:52:29",
+    "objective": "本課程介紹智慧醫療雲端物聯網之基本概念、系統架構與應用基礎。內容包括醫療感測資料蒐集、物聯網通訊傳輸、在地化伺服器與私有雲平台整合、醫療資料治理及安全管理等。透過理論與實作並重之教學方式，使學生瞭解智慧醫療物聯網系統之基本運作原理與建構方式，並具備後續修習智慧醫療、人工智慧應用及系統部署相關課程之基礎能力。\nThis course introduces the fundamental concepts, system architectures, and basic applications of cloud-enabled Internet of Things (IoT) technologies in smart healthcare. The course covers medical sensing data acquisition, IoT communication and transmission, integration of on-premises servers with private cloud platforms, as well as healthcare data governance and security management. Through a balanced combination of theoretical instruction and hands-on practice, students will learn the basic operating principles and system construction methods of smart healthcare IoT systems and develop the foundational competencies required for further study in smart healthcare, artificial intelligence applications, and system deployment.",
+    "schedule": "1. 智慧醫療雲端物聯網之基本概念\n2. 系統架構與應用基礎\n3. 醫療感測資料蒐集\n4. 物聯網通訊傳輸\n5. 在地化伺服器與私有雲平台整合\n6. 醫療資料治理及安全管理等",
+    "scorePolicy": "報告",
+    "materials": "講義",
+    "consultation": "電子郵件",
+    "延伸教學與資源": "● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  },
+  {
+    "name": "謝東儒",
+    "email": "tjhsieh@ntut.edu.tw",
+    "latestUpdate": "2026-12-21 10:46:56",
+    "objective": "本課程介紹智慧醫療雲端物聯網之基本概念、系統架構與應用基礎。內容包括醫療感測資料蒐集、物聯網通訊傳輸、在地化伺服器與私有雲平台整合、醫療資料治理及安全管理等。透過理論與實作並重之教學方式，使學生瞭解智慧醫療物聯網系統之基本運作原理與建構方式，並具備後續修習智慧醫療、人工智慧應用及系統部署相關課程之基礎能力。\nThis course introduces the fundamental concepts, system architectures, and basic applications of cloud-enabled Internet of Things (IoT) technologies in smart healthcare. The course covers medical sensing data acquisition, IoT communication and transmission, integration of on-premises servers with private cloud platforms, as well as healthcare data governance and security management. Through a balanced combination of theoretical instruction and hands-on practice, students will learn the basic operating principles and system construction methods of smart healthcare IoT systems and develop the foundational competencies required for further study in smart healthcare, artificial intelligence applications, and system deployment.",
+    "schedule": "1. 智慧醫療雲端物聯網之基本概念\n2. 系統架構與應用基礎\n3. 醫療感測資料蒐集\n4. 物聯網通訊傳輸\n5. 在地化伺服器與私有雲平台整合\n6. 醫療資料治理及安全管理等",
+    "scorePolicy": "程式作業",
+    "materials": "講義",
+    "consultation": "電子郵件",
+    "延伸教學與資源": "● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  }
+]
