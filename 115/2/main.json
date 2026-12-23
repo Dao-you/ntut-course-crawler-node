@@ -37460,7 +37460,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=B203020",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369701&code=12181"
+    ]
   },
   {
     "code": "1001002",
@@ -60043,7 +60045,9 @@
     "language": "",
     "notes": "機電、外生專班合開；限 21 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4005129",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370544&code=12490"
+    ]
   },
   {
     "code": "4005142",
@@ -63701,7 +63705,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5105019",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370804&code=12181"
+    ]
   },
   {
     "code": "5105065",
@@ -82926,7 +82932,9 @@
     "language": "",
     "notes": "一乙",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5105001",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373222&code=12181"
+    ]
   },
   {
     "code": "5105001",
@@ -84927,7 +84935,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=B301005",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373294&code=12490"
+    ]
   },
   {
     "code": "6105068",
