@@ -19137,13 +19137,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "三教303",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=46",
-        "code": "46"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -19693,13 +19687,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "三教307",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=48",
-        "code": "48"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -20165,7 +20153,9 @@
     "language": "",
     "notes": "機械二、機電二合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3003048",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369139&code=11098"
+    ]
   },
   {
     "code": "1001002",
@@ -20246,13 +20236,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "二教302",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=27",
-        "code": "27"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -20772,13 +20756,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "二教205",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=23",
-        "code": "23"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -21243,13 +21221,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "二教204",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=22",
-        "code": "22"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -21724,13 +21696,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "三教208",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=42",
-        "code": "42"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -22393,18 +22359,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "三教302",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=45",
-        "code": "45"
-      },
-      {
-        "name": "三教202",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=37",
-        "code": "37"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -22990,13 +22945,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "二教301",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=26",
-        "code": "26"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -23593,13 +23542,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "四教304",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=79",
-        "code": "79"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -24311,13 +24254,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "四教302",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=77",
-        "code": "77"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -24839,13 +24776,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "科研大樓231",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=468",
-        "code": "468"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -25529,13 +25460,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "科研大樓232",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=466",
-        "code": "466"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -26040,13 +25965,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "三教505",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=62",
-        "code": "62"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -26579,13 +26498,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "二教207",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=25",
-        "code": "25"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -27269,13 +27182,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "二教305",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=30",
-        "code": "30"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -27724,13 +27631,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "六教525",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=437",
-        "code": "437"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -28389,13 +28290,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "六教527",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=439",
-        "code": "439"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -29576,13 +29471,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "四教303",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=78",
-        "code": "78"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -30097,13 +29986,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "二教201",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=19",
-        "code": "19"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -30614,13 +30497,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "三教409",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=57",
-        "code": "57"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -31760,13 +31637,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "六教725",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=450",
-        "code": "450"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -32410,13 +32281,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "科研大樓234",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=467",
-        "code": "467"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -32832,13 +32697,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "三教301",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=334",
-        "code": "334"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -33359,13 +33218,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "二教304",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=29",
-        "code": "29"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -33831,13 +33684,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "三教408",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=56",
-        "code": "56"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -34535,13 +34382,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "三教506",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=63",
-        "code": "63"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -35190,13 +35031,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "六教627",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=447",
-        "code": "447"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -36558,13 +36393,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "三教207",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=41",
-        "code": "41"
-      }
-    ],
+    "classroom": [],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -59763,7 +59592,9 @@
     "language": "",
     "notes": "乙◎",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4005012",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370514&code=11098"
+    ]
   },
   {
     "code": "4005084",
@@ -67570,7 +67401,9 @@
     "language": "",
     "notes": "配合業師時間，需在晚上 ABC 節上課。",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6505047",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371307&code=24641"
+    ]
   },
   {
     "code": "6505053",
@@ -87650,9 +87483,9 @@
     },
     "classroom": [
       {
-        "name": "六教725",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=450",
-        "code": "450"
+        "name": "科研大樓735",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=488",
+        "code": "488"
       }
     ],
     "people": "26",
@@ -90558,7 +90391,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3512020",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373514&code=12181"
+    ]
   },
   {
     "code": "3532026",
@@ -111325,6 +111160,7 @@
     "notes": "計網電腦教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C002020",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374064&code=12479",
       "ShowSyllabus.jsp?snum=374064&code=11762"
     ]
   },

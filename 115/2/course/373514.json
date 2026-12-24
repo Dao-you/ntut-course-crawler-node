@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "陳秀慧",
+    "email": "a0922156879@gmail.com",
+    "latestUpdate": "2026-12-23 14:36:58",
+    "objective": "本課程旨在培養學生分析化學的基本實驗技能，透過實際操作了解各種定性與定量分析方法的基本原理及應用。課程內容涵蓋分析儀器及玻璃器材校正、分析數據統計處理、重量分析、酸鹼滴定、沉澱滴定、錯合滴定、氧化還原滴定、電化學分析、光譜分析及層析分析。藉由實驗操作、數據計算、誤差分析及實驗報告撰寫，培養學生獨立操作、科學思考及解決分析化學問題的能力。",
+    "schedule": "週次 Week\t課程內容 Course Content\n第 1 週\t課程介紹、實驗室安全與器材清點（Introduction, Laboratory Safety, and Equipment Check-in）\n第 2 週\t分析天平操作與玻璃量器校正（Analytical Balance and Volumetric Glassware Calibration）\n第 3 週\t分析數據統計處理與 Excel 應用（Statistical Data Analysis Using Excel）\n第 4 週\t標準溶液配製與標定（Preparation and Standardization of Solutions）\n第 5 週\t酸鹼滴定與食用醋酸度測定（Acid–Base Titration and Acidity Determination of Vinegar）\n第 6 週\t氯離子的重量分析（Gravimetric Determination of Chloride）\n第 7 週\t硝酸銀沉澱滴定（Precipitation Titration）\n第 8 週\tEDTA 錯合滴定與水質硬度測定（Complexometric Titration and Water Hardness）\n第 9 週\t高錳酸鉀氧化還原滴定（Permanganate Redox Titration）\n第 10 週\t碘滴定法與維生素 C 含量測定（Determination of Vitamin C by Iodine Titration）\n第 11 週\t紫外光－可見光光譜分析與檢量線建立（UV–Vis Spectroscopy and Calibration Curve）\n第 12 週\t螢光光譜分析（Fluorescence Spectroscopy）\n第 13 週\t紅外光譜分析與材料鑑定（FTIR Spectroscopy and Material Identification）\n第 14 週\t液相層析分析（Liquid Chromatography, HPLC）\n第 15 週\t熱分析實驗：DSC 與 TGA（Thermal Analysis: DSC and TGA）\n第 16 週\t期末評量與實驗室整理（Final Assessment and Laboratory Check-out）\n第 17 週\t彈性學習：實驗數據分析與結果討論（Flexible Learning: Experimental Data Analysis and Discussion）\n第 18 週\t彈性學習：分析化學實務應用與自主學習（Flexible Learning: Practical Applications of Analytical Chemistry and Self-directed Learning）",
+    "scorePolicy": "實驗預習報告（Pre-lab Reports）\t15%\n實驗操作及實驗室安全（Laboratory Performance and Safety）\t25%\n實驗報告與數據分析（Laboratory Reports and Data Analysis）\t40%\n期末評量（Final Assessment）\t20%\n合計（Total）\t100%",
+    "materials": "分析化學講義",
+    "consultation": "學生可於課堂中或實驗課後向授課教師及教學助理提出問題，亦可透過電子郵件、課程教學平台或預約個別諮詢時間，進行課程內容、實驗操作及學習相關問題的討論。",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.● 數位教材資源應用 (Application of Digital Resources) 採用影音多媒體或具開放授權之資源（如 OCW、開放教科書）作為主要或輔助教材。Adopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "課程對應SDGs指標": "SDG2：消除飢餓（Zero Hunger）SDG4：優質教育（Quality Education）SDG7：可負擔的潔淨能源（Affordable and Clean Energy）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": true
+  }
+]

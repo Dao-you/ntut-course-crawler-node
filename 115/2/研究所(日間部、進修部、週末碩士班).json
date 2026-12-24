@@ -2251,7 +2251,9 @@
     "language": "",
     "notes": "乙◎",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4005012",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370514&code=11098"
+    ]
   },
   {
     "code": "4005084",
@@ -10058,7 +10060,9 @@
     "language": "",
     "notes": "配合業師時間，需在晚上 ABC 節上課。",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6505047",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371307&code=24641"
+    ]
   },
   {
     "code": "6505053",
