@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "張世豪",
+    "email": "sh.chang@ntut.edu.tw",
+    "latestUpdate": "2026-12-24 18:24:02",
+    "objective": "本課程旨在透過虛擬醫院的模擬環境，進行紅藍隊攻防演練，以提升學員對智慧醫療系統的安全防護能力。課程將深入探討駭客的攻擊思維與行為，並分析實際的攻擊案例，讓學員能夠理解醫療資訊系統的潛在弱點。透過實作演練，學員將學習如何有效地識別、應對及防範各種網路攻擊，確保醫療服務的持續運行。\n課程內容課程內容包括以下幾個主要部分：\n虛擬醫院架構建設：學員將了解虛擬醫院的資訊系統架構，包括醫療資訊系統（HIS）、網路架構及醫療設備的整合，並透過模擬環境評估系統的韌性。\n攻擊與防禦技術：課程將介紹駭客的攻擊流程，包括偵查、掃描、獲取存取權限等階段，並深入分析攻擊手法如阻斷服務（DoS）及弱點利用（Exploit）。同時，學員也將學習如何實施防禦措施，透過紅隊（攻擊方）與藍隊（防守方）的角色扮演，進行實作攻防演練。\n案例研究與實作演練：透過實際的攻擊案例分析，學員將了解各種攻擊手法的影響，並在模擬環境中進行攻擊與防禦的實作演練，強化對資安威脅的應對能力。\n課程結論本課程不僅提供理論知識，還強調實作經驗，使學員能夠在面對現實世界中的資安挑戰時，具備更強的應對能力。透過深入的討論與演練，學員將了解到防禦的重要性，以\nThis course aims to enhance participants' security capabilities in smart healthcare systems through a simulated environment of a virtual hospital. It includes red and blue team exercises to explore hacker attack mindsets and behaviors, along with analysis of real attack cases that highlight potential vulnerabilities in medical information systems. Participants will learn how to effectively identify, respond to, and prevent various cyber attacks to ensure the continuous operation of healthcare services. The course includes several key components: Virtual Hospital Architecture: Participants will understand the information system architecture of the virtual hospital, including the Health Information System (HIS), network structure, and integration of medical devices, while evaluating system resilience in a simulated environment. Attack and Defense Techniques: The course will cover the hacker attack process, including reconnaissance, scanning, and gaining access, along with an in-depth ana",
+    "schedule": "第 1 週\t資通安全基本觀念\t\t\n第 2 週\t資通安全相關法規\t\n第 3 週\t資通安全風險管理與與防護基準\t\n第 4 週\t資料存取控制與網路安全防護基準\t\n第 5 週\t醫療資通系統防護控制措施\t\n第 6 週\t醫療資安檢測及健診\t\n第 7 週\t醫療院所弱點掃描與滲透測試技術\t\n第 8 週\t期中考\t\t\n第 9 週\t醫療場域社交工程演練之供應鏈攻擊 (一)\t\t\n第 10 週\t醫療場域社交工程演練之供應鏈攻擊 (二)\t\t\n第 11 週\t醫療場域資安攻防之勒索軟體攻擊 (一)\t\t\n第 12 週\t醫療場域資安攻防之勒索軟體攻擊 (二)\t\n第 13 週\t醫療場域資安攻防之 IOT 物聯網設備入侵 (一)\t\t\n第 14 週\t醫療場域資安攻防之 IOT 物聯網設備入侵 (二)\t\n第 15 週\t醫療領域 AI 創新應用\t\t\n第 16 週\t期末報告\t\t\n第 17 週\t醫療院所資訊委外安全管理 (遠距)\t\t\n第 18 週\t醫療院所資通安全事件通報及應變作業 (遠距)",
+    "scorePolicy": "期中評量：25.0 % \n期末專題報告評量：25.0 % \n平時小考：15.0 % \n回家作業評量： 30.0 % \n出席率：15.0 %",
+    "materials": "使用自編教材",
+    "consultation": "Email： sh.chang@ntut.edu.twPhone:  02 27712171 #4230",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  }
+]

@@ -27240,7 +27240,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "新進教師 1 小時，上課: 億光大樓 1343 教室",
+    "notes": "上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6027028",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373175&code=22601",
@@ -27296,7 +27296,9 @@
     "language": "",
     "notes": "新進教師 1 小時，上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6027038",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373176&code=11128"
+    ]
   },
   {
     "code": "6015029",
@@ -37038,7 +37040,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C504013",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374057&code=12384"
+    ]
   },
   {
     "code": "C505011",
