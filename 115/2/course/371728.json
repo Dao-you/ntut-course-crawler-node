@@ -1,5 +1,20 @@
 [
   {
+    "name": "周瑞宏",
+    "email": "alex.chou@astro-lynk.com",
+    "latestUpdate": "2026-12-28 08:00:23",
+    "objective": "本課程深入探討低軌道衛星系統和地面站行動通訊網路的整合應用。課程內容包括低軌道衛星的基本原理、系統設計，以及地面站行動通訊網路的架構和技術。學生將透過理論學習和實務操作，深入瞭解這兩個領域的相互關聯性，並學會整合應用這些技術於實際通訊系統。此外，課程亦包涵低軌道衛星系統的運作原理，包括衛星軌道、通訊協定和數據傳輸技術。以及地面站行動通訊網路的設計和運營，涵蓋行動通訊標準、網路架構和協定等方面的知識。課程將以專題形式進行，學生將參與低軌道衛星系統和地面站行動通訊網路的整合專案。透過實作，他們將應用所學的理論知識，設計出具有實用價值的整合系統。最終，本課程的目標是培養學生在低軌道衛星通訊和行動通訊網路整合方面的專業能力，使他們具備未來衛星通訊發展的技術素養。\nThis course explores the integration of Low Earth Orbit (LEO) satellite systems and ground station mobile communication networks. Topics include LEO satellite principles, system design, and the architecture of ground station mobile communication networks. Through theory and hands-on practice, students gain a deep understanding of these interconnected fields and learn to apply these technologies in real communication systems. The course features project-based learning, allowing students to participate in integrated projects and apply their theoretical knowledge to design practical systems. The ultimate goal is to develop students' professional expertise in integrating LEO satellite communication and mobile networks for future advancements in satellite communication.",
+    "schedule": "與經濟部產業發展署之太空產業供應鏈暨網通產業新星飛揚計畫合作，以相關領域大三以上學生為對象，導入國內產業師資，依照課程架構學習指引，提供低軌衛星地面設備相關基礎知識或企業實務專題分享\n第一~ 五週\n非地面通訊系統導論\n介紹 UAV, NTN 以及 LEO/MEO/GEO 之通訊架構以及產業發展\n第六~ 十五週\nNTN 在 B5G/6G 系統中的應用和相關標準化議題\nNTN 如何融入未來通訊網路的發展趨勢，以應對更高效、更智能的通訊需求\n探討 LEO 與地面站網路整合的重要議題，包括安全性、效能優化和未來發展方向\n第十六~ 十八週\n分組作專題報告 (NTN or LEO)",
+    "scorePolicy": "平時成績 (含出席率):  (10%)\n  心得報告 (40%)\n業師上課之心得報告\n 期末專題 (50%) \n選擇 NTN or LEO 之相關主體做分組專題\n第 15-16 周口頭報告\n第 18 周星期五前需繳交書面報告",
+    "materials": "自製教材",
+    "consultation": "相關資訊公告於北科網路 i 學園 PLUS office hours or mail to: Alex.chou@astrolynk.com",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "課程對應SDGs指標": "無（None）",
+    "課程是否導入AI": "",
+    "remarks": "第 17 及 18 週線上教學規劃: 請學生準備學期學習報告材料上傳雲端空間, 提供教師線上評量",
+    "foreignLanguageTextbooks": true
+  },
+  {
     "name": "林信標",
     "email": "hplin@en.ntut.edu.tw",
     "latestUpdate": "2026-12-24 18:25:40",

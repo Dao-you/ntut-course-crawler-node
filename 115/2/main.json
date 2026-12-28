@@ -38367,7 +38367,9 @@
     "language": "",
     "notes": "限專科部學生修習",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=2A00011",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369739&code=12685"
+    ]
   },
   {
     "code": "2A00015",
@@ -71209,6 +71211,7 @@
     "notes": "太空所與電子系合開。億光 405 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AY15022",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371728&code=24672",
       "ShowSyllabus.jsp?snum=371728&code=10823"
     ]
   },
