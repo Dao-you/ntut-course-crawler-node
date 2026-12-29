@@ -2811,9 +2811,9 @@
     },
     "classroom": [
       {
-        "name": "六教625",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=445",
-        "code": "445"
+        "name": "科研大樓430",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=480",
+        "code": "480"
       }
     ],
     "people": "10",
@@ -2875,9 +2875,9 @@
     },
     "classroom": [
       {
-        "name": "六教525",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=437",
-        "code": "437"
+        "name": "科研大樓430",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=480",
+        "code": "480"
       }
     ],
     "people": "10",
@@ -2937,13 +2937,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "六教625",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=445",
-        "code": "445"
-      }
-    ],
+    "classroom": [],
     "people": "6",
     "peopleWithdraw": "0",
     "ta": [],
@@ -4432,7 +4426,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "13",
     "peopleWithdraw": "0",
     "ta": [],
@@ -12034,13 +12034,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "科研大樓430",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=480",
-        "code": "480"
-      }
-    ],
+    "classroom": [],
     "people": "44",
     "peopleWithdraw": "0",
     "ta": [],
@@ -12336,7 +12330,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研大樓825",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=490",
+        "code": "490"
+      }
+    ],
     "people": "35",
     "peopleWithdraw": "0",
     "ta": [],
@@ -12461,9 +12461,9 @@
     },
     "classroom": [
       {
-        "name": "六教525",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=437",
-        "code": "437"
+        "name": "科研大樓430",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=480",
+        "code": "480"
       }
     ],
     "people": "16",
@@ -12624,7 +12624,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研大樓430",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=480",
+        "code": "480"
+      }
+    ],
     "people": "40",
     "peopleWithdraw": "0",
     "ta": [],
@@ -15458,7 +15464,13 @@
       ],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "40",
     "peopleWithdraw": "0",
     "ta": [],
@@ -28077,13 +28089,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "六教625",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=445",
-        "code": "445"
-      }
-    ],
+    "classroom": [],
     "people": "30",
     "peopleWithdraw": "0",
     "ta": [],
@@ -28602,13 +28608,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "六教625",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=445",
-        "code": "445"
-      }
-    ],
+    "classroom": [],
     "people": "30",
     "peopleWithdraw": "0",
     "ta": [],
@@ -32073,7 +32073,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "39",
     "peopleWithdraw": "0",
     "ta": [],
@@ -51532,7 +51538,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "65",
     "peopleWithdraw": "0",
     "ta": [],
@@ -56367,6 +56379,7 @@
     "notes": "限本系生 80 人, 轉 / 復生需先修過基本設計 (一) 才可修此課",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC01012",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370237&code=11196",
       "ShowSyllabus.jsp?snum=370237&code=23405"
     ]
   },
@@ -58738,7 +58751,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "62",
     "peopleWithdraw": "0",
     "ta": [],
@@ -58891,13 +58910,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "六教625",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=445",
-        "code": "445"
-      }
-    ],
+    "classroom": [],
     "people": "39",
     "peopleWithdraw": "0",
     "ta": [],
@@ -58955,7 +58968,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研大樓823",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=489",
+        "code": "489"
+      }
+    ],
     "people": "26",
     "peopleWithdraw": "0",
     "ta": [],
@@ -59006,7 +59025,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "63",
     "peopleWithdraw": "0",
     "ta": [],
@@ -59118,9 +59143,9 @@
     },
     "classroom": [
       {
-        "name": "六教527",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=439",
-        "code": "439"
+        "name": "科研大樓430",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=480",
+        "code": "480"
       }
     ],
     "people": "20",
@@ -59180,7 +59205,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研大樓825",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=490",
+        "code": "490"
+      }
+    ],
     "people": "35",
     "peopleWithdraw": "0",
     "ta": [],
@@ -70068,7 +70099,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "50",
     "peopleWithdraw": "0",
     "ta": [],
@@ -70121,7 +70158,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "7",
     "peopleWithdraw": "0",
     "ta": [],
@@ -70232,7 +70275,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "21",
     "peopleWithdraw": "0",
     "ta": [],
@@ -72681,7 +72730,9 @@
     "language": "",
     "notes": "★設計博核心選修",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=8527023",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371877&code=11196"
+    ]
   },
   {
     "code": "A000001",
@@ -75335,7 +75386,13 @@
       ],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "8",
     "peopleWithdraw": "0",
     "ta": [],
@@ -84010,7 +84067,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "共同413",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=157",
+        "code": "157"
+      }
+    ],
     "people": "60",
     "peopleWithdraw": "0",
     "ta": [],
@@ -85350,7 +85413,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "8",
     "peopleWithdraw": "0",
     "ta": [],
@@ -85409,7 +85478,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "53",
     "peopleWithdraw": "0",
     "ta": [],
@@ -85462,7 +85537,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研大樓823",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=489",
+        "code": "489"
+      }
+    ],
     "people": "20",
     "peopleWithdraw": "0",
     "ta": [],
@@ -85632,7 +85713,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "3",
     "peopleWithdraw": "0",
     "ta": [],
@@ -87970,7 +88057,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "共同412",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=156",
+        "code": "156"
+      }
+    ],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -88129,7 +88222,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "共同412",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=156",
+        "code": "156"
+      }
+    ],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -88615,13 +88714,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "六教525",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=437",
-        "code": "437"
-      }
-    ],
+    "classroom": [],
     "people": "31",
     "peopleWithdraw": "0",
     "ta": [],
@@ -88673,7 +88766,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "14",
     "peopleWithdraw": "0",
     "ta": [],
@@ -88736,7 +88835,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研大樓823",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=489",
+        "code": "489"
+      }
+    ],
     "people": "51",
     "peopleWithdraw": "0",
     "ta": [],
@@ -88797,7 +88902,13 @@
       ],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研大樓825",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=490",
+        "code": "490"
+      }
+    ],
     "people": "55",
     "peopleWithdraw": "0",
     "ta": [],
@@ -89981,7 +90092,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "共同411",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=383",
+        "code": "383"
+      }
+    ],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -94091,7 +94208,9 @@
     "language": "",
     "notes": "中級 1",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=14E0204",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373632&code=22291"
+    ]
   },
   {
     "code": "14E0304",
@@ -96639,7 +96758,9 @@
     "language": "",
     "notes": "新制全民英檢",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=1400521",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373686&code=22291"
+    ]
   },
   {
     "code": "1400521",
@@ -96892,7 +97013,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研大樓823",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=489",
+        "code": "489"
+      }
+    ],
     "people": "11",
     "peopleWithdraw": "0",
     "ta": [],

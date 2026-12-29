@@ -5390,6 +5390,11 @@
         "name": "王立邦",
         "link": "Teach.jsp?format=-3&year=115&sem=2&code=11725",
         "code": "11725"
+      },
+      {
+        "name": "許晉源",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24373",
+        "code": "24373"
       }
     ],
     "time": {
@@ -5405,7 +5410,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "11",
     "peopleWithdraw": "0",
     "ta": [],
@@ -5458,7 +5469,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "4",
     "peopleWithdraw": "0",
     "ta": [],
@@ -5511,7 +5528,13 @@
       ],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "10",
     "peopleWithdraw": "0",
     "ta": [],
@@ -6204,6 +6227,7 @@
     "notes": "進修部教室, 限本班生 13 人修 (非本班生勿選)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC05105",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372762&code=11196",
       "ShowSyllabus.jsp?snum=372762&code=11533",
       "ShowSyllabus.jsp?snum=372762&code=11680"
     ]
@@ -11291,7 +11315,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "9",
     "peopleWithdraw": "0",
     "ta": [],
@@ -13167,7 +13197,9 @@
     "language": "",
     "notes": "排進修部教室, 限 7 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC05305",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373453&code=11196"
+    ]
   },
   {
     "code": "5426608",
@@ -16304,6 +16336,88 @@
     "language": "",
     "notes": "碩一，UTA, Dr. Tara Brown, 3 / 12-15",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C515011",
+    "syllabusLinks": []
+  },
+  {
+    "code": "C515001",
+    "description": {
+      "zh": "碩士學位論文寫作",
+      "en": "A student must write a thesis to fulfill the partial requirements for the Master degree."
+    },
+    "id": "374076",
+    "name": {
+      "zh": "論文",
+      "en": "Thesis"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "3",
+    "courseType": "▲",
+    "class": [
+      {
+        "name": "AI雙聯專班",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3789",
+        "code": "3789"
+      }
+    ],
+    "teacher": [],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [],
+    "people": "12",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "碩二修",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=C515001",
+    "syllabusLinks": []
+  },
+  {
+    "code": "C515003",
+    "description": {
+      "zh": "本課程在介紹如何運用企業內與員工之有關資源，包括其能力、知識、技術、態度和激勵，以配合企業整體競爭策略與形式。其內容有：人力資源分析、策略及目標、支援性作業之取得、發展及報酬、人力資源的維護。",
+      "en": "This course introduce how to apply the resource of the inter-corporation and employee, such as capacity, knowledge, technology, attitude and incentive, in order to cooperate business integrate competitive strategy."
+    },
+    "id": "374077",
+    "name": {
+      "zh": "人力資源管理",
+      "en": "Human Resource Management"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "3",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "AI雙聯專班",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3789",
+        "code": "3789"
+      }
+    ],
+    "teacher": [],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [],
+    "people": "10",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "碩一，UTA, Dr. George Benson, 5 / 28-31",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=C515003",
     "syllabusLinks": []
   }
 ]

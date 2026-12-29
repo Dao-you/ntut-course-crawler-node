@@ -1395,7 +1395,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "62",
     "peopleWithdraw": "0",
     "ta": [],
@@ -1548,13 +1554,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "六教625",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=445",
-        "code": "445"
-      }
-    ],
+    "classroom": [],
     "people": "39",
     "peopleWithdraw": "0",
     "ta": [],
@@ -1612,7 +1612,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研大樓823",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=489",
+        "code": "489"
+      }
+    ],
     "people": "26",
     "peopleWithdraw": "0",
     "ta": [],
@@ -1663,7 +1669,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "63",
     "peopleWithdraw": "0",
     "ta": [],
@@ -1775,9 +1787,9 @@
     },
     "classroom": [
       {
-        "name": "六教527",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=439",
-        "code": "439"
+        "name": "科研大樓430",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=480",
+        "code": "480"
       }
     ],
     "people": "20",
@@ -1837,7 +1849,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研大樓825",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=490",
+        "code": "490"
+      }
+    ],
     "people": "35",
     "peopleWithdraw": "0",
     "ta": [],
@@ -12725,7 +12743,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "50",
     "peopleWithdraw": "0",
     "ta": [],
@@ -12778,7 +12802,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "7",
     "peopleWithdraw": "0",
     "ta": [],
@@ -12889,7 +12919,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "21",
     "peopleWithdraw": "0",
     "ta": [],
@@ -15338,7 +15374,9 @@
     "language": "",
     "notes": "★設計博核心選修",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=8527023",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371877&code=11196"
+    ]
   },
   {
     "code": "A000001",
@@ -18311,6 +18349,11 @@
         "name": "王立邦",
         "link": "Teach.jsp?format=-3&year=115&sem=2&code=11725",
         "code": "11725"
+      },
+      {
+        "name": "許晉源",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24373",
+        "code": "24373"
       }
     ],
     "time": {
@@ -18326,7 +18369,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "11",
     "peopleWithdraw": "0",
     "ta": [],
@@ -18379,7 +18428,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "4",
     "peopleWithdraw": "0",
     "ta": [],
@@ -18432,7 +18487,13 @@
       ],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "10",
     "peopleWithdraw": "0",
     "ta": [],
@@ -19125,6 +19186,7 @@
     "notes": "進修部教室, 限本班生 13 人修 (非本班生勿選)",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC05105",
     "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372762&code=11196",
       "ShowSyllabus.jsp?snum=372762&code=11533",
       "ShowSyllabus.jsp?snum=372762&code=11680"
     ]
@@ -22295,7 +22357,13 @@
       ],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "8",
     "peopleWithdraw": "0",
     "ta": [],
@@ -27449,7 +27517,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "9",
     "peopleWithdraw": "0",
     "ta": [],
@@ -28265,7 +28339,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "共同413",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=157",
+        "code": "157"
+      }
+    ],
     "people": "60",
     "peopleWithdraw": "0",
     "ta": [],
@@ -30123,7 +30203,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "53",
     "peopleWithdraw": "0",
     "ta": [],
@@ -31869,7 +31955,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "共同412",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=156",
+        "code": "156"
+      }
+    ],
     "people": "0",
     "peopleWithdraw": "0",
     "ta": [],
@@ -32220,13 +32312,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "六教525",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=437",
-        "code": "437"
-      }
-    ],
+    "classroom": [],
     "people": "31",
     "peopleWithdraw": "0",
     "ta": [],
@@ -32278,7 +32364,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "14",
     "peopleWithdraw": "0",
     "ta": [],
@@ -32341,7 +32433,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研大樓823",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=489",
+        "code": "489"
+      }
+    ],
     "people": "51",
     "peopleWithdraw": "0",
     "ta": [],
@@ -32402,7 +32500,13 @@
       ],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研大樓825",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=490",
+        "code": "490"
+      }
+    ],
     "people": "55",
     "peopleWithdraw": "0",
     "ta": [],
@@ -32828,7 +32932,9 @@
     "language": "",
     "notes": "排進修部教室, 限 7 人",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AC05305",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373453&code=11196"
+    ]
   },
   {
     "code": "4505003",
@@ -35918,7 +36024,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研大樓823",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=489",
+        "code": "489"
+      }
+    ],
     "people": "11",
     "peopleWithdraw": "0",
     "ta": [],
@@ -37339,6 +37451,94 @@
     "language": "",
     "notes": "碩二修",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C515001",
+    "syllabusLinks": []
+  },
+  {
+    "code": "C515003",
+    "description": {
+      "zh": "本課程在介紹如何運用企業內與員工之有關資源，包括其能力、知識、技術、態度和激勵，以配合企業整體競爭策略與形式。其內容有：人力資源分析、策略及目標、支援性作業之取得、發展及報酬、人力資源的維護。",
+      "en": "This course introduce how to apply the resource of the inter-corporation and employee, such as capacity, knowledge, technology, attitude and incentive, in order to cooperate business integrate competitive strategy."
+    },
+    "id": "374077",
+    "name": {
+      "zh": "人力資源管理",
+      "en": "Human Resource Management"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "3",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "AI雙聯專班",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3789",
+        "code": "3789"
+      }
+    ],
+    "teacher": [],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [],
+    "people": "10",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "碩一，UTA, Dr. George Benson, 5 / 28-31",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=C515003",
+    "syllabusLinks": []
+  },
+  {
+    "code": "C515025",
+    "description": {
+      "zh": "本課程介紹生成式人工智慧（AI）的基本概念與應用，包括生成式 AI 模型（如生成對抗網路、變分自編碼器、擴散模型、Transformer 模型等）和在語言生成、多媒體生成、行為生成及創作等方面的應用。同時涉及流程管理、AI 代理人以及在蛋白質設計和化學合成中的應用。學生將學習提示工程（Prompt Engineering）、辦公室流程自動化（RPA）、大型語言模型（LLM）、LangChain 技術及其應用、以及 RAG 檢索式增強生成的基本概念與實踐。透過使用軟體機器人來執行重複性任務，可以減少錯誤、節省時間、降低成本、提升生產力並優化辦公室流程，使機器人能更準確地執行指定任務並加速語言相關工作。課程將詳細介紹包括基本工具的使用、資料處理及企業案例實作。透過本課程，學生將具備使用生成式 AI 技術解決實際問題的能力，並理解 AI 在各行業中的應用與挑戰。除了文字生成，生成式 AI 在蛋白質設計和化學合成領域，通過深度學習生成新型蛋白質結構和化學化合物，推動醫藥研發和材料科學的創新。此技術也廣泛應用於虛擬角色創建、智慧城市規劃、環境模擬和自動駕駛等領域。",
+      "en": "This course covers the basics and applications of generative AI, includingmodels like GANs, VAEs, Diffusion Models, and Transformers. It explores AIapplications in language generation, multimedia creation, and protein design.Students will learn about Prompt Engineering, RPA, Large Language Models,LangChain technology, and RAG (Retrieval-Augmented Generation). Thecourse emphasizes using AI to automate tasks, enhance productivity, andoptimize office processes. It also includes practical tools, data handling, andbusiness case implementation. Students will understand AI applications andchallenges across various industries, including pharmaceutical research, virtualcharacters, and smart cities."
+    },
+    "id": "374078",
+    "name": {
+      "zh": "生成式人工智慧導論",
+      "en": "Generative Artificial Intelligence"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "3",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "AI雙聯專班",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3789",
+        "code": "3789"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "邱弘緯",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11232",
+        "code": "11232"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [],
+    "people": "10",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "碩一， 3/6.20.28;4/11.18.25;5/2.15.22",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=C515025",
     "syllabusLinks": []
   }
 ]
