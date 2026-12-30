@@ -1069,7 +1069,9 @@
     "language": "",
     "notes": "限專科部學生修習",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=2A00002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=367483&code=24111"
+    ]
   },
   {
     "code": "2A00012",
@@ -43087,7 +43089,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3201017",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369862&code=11138"
+    ]
   },
   {
     "code": "3202033",
@@ -64977,7 +64981,13 @@
       ],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "20",
     "peopleWithdraw": "0",
     "ta": [],
@@ -66438,7 +66448,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "綜三演講廳",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=343",
+        "code": "343"
+      }
+    ],
     "people": "33",
     "peopleWithdraw": "0",
     "ta": [],
@@ -66496,7 +66512,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "綜三演講廳",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=343",
+        "code": "343"
+      }
+    ],
     "people": "6",
     "peopleWithdraw": "0",
     "ta": [],
@@ -66596,7 +66618,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "29",
     "peopleWithdraw": "0",
     "ta": [],
@@ -66650,7 +66678,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "6",
     "peopleWithdraw": "0",
     "ta": [],
@@ -66703,7 +66737,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "4",
     "peopleWithdraw": "0",
     "ta": [],
@@ -66756,7 +66796,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "21",
     "peopleWithdraw": "0",
     "ta": [],
@@ -68225,7 +68271,9 @@
     "language": "",
     "notes": "限化工碩選課, 和博班化工組合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=7306006",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=371370&code=11138"
+    ]
   },
   {
     "code": "6805064",
@@ -72474,7 +72522,13 @@
       ],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "21",
     "peopleWithdraw": "0",
     "ta": [],
@@ -72524,7 +72578,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "科研哈佛講堂",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=474",
+        "code": "474"
+      }
+    ],
     "people": "10",
     "peopleWithdraw": "0",
     "ta": [],
@@ -76486,7 +76546,9 @@
     "language": "",
     "notes": "限博士班化工組選課, 和化工碩合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=7307005",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373037&code=11138"
+    ]
   },
   {
     "code": "7307006",
@@ -80073,58 +80135,6 @@
     ]
   },
   {
-    "code": "AC04505",
-    "description": {
-      "zh": "以人為本的人本設計是一種以使用者需求與體驗為優先，解決問題的設計思維，可應用於產品設計、服務設計，或是系統設計等。人本設計依循設計思考方法，聚焦使用者，並以反覆迭代的流程來發展解決方案：包含以同理心理解使用者、確認需求、發展想法、製作原型、測試原型，反思並重複流程直至一具可行性與易用性能真正解決問題的方案產生。教學目標：1. 了解人本設計的概念，能應用心理學來思考設計方案，能考量人因工程來製作原型。2. 熟悉設計思考的操作，善用嘗試與反思迭代方法發展出最佳化方案。3. 學習不同之基礎原型製作技術，並能自主學習新發展中的互動技術。",
-      "en": "Human-centered design (HCD) is an approach to problem-solving that keeps people’s needs and experiences at the center when designing products, services, or systems. This method relies on a user-focused and repeated process: it starts by understanding users through empathy, defining their requirements, generating ideas, building prototypes, and testing solutions to ensure they are practical, easy to use, and solve real problems.Course Objectives:1. Understand Human-Centered Design, be able to apply psychology to design solutions, and consider human factors engineering when prototyping.2. Familiar with the practice of design thinking, and able to use trial-and-reflection iterative methods to develop optimized solutions.3. Learn basic prototyping techniques in class and develop the skills to independently learn new technologies relevant to interaction design through self-directed learning."
-    },
-    "id": "373142",
-    "name": {
-      "zh": "原型製作與人本設計",
-      "en": "Prototyping and Human-Centered Design"
-    },
-    "stage": "1",
-    "credit": "2.0",
-    "hours": "2",
-    "courseType": "★",
-    "class": [
-      {
-        "name": "互動四",
-        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2923",
-        "code": "2923"
-      }
-    ],
-    "teacher": [
-      {
-        "name": "戴楠青",
-        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11633",
-        "code": "11633"
-      }
-    ],
-    "time": {
-      "sun": [],
-      "mon": [],
-      "tue": [],
-      "wed": [],
-      "thu": [
-        "3",
-        "4"
-      ],
-      "fri": [],
-      "sat": []
-    },
-    "classroom": [],
-    "people": "0",
-    "peopleWithdraw": "0",
-    "ta": [],
-    "language": "",
-    "notes": "光華 409 室, 限本系生 13 人修 (互動四/外生四/日碩合開)【停開】",
-    "courseDescriptionLink": "Curr.jsp?format=-2&code=AC04505",
-    "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=373142&code=11633"
-    ]
-  },
-  {
     "code": "AC05239",
     "description": {
       "zh": "以人為本的人本設計是一種以使用者需求與體驗為優先，解決問題的設計思維，可應用於產品設計、服務設計，或是系統設計等。人本設計依循設計思考方法，聚焦使用者，並以反覆迭代的流程來發展解決方案：包含以同理心理解使用者、確認需求、發展想法、製作原型、測試原型，反思並重複流程直至一具可行性與易用性能真正解決問題的方案產生。教學目標：1. 了解人本設計的概念，能應用心理學來思考設計方案，能考量人因工程來製作原型。2. 熟悉設計思考的操作，善用嘗試與反思迭代方法發展出最佳化方案。3. 學習不同之基礎原型製作技術，並能自主學習新發展中的互動技術。",
@@ -81088,7 +81098,13 @@
       ],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "10",
     "peopleWithdraw": "0",
     "ta": [],
@@ -81142,7 +81158,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "8",
     "peopleWithdraw": "0",
     "ta": [],
@@ -81195,7 +81217,13 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "23",
     "peopleWithdraw": "0",
     "ta": [],
@@ -81248,7 +81276,13 @@
       ],
       "sat": []
     },
-    "classroom": [],
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
     "people": "8",
     "peopleWithdraw": "0",
     "ta": [],
@@ -82557,58 +82591,6 @@
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373216&code=11258",
       "ShowSyllabus.jsp?snum=373216&code=12632"
-    ]
-  },
-  {
-    "code": "AT04010",
-    "description": {
-      "zh": "以人為本的人本設計是一種以使用者需求與體驗為優先，解決問題的設計思維，可應用於產品設計、服務設計，或是系統設計等。人本設計依循設計思考方法，聚焦使用者，並以反覆迭代的流程來發展解決方案：包含以同理心理解使用者、確認需求、發展想法、製作原型、測試原型，反思並重複流程直至一具可行性與易用性能真正解決問題的方案產生。教學目標：1. 了解人本設計的概念，能應用心理學來思考設計方案，能考量人因工程來製作原型。2. 熟悉設計思考的操作，善用嘗試與反思迭代方法發展出最佳化方案。3. 學習不同之基礎原型製作技術，並能自主學習新發展中的互動技術。",
-      "en": "Human-centered design (HCD) is an approach to problem-solving that keeps people’s needs and experiences at the center when designing products, services, or systems. This method relies on a user-focused and repeated process: it starts by understanding users through empathy, defining their requirements, generating ideas, building prototypes, and testing solutions to ensure they are practical, easy to use, and solve real problems.Course Objectives:1. Understand Human-Centered Design, be able to apply psychology to design solutions, and consider human factors engineering when prototyping.2. Familiar with the practice of design thinking, and able to use trial-and-reflection iterative methods to develop optimized solutions.3. Learn basic prototyping techniques in class and develop the skills to independently learn new technologies relevant to interaction design through self-directed learning."
-    },
-    "id": "373217",
-    "name": {
-      "zh": "原型製作與人本設計",
-      "en": "Prototyping and Human-Centered Design"
-    },
-    "stage": "1",
-    "credit": "2.0",
-    "hours": "2",
-    "courseType": "★",
-    "class": [
-      {
-        "name": "互動外生四",
-        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2924",
-        "code": "2924"
-      }
-    ],
-    "teacher": [
-      {
-        "name": "戴楠青",
-        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11633",
-        "code": "11633"
-      }
-    ],
-    "time": {
-      "sun": [],
-      "mon": [],
-      "tue": [],
-      "wed": [],
-      "thu": [
-        "3",
-        "4"
-      ],
-      "fri": [],
-      "sat": []
-    },
-    "classroom": [],
-    "people": "0",
-    "peopleWithdraw": "0",
-    "ta": [],
-    "language": "",
-    "notes": "互動四/外生四/日碩合開. 光華 409 教室【停開】",
-    "courseDescriptionLink": "Curr.jsp?format=-2&code=AT04010",
-    "syllabusLinks": [
-      "ShowSyllabus.jsp?snum=373217&code=11633"
     ]
   },
   {
@@ -88971,13 +88953,7 @@
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "科研大樓235",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=465",
-        "code": "465"
-      }
-    ],
+    "classroom": [],
     "people": "18",
     "peopleWithdraw": "0",
     "ta": [],
@@ -93076,7 +93052,9 @@
     "language": "",
     "notes": "高級",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=14E0306",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373609&code=24111"
+    ]
   },
   {
     "code": "14E0306",
@@ -111402,5 +111380,115 @@
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=374067&code=11081"
     ]
+  },
+  {
+    "code": "AB02034",
+    "description": {
+      "zh": "本課程旨在培養學生對全球金融市場運作機制、金融商品、交易制度及投資實務的基本認識，建立國際金融視野與市場分析能力。課程涵蓋美國、日本、新加坡及歐洲主要金融市場，介紹各國證券交易所、期貨交易所、國際證券商、店頭市場及加密貨幣交易平台，並探討金融市場的組織架構、交易機制、結算交割與金融監理制度。金融商品部分包括股票、債券、股票指數、債券指數、ETF、外匯、能源、貴金屬、農產品及其他衍生性金融商品，說明其市場特性、價格形成機制、基本定價模型與風險管理方法。課程亦探討全球總體經濟、中央銀行貨幣政策、財政政策、國際資本流動及地緣政治對金融市場的影響，並介紹區塊鏈、數位資產、人工智慧、演算法交易及金融科技的發展趨勢。透過金融資訊平台、模擬交易及數據分析，訓練學生進行市場報價判讀、交易操作、投資損益計算、跨市場分析及全球資產配置，使學生兼具金融理論知識與實務應用能力，為未來從事國際金融、證券投資及資產管理相關工作奠定基礎。",
+      "en": "This course aims to provide undergraduate students with a comprehensive understanding of global financial markets, financial instruments, trading mechanisms,and investment practices while developing their international financial perspective sand analytical skills.The course introduces major financial markets in the United States, Japan, Singapore,and Europe, covering stock exchanges, futures exchanges, international brokeragefirms, over-the-counter (OTC) markets, and cryptocurrency trading platforms.Students will examine market structures, trading mechanisms, clearing and settlement systems, and financial regulatory frameworks.Students will also explore the impact of global macroeconomic conditions, central bank monetary policies, fiscal policies, international capital flows, and geopolitical developments on financial markets. Emerging topics include blockchain technology,digital assets, artificial intelligence, algorithmic trading, and financial technology(FinTech)."
+    },
+    "id": "374068",
+    "name": {
+      "zh": "國際金融市場",
+      "en": "International Financial  Markets"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "3",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "資財二",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3145",
+        "code": "3145"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "王友民",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24650",
+        "code": "24650"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [
+        "5",
+        "6",
+        "7"
+      ],
+      "sat": []
+    },
+    "classroom": [],
+    "people": "40",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=AB02034",
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374068&code=24650"
+    ]
+  },
+  {
+    "code": "C505010",
+    "description": {
+      "zh": "本課程將介紹衛星通訊原理、無人機系統架構，與如何整合衛星和無人機來開發新的應用。課程內容包括衛星通訊、無人機原理與基本操作、開源機載控制軟體 (ArduPilot)、通訊協定 (MAVLink)、地面控制站 (Mission Planner)、飛行模擬與影像傳輸等。基礎之外將介紹進階應用，例如結合 4G / 5G 網路遠端控制多台無人機、嵌入式 AI 影像辨識等。",
+      "en": "This course will introduce satellite communication, Unmanned Aircraft Systems, and how to integrate satellites and drones to create new applications. Students will learn satellite communication theory, UAV basic operations, open-source embedded control software (ArduPilot), communication protocol (MAVLink), ground control station (Mission Planner), VR simulation and video transmission, etc. Additionally, we will introduce advanced topics and new applications, such as combining 4G/5G networks to control multiple drones, embedded AI models for drone image recognition, etc."
+    },
+    "id": "374070",
+    "name": {
+      "zh": "衛星無人機整合應用",
+      "en": "Satellite and Drone Application Integration"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "3",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "電資學院(大)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2767",
+        "code": "2767"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "賴冠廷",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12084",
+        "code": "12084"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [
+        "5",
+        "6",
+        "7"
+      ],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [
+      {
+        "name": "綜科105",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=283",
+        "code": "283"
+      }
+    ],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=C505010",
+    "syllabusLinks": []
   }
 ]
