@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "陳煬升",
+    "email": "yeti0193275@gmail.com",
+    "latestUpdate": "2026-12-31 01:12:31",
+    "objective": "課程目標在於教授 CG 軟體於多媒體產業上的應用， 並使學生具備建置素材庫 (Game-Ready Models) 之能力。透過專案式教學, 讓學生了解建模、材質、綁定、渲染的進階應用及銜接遊戲引擎的工作流程，並搭配 Unity Animator、UML、C#， 去完善模型素材在遊戲引擎中的控制呈現，讓學生具備銜接設計端與程式端的技術，並為後續客製化虛擬實境應用的素材做出準備。  CG 軟體教學將著重在視覺化程式工具的使用, 讓學生利用程式思維、節點編程加速專案的進行；程式教學部分將使用 Unity Animator、C# 以完成遊戲 Assets 的設置。最終評量將以期末的專案呈現為主要評分方式。\nThe course objective is to teach the application of CG software in the multimedia industry and equip students with the ability to build a material library (Game-Ready Models). Through project-based learning, students will understand advanced modeling, texturing, rigging, rendering, and the workflow of integrating with game engines. Together with Unity Animator, UML, and C#, they will refine the control and presentation of model materials in game engines, enabling students to connect design and programming skills and prepare for customizing virtual reality applications.\nThe CG software instruction will focus on the use of visual programming tools, enabling students to accelerate project progress using programming thinking and node programming. The programming instruction will use Unity Animator and C# to configure game assets. The final assessment will primarily be based on the presentation of the end-of-term project.",
+    "schedule": "第 01 週 課程目標、學期安排、上課評分規則、軟體準備、分組規劃說明。\n第 02 週 遊戲引擎架構介紹、Unity 介面介紹、基本軟體操作\n第 03 週 Unity 場景建置 – 關卡設計簡介\n第 04 週 Unity Vibe Coding – 環境建置與腳本概念\n第 05 週 Unity Vibe Coding – 腳本控制遊戲物件動畫\n第 06 週 期中專案啟動簡報\n第 07 週 Unity Animation & Animator & Timeline 簡介\n第 08 週 Unity Vibe Coding – 腳本控制動畫物件\n第 09 週 期中報告 – 簡報呈現與模擬錄影\n第 10 週 Unity VFX Graph 簡介與操作\n第 11 週 Unity Vibe Coding – VFX Graph 控制\n第 12 週 創意實作課堂小測驗\n第 13 週 Unity 材質使用與 Shader Graph 簡介\n第 14 週 Unity Vibe Coding – 簡易 Shader 實作\n第 15 週 Unity Post Processing – 後製特效簡介\n第 16 週 期末作品呈現 - 期末報告與遊戲專案呈現",
+    "scorePolicy": "1. 期中提案報告 - 10%\n2. 創意實作課堂小測驗 - 20%\n3. 作業 - 30%\n4. 期末報告與展示 - 40%",
+    "materials": "教師自編素材與影片。",
+    "consultation": "Discord, 信件或課後實體討論。",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).● 參與式創新教學 (Participatory & Innovative Teaching) 強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。Emphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.● 數位科技融入 (Digital Technology Integration) 運用生成式 AI、VR/AR、IoT、IRS 等新興科技輔助教學與評量。Utilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "課程對應SDGs指標": "無（None）",
+    "課程是否導入AI": "",
+    "remarks": "本課程建議同學自備筆電, 以利管理素材與程式版次。",
+    "foreignLanguageTextbooks": false
+  }
+]

@@ -944,7 +944,9 @@
     "language": "",
     "notes": "丁組",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3605007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370355&code=11232"
+    ]
   },
   {
     "code": "3605060",
@@ -7132,6 +7134,11 @@
     "courseType": "★",
     "class": [
       {
+        "name": "機電所",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3732",
+        "code": "3732"
+      },
+      {
         "name": "製科所",
         "link": "Subj.jsp?format=-4&year=115&sem=2&code=3740",
         "code": "3740"
@@ -7168,7 +7175,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "",
+    "notes": "機電所和製科所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4005076",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=370924&code=11388"
@@ -9235,6 +9242,11 @@
     ],
     "teacher": [
       {
+        "name": "郭建宏",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24584",
+        "code": "24584"
+      },
+      {
         "name": "曾昭衡",
         "link": "Teach.jsp?format=-3&year=115&sem=2&code=11021",
         "code": "11021"
@@ -9269,7 +9281,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "新進教師 1 小時，上課: 億光大樓 1343 教室",
+    "notes": "上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6007007",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=371202&code=11021",
@@ -18016,28 +18028,22 @@
     "time": {
       "sun": [],
       "mon": [],
-      "tue": [],
-      "wed": [
+      "tue": [
         "A",
         "B",
         "C"
       ],
+      "wed": [],
       "thu": [],
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "科研大樓734",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=487",
-        "code": "487"
-      }
-    ],
+    "classroom": [],
     "people": "17",
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "734",
+    "notes": "734，課程調整至禮拜二第 ABC 節",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5705101",
     "syllabusLinks": []
   },
@@ -18596,7 +18602,9 @@
     "language": "",
     "notes": "上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6030019",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372672&code=21896"
+    ]
   },
   {
     "code": "6105001",
@@ -19576,7 +19584,13 @@
         "code": "3790"
       }
     ],
-    "teacher": [],
+    "teacher": [
+      {
+        "name": "林鳳儀",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11315",
+        "code": "11315"
+      }
+    ],
     "time": {
       "sun": [],
       "mon": [],
@@ -19617,7 +19631,13 @@
         "code": "3791"
       }
     ],
-    "teacher": [],
+    "teacher": [
+      {
+        "name": "翁頌舜",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11440",
+        "code": "11440"
+      }
+    ],
     "time": {
       "sun": [],
       "mon": [],
@@ -20027,7 +20047,13 @@
         "code": "3796"
       }
     ],
-    "teacher": [],
+    "teacher": [
+      {
+        "name": "劉建浩",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11537",
+        "code": "11537"
+      }
+    ],
     "time": {
       "sun": [],
       "mon": [],
@@ -20190,7 +20216,13 @@
         "code": "3797"
       }
     ],
-    "teacher": [],
+    "teacher": [
+      {
+        "name": "林榮禾",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=10821",
+        "code": "10821"
+      }
+    ],
     "time": {
       "sun": [],
       "mon": [],
@@ -23155,6 +23187,11 @@
     ],
     "teacher": [
       {
+        "name": "郭建宏",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24584",
+        "code": "24584"
+      },
+      {
         "name": "楊任軒",
         "link": "Teach.jsp?format=-3&year=115&sem=2&code=12305",
         "code": "12305"
@@ -23177,7 +23214,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "新進教師 1 小時，上課: 億光大樓 1207 教室",
+    "notes": "上課: 億光大樓 1207 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6007103",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373027&code=12305"
@@ -23207,6 +23244,11 @@
     ],
     "teacher": [
       {
+        "name": "許晉源",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24373",
+        "code": "24373"
+      },
+      {
         "name": "曾昭衡",
         "link": "Teach.jsp?format=-3&year=115&sem=2&code=11021",
         "code": "11021"
@@ -23229,7 +23271,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "新進教師 1 小時，上課: 億光大樓 1207 教室",
+    "notes": "上課: 億光大樓 1207 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6007101",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373028&code=11021"
@@ -27447,6 +27489,11 @@
         "name": "胡憲倫",
         "link": "Teach.jsp?format=-3&year=115&sem=2&code=11128",
         "code": "11128"
+      },
+      {
+        "name": "郭建宏",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24584",
+        "code": "24584"
       }
     ],
     "time": {
@@ -27473,7 +27520,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "新進教師 1 小時，上課: 億光大樓 1343 教室",
+    "notes": "上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6027038",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373176&code=11128"
@@ -34832,7 +34879,13 @@
         "code": "3797"
       }
     ],
-    "teacher": [],
+    "teacher": [
+      {
+        "name": "黃乾怡",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11401",
+        "code": "11401"
+      }
+    ],
     "time": {
       "sun": [],
       "mon": [],
@@ -35771,7 +35824,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3615015",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373577&code=11232"
+    ]
   },
   {
     "code": "5705482",
@@ -37247,7 +37302,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C504012",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374056&code=12387"
+    ]
   },
   {
     "code": "C504013",
@@ -37417,7 +37474,9 @@
     "language": "",
     "notes": "碩二，3/6.20.28;4/11.18.25;5/2.15.22",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C515025",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374072&code=11232"
+    ]
   },
   {
     "code": "C515024",
@@ -37685,6 +37744,124 @@
     "language": "",
     "notes": "碩一， 3/6.20.28;4/11.18.25;5/2.15.22",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C515025",
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374078&code=11232"
+    ]
+  },
+  {
+    "code": "3105184",
+    "description": {
+      "zh": "本課程的主要目的在教授學生機器學習、大數據等人工智慧技術，並使用在物聯網的創新與應用上。課程內容包括：人工智慧概論、大數據方法、機器學習方法、資料探勘方法、最佳化方法、物聯網概論、影音處理、雲端技術、物聯網系統實作等。",
+      "en": "This course is to instruct students the basics of artificial intelligent methods and apply these methods to innovative applications of Internet of Things. The contents include introduction to artificial intelligence, machine learning methods, data mining methods, optimization methods, introduction to internet of things, video and audio processing, cloud computing, and innovation project implementation."
+    },
+    "id": "374079",
+    "name": {
+      "zh": "物聯網智慧應用",
+      "en": "Intelligent Applications of Internet of Things"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "3",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "電機所",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3729",
+        "code": "3729"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "鍾孟雲",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12205",
+        "code": "12205"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [
+        "2",
+        "3",
+        "4"
+      ],
+      "sat": []
+    },
+    "classroom": [
+      {
+        "name": "綜科511",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=211",
+        "code": "211"
+      }
+    ],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "英語授課",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=3105184",
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374079&code=12205"
+    ]
+  },
+  {
+    "code": "6005027",
+    "description": {
+      "zh": "藉由說明環境系統化管理之原理，使學生對國際環境管理系統之趨勢與可能的貿易衝擊有充分了解與因應。並共同探討國內企業如何推行環境管理系統，永續發展，以增強企業界之國際競爭力。課程內容包含：(1) 環境管理系統，環境績效評估，與環境稽核之原理。(2) 歐美日環境管理系統之介紹　 以歐美日資源再回收使用、廢棄物處理、毒性、化學物、重大意    外事件之處理為例，說明環境管理系統之應用實務。(3) 國際環境管理標準   介紹 ISO9000、ISO14000 與 TQM，以提昇企業界之品質，降低成本   並提昇國際競爭力。",
+      "en": "Associated with fundamentals and theory, the course provides an overall systematic management framework to solve the problems encountered in Taiwan as well as international countries. The main contents of this course include:(1)Principle in Environmental Management System.(2)Case study on American,Japan and EC for advanced EMS.(3)ISO series (9000 ;14000)and TQM(Total Quality Management)."
+    },
+    "id": "374080",
+    "name": {
+      "zh": "環境系統化管理",
+      "en": "Systematic Manaement in Environment"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "3",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "職環境所",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3784",
+        "code": "3784"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "郭建宏",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24584",
+        "code": "24584"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [
+        "A",
+        "B",
+        "C"
+      ],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [
+      {
+        "name": "億光1343",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=543",
+        "code": "543"
+      }
+    ],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=6005027",
     "syllabusLinks": []
   }
 ]

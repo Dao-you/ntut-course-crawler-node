@@ -27456,7 +27456,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3602010",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=369363&code=11232"
+    ]
   },
   {
     "code": "3602011",
@@ -58304,7 +58306,9 @@
     "language": "",
     "notes": "丁組",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3605007",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=370355&code=11232"
+    ]
   },
   {
     "code": "3605060",
@@ -64492,6 +64496,11 @@
     "courseType": "★",
     "class": [
       {
+        "name": "機電所",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3732",
+        "code": "3732"
+      },
+      {
         "name": "製科所",
         "link": "Subj.jsp?format=-4&year=115&sem=2&code=3740",
         "code": "3740"
@@ -64528,7 +64537,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "",
+    "notes": "機電所和製科所合開",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=4005076",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=370924&code=11388"
@@ -66595,6 +66604,11 @@
     ],
     "teacher": [
       {
+        "name": "郭建宏",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24584",
+        "code": "24584"
+      },
+      {
         "name": "曾昭衡",
         "link": "Teach.jsp?format=-3&year=115&sem=2&code=11021",
         "code": "11021"
@@ -66629,7 +66643,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "新進教師 1 小時，上課: 億光大樓 1343 教室",
+    "notes": "上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6007007",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=371202&code=11021",
@@ -76148,6 +76162,11 @@
     ],
     "teacher": [
       {
+        "name": "郭建宏",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24584",
+        "code": "24584"
+      },
+      {
         "name": "楊任軒",
         "link": "Teach.jsp?format=-3&year=115&sem=2&code=12305",
         "code": "12305"
@@ -76170,7 +76189,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "新進教師 1 小時，上課: 億光大樓 1207 教室",
+    "notes": "上課: 億光大樓 1207 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6007103",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373027&code=12305"
@@ -76200,6 +76219,11 @@
     ],
     "teacher": [
       {
+        "name": "許晉源",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24373",
+        "code": "24373"
+      },
+      {
         "name": "曾昭衡",
         "link": "Teach.jsp?format=-3&year=115&sem=2&code=11021",
         "code": "11021"
@@ -76222,7 +76246,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "新進教師 1 小時，上課: 億光大樓 1207 教室",
+    "notes": "上課: 億光大樓 1207 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6007101",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373028&code=11021"
@@ -81143,6 +81167,11 @@
         "name": "胡憲倫",
         "link": "Teach.jsp?format=-3&year=115&sem=2&code=11128",
         "code": "11128"
+      },
+      {
+        "name": "郭建宏",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=24584",
+        "code": "24584"
       }
     ],
     "time": {
@@ -81169,7 +81198,7 @@
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "新進教師 1 小時，上課: 億光大樓 1343 教室",
+    "notes": "上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6027038",
     "syllabusLinks": [
       "ShowSyllabus.jsp?snum=373176&code=11128"
@@ -91461,7 +91490,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=3615015",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=373577&code=11232"
+    ]
   },
   {
     "code": "5235440",
@@ -110808,7 +110839,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C504012",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374056&code=12387"
+    ]
   },
   {
     "code": "C504013",
@@ -110973,7 +111006,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C504012",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374059&code=12387"
+    ]
   },
   {
     "code": "C505011",
@@ -111211,7 +111246,9 @@
     "language": "",
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=AVZ0002",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374063&code=24631"
+    ]
   },
   {
     "code": "C002020",
@@ -111490,5 +111527,122 @@
     "notes": "",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C505010",
     "syllabusLinks": []
+  },
+  {
+    "code": "3105184",
+    "description": {
+      "zh": "本課程的主要目的在教授學生機器學習、大數據等人工智慧技術，並使用在物聯網的創新與應用上。課程內容包括：人工智慧概論、大數據方法、機器學習方法、資料探勘方法、最佳化方法、物聯網概論、影音處理、雲端技術、物聯網系統實作等。",
+      "en": "This course is to instruct students the basics of artificial intelligent methods and apply these methods to innovative applications of Internet of Things. The contents include introduction to artificial intelligence, machine learning methods, data mining methods, optimization methods, introduction to internet of things, video and audio processing, cloud computing, and innovation project implementation."
+    },
+    "id": "374079",
+    "name": {
+      "zh": "物聯網智慧應用",
+      "en": "Intelligent Applications of Internet of Things"
+    },
+    "stage": "1",
+    "credit": "3.0",
+    "hours": "3",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "電機所",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3729",
+        "code": "3729"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "鍾孟雲",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=12205",
+        "code": "12205"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [
+        "2",
+        "3",
+        "4"
+      ],
+      "sat": []
+    },
+    "classroom": [
+      {
+        "name": "綜科511",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=211",
+        "code": "211"
+      }
+    ],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "英語授課",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=3105184",
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374079&code=12205"
+    ]
+  },
+  {
+    "code": "AC04505",
+    "description": {
+      "zh": "以人為本的人本設計是一種以使用者需求與體驗為優先，解決問題的設計思維，可應用於產品設計、服務設計，或是系統設計等。人本設計依循設計思考方法，聚焦使用者，並以反覆迭代的流程來發展解決方案：包含以同理心理解使用者、確認需求、發展想法、製作原型、測試原型，反思並重複流程直至一具可行性與易用性能真正解決問題的方案產生。教學目標：1. 了解人本設計的概念，能應用心理學來思考設計方案，能考量人因工程來製作原型。2. 熟悉設計思考的操作，善用嘗試與反思迭代方法發展出最佳化方案。3. 學習不同之基礎原型製作技術，並能自主學習新發展中的互動技術。",
+      "en": "Human-centered design (HCD) is an approach to problem-solving that keeps people’s needs and experiences at the center when designing products, services, or systems. This method relies on a user-focused and repeated process: it starts by understanding users through empathy, defining their requirements, generating ideas, building prototypes, and testing solutions to ensure they are practical, easy to use, and solve real problems.Course Objectives:1. Understand Human-Centered Design, be able to apply psychology to design solutions, and consider human factors engineering when prototyping.2. Familiar with the practice of design thinking, and able to use trial-and-reflection iterative methods to develop optimized solutions.3. Learn basic prototyping techniques in class and develop the skills to independently learn new technologies relevant to interaction design through self-directed learning."
+    },
+    "id": "374082",
+    "name": {
+      "zh": "原型製作與人本設計",
+      "en": "Prototyping and Human-Centered Design"
+    },
+    "stage": "1",
+    "credit": "2.0",
+    "hours": "2",
+    "courseType": "★",
+    "class": [
+      {
+        "name": "互動四",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2923",
+        "code": "2923"
+      }
+    ],
+    "teacher": [
+      {
+        "name": "戴楠青",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11633",
+        "code": "11633"
+      }
+    ],
+    "time": {
+      "sun": [],
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [
+        "3",
+        "4"
+      ],
+      "fri": [],
+      "sat": []
+    },
+    "classroom": [
+      {
+        "name": "光華館409",
+        "link": "Croom.jsp?format=-3&year=115&sem=2&code=512",
+        "code": "512"
+      }
+    ],
+    "people": "0",
+    "peopleWithdraw": "0",
+    "ta": [],
+    "language": "",
+    "notes": "光華 409 室, 限本系生 13 人修 (互動四/外生四/日碩合開)",
+    "courseDescriptionLink": "Curr.jsp?format=-2&code=AC04505",
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374082&code=11633"
+    ]
   }
 ]

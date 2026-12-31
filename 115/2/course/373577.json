@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "邱弘緯",
+    "email": "hwchiu@ntut.edu.tw",
+    "latestUpdate": "2026-12-30 15:45:59",
+    "objective": "內容包函：基礎的類位及數位的積體電路進行上機實作設計及模擬。",
+    "schedule": "課程綱要:\n第 1 週\t無線電路介紹\n第 2-3 週\t無線電路調變技術\n第 4-5 週\t射頻電路理論探討\n第 6 週\t射頻電路架構介紹\n第 7 週\t射頻被動元件介紹\n第 8 週  期中考或期中專案報告\n第 9 週\t射頻被動元件介紹\n第 10 週\t射頻主動元件介紹\n第 11 週\t低雜訊放大器介紹\n第 12 週\t混波器介紹\n第 13-14 週\t混波器及頻率合成器介紹\n第 15 週\t功率放大器\n第 16 週\t期末專案",
+    "scorePolicy": "考核項目及評分標準、比例：\n 期中考或報告部份 --  50%\n期末報分析與模擬部份 -- 50%",
+    "materials": "講義 : ADFP servers :   /VLSI01/Courses/RFIC",
+    "consultation": "可以透過課程 Line 群或 Teams 線上平台諮詢課程。",
+    "延伸教學與資源": "● 混成學習 (Blended Learning) 課程結合實體授課與線上學習（同步視訊／非同步活動）。Combines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "課程對應SDGs指標": "SDG4：優質教育（Quality Education）SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "課程是否導入AI": "",
+    "remarks": "",
+    "foreignLanguageTextbooks": false
+  }
+]

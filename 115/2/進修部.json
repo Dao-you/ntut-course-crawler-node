@@ -5001,28 +5001,22 @@
     "time": {
       "sun": [],
       "mon": [],
-      "tue": [],
-      "wed": [
+      "tue": [
         "A",
         "B",
         "C"
       ],
+      "wed": [],
       "thu": [],
       "fri": [],
       "sat": []
     },
-    "classroom": [
-      {
-        "name": "科研大樓734",
-        "link": "Croom.jsp?format=-3&year=115&sem=2&code=487",
-        "code": "487"
-      }
-    ],
+    "classroom": [],
     "people": "17",
     "peopleWithdraw": "0",
     "ta": [],
     "language": "",
-    "notes": "734",
+    "notes": "734，課程調整至禮拜二第 ABC 節",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=5705101",
     "syllabusLinks": []
   },
@@ -5581,7 +5575,9 @@
     "language": "",
     "notes": "上課: 億光大樓 1343 教室",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=6030019",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=372672&code=21896"
+    ]
   },
   {
     "code": "6105001",
@@ -6561,7 +6557,13 @@
         "code": "3790"
       }
     ],
-    "teacher": [],
+    "teacher": [
+      {
+        "name": "林鳳儀",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11315",
+        "code": "11315"
+      }
+    ],
     "time": {
       "sun": [],
       "mon": [],
@@ -6602,7 +6604,13 @@
         "code": "3791"
       }
     ],
-    "teacher": [],
+    "teacher": [
+      {
+        "name": "翁頌舜",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11440",
+        "code": "11440"
+      }
+    ],
     "time": {
       "sun": [],
       "mon": [],
@@ -7012,7 +7020,13 @@
         "code": "3796"
       }
     ],
-    "teacher": [],
+    "teacher": [
+      {
+        "name": "劉建浩",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11537",
+        "code": "11537"
+      }
+    ],
     "time": {
       "sun": [],
       "mon": [],
@@ -7175,7 +7189,13 @@
         "code": "3797"
       }
     ],
-    "teacher": [],
+    "teacher": [
+      {
+        "name": "林榮禾",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=10821",
+        "code": "10821"
+      }
+    ],
     "time": {
       "sun": [],
       "mon": [],
@@ -14715,7 +14735,13 @@
         "code": "3797"
       }
     ],
-    "teacher": [],
+    "teacher": [
+      {
+        "name": "黃乾怡",
+        "link": "Teach.jsp?format=-3&year=115&sem=2&code=11401",
+        "code": "11401"
+      }
+    ],
     "time": {
       "sun": [],
       "mon": [],
@@ -16267,7 +16293,9 @@
     "language": "",
     "notes": "碩二，3/6.20.28;4/11.18.25;5/2.15.22",
     "courseDescriptionLink": "Curr.jsp?format=-2&code=C515025",
-    "syllabusLinks": []
+    "syllabusLinks": [
+      "ShowSyllabus.jsp?snum=374072&code=11232"
+    ]
   },
   {
     "code": "C515024",

@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "孫勤昱",
+    "email": "cysun@ntut.edu.tw",
+    "latestUpdate": "2026-12-30 14:54:50",
+    "objective": "課程旨在探討智慧醫療環境下，醫療資料於蒐集、儲存、分析與共享過程中所面臨之隱私與資料庫安全議題。課程內容涵蓋醫療資料特性、隱私與資訊安全基本概念、醫療相關隱私法規、醫療資料庫安全設計、存取控制、加密技術、資料匿名化與去識別化，以及人工智慧應用對醫療隱私所帶來的新型風險與挑戰。並進一步介紹差分隱私、聯邦學習等隱私保護計算技術，結合理論說明與實務案例分析。透過本課程，學生將能建立智慧醫療隱私與資料庫安全的整體觀念，具備分析醫療資料風險、理解法規要求，以及設計具隱私與安全考量之智慧醫療資料系統的能力，為未來從事醫療資訊、資安、人工智慧或相關研究與實務工作奠定基礎\nThis course aims to explore privacy and database security issues associated with the collection, storage, analysis, and sharing of medical data in smart healthcare environments. The course covers the characteristics of medical data, fundamental concepts of privacy and information security, healthcare-related privacy regulations, secure design of medical databases, access control, encryption techniques, data anonymization and de-identification, as well as the new risks and challenges that artificial intelligence applications bring to medical privacy. It further introduces privacy-preserving computation techniques such as differential privacy and federated learning, integrating theoretical explanations with practical case studies. Through this course, students will develop a comprehensive understanding of privacy and database security in smart healthcare, and acquire the ability to analyze medical data risks, understand regulatory requirements, and design smart healthcare data systems wi",
+    "schedule": "Week 1 ~ 8 基礎課程\nWeek 9 期中考\nWeek 10 ~15 方法設計\nWeek 16 ~18 論文完稿",
+    "scorePolicy": "期中考 30%\n論文 70%",
+    "materials": "自編教材",
+    "consultation": "Email",
+    "延伸教學與資源": "● 無 (None)",
+    "課程對應SDGs指標": "無（None）",
+    "課程是否導入AI": "",
+    "remarks": "本課程需完成會議論文撰寫",
+    "foreignLanguageTextbooks": false
+  }
+]
